@@ -1,0 +1,109 @@
+﻿mes;unidade;cod_centro_custo;centro_custo;orcado;realizado;desvio;desvio_pct;chamados_total;chamados_no_prazo;sla_cumprido_pct;meta_sla_pct
+2025-07;Administrativo;CC-101;Pessoal administrativo;25000;26315.44;1315.44;5.26;39;30;76.92;90.0
+2025-07;Administrativo;CC-102;Materiais e escritório;5000;5544.88;544.88;10.9;80;57;71.25;90.0
+2025-07;Administrativo;CC-103;Serviços de terceiros;11700;12484.56;784.56;6.71;33;24;72.73;90.0
+2025-07;Compras;CC-201;Equipe de compras;21700;21929.19;229.19;1.06;95;72;75.79;90.0
+2025-07;Compras;CC-202;Sistemas e licenças (ERP);7500;7751.56;251.56;3.35;27;20;74.07;90.0
+2025-07;Compras;CC-203;Fretes e logística;12500;14463.25;1963.25;15.71;64;49;76.56;90.0
+2025-07;Facilities;CC-301;Manutenção predial;16700;17425.17;725.17;4.34;96;72;75.0;90.0
+2025-07;Facilities;CC-302;Energia e utilidades;15000;16700.79;1700.79;11.34;28;21;75.0;90.0
+2025-07;Facilities;CC-303;Limpeza e conservação;10000;10616.67;616.67;6.17;62;46;74.19;90.0
+2025-08;Administrativo;CC-101;Pessoal administrativo;25000;26072.85;1072.85;4.29;42;32;76.19;90.0
+2025-08;Administrativo;CC-102;Materiais e escritório;5000;5346.5;346.5;6.93;72;56;77.78;90.0
+2025-08;Administrativo;CC-103;Serviços de terceiros;11700;12188.18;488.18;4.17;36;27;75.0;90.0
+2025-08;Compras;CC-201;Equipe de compras;21700;21523.56;-176.44;-0.81;104;78;75.0;90.0
+2025-08;Compras;CC-202;Sistemas e licenças (ERP);7500;8097.42;597.42;7.97;32;25;78.12;90.0
+2025-08;Compras;CC-203;Fretes e logística;12500;13981.22;1481.22;11.85;61;46;75.41;90.0
+2025-08;Facilities;CC-301;Manutenção predial;16700;17040.77;340.77;2.04;87;67;77.01;90.0
+2025-08;Facilities;CC-302;Energia e utilidades;15000;17535.79;2535.79;16.91;28;22;78.57;90.0
+2025-08;Facilities;CC-303;Limpeza e conservação;10000;10569.51;569.51;5.7;52;39;75.0;90.0
+2025-09;Administrativo;CC-101;Pessoal administrativo;24500;25483.27;983.27;4.01;47;35;74.47;90.0
+2025-09;Administrativo;CC-102;Materiais e escritório;4900;5191.45;291.45;5.95;67;52;77.61;90.0
+2025-09;Administrativo;CC-103;Serviços de terceiros;11400;11830.3;430.3;3.77;39;31;79.49;90.0
+2025-09;Compras;CC-201;Equipe de compras;21200;21332.22;132.22;0.62;96;74;77.08;90.0
+2025-09;Compras;CC-202;Sistemas e licenças (ERP);7400;7721.46;321.46;4.34;30;23;76.67;90.0
+2025-09;Compras;CC-203;Fretes e logística;12200;13571.52;1371.52;11.24;57;43;75.44;90.0
+2025-09;Facilities;CC-301;Manutenção predial;16300;16867.28;567.28;3.48;87;67;77.01;90.0
+2025-09;Facilities;CC-302;Energia e utilidades;14700;16356.32;1656.32;11.27;26;20;76.92;90.0
+2025-09;Facilities;CC-303;Limpeza e conservação;9800;10166.19;366.19;3.74;50;38;76.0;90.0
+2025-10;Administrativo;CC-101;Pessoal administrativo;25000;24820.27;-179.73;-0.72;41;33;80.49;90.0
+2025-10;Administrativo;CC-102;Materiais e escritório;5000;5321.87;321.87;6.44;75;58;77.33;90.0
+2025-10;Administrativo;CC-103;Serviços de terceiros;11700;12206.18;506.18;4.33;43;33;76.74;90.0
+2025-10;Compras;CC-201;Equipe de compras;21700;22167.02;467.02;2.15;99;79;79.8;90.0
+2025-10;Compras;CC-202;Sistemas e licenças (ERP);7500;7658.14;158.14;2.11;27;22;81.48;90.0
+2025-10;Compras;CC-203;Fretes e logística;12500;13238.59;738.59;5.91;55;44;80.0;90.0
+2025-10;Facilities;CC-301;Manutenção predial;16700;16928.62;228.62;1.37;92;70;76.09;90.0
+2025-10;Facilities;CC-302;Energia e utilidades;15000;16383.42;1383.42;9.22;25;19;76.0;90.0
+2025-10;Facilities;CC-303;Limpeza e conservação;10000;10128.89;128.89;1.29;54;43;79.63;90.0
+2025-11;Administrativo;CC-101;Pessoal administrativo;25500;25690.54;190.54;0.75;45;35;77.78;90.0
+2025-11;Administrativo;CC-102;Materiais e escritório;5100;5347.09;247.09;4.84;61;50;81.97;90.0
+2025-11;Administrativo;CC-103;Serviços de terceiros;11900;12049.46;149.46;1.26;36;29;80.56;90.0
+2025-11;Compras;CC-201;Equipe de compras;22100;21054.23;-1045.77;-4.73;98;79;80.61;90.0
+2025-11;Compras;CC-202;Sistemas e licenças (ERP);7600;7853.03;253.03;3.33;29;23;79.31;90.0
+2025-11;Compras;CC-203;Fretes e logística;12800;13451.14;651.14;5.09;65;54;83.08;90.0
+2025-11;Facilities;CC-301;Manutenção predial;17000;16855.21;-144.79;-0.85;97;80;82.47;90.0
+2025-11;Facilities;CC-302;Energia e utilidades;15300;16556.71;1256.71;8.21;22;18;81.82;90.0
+2025-11;Facilities;CC-303;Limpeza e conservação;10200;10172.6;-27.4;-0.27;52;42;80.77;90.0
+2025-12;Administrativo;CC-101;Pessoal administrativo;26500;25984.64;-515.36;-1.94;51;41;80.39;90.0
+2025-12;Administrativo;CC-102;Materiais e escritório;5300;5346.86;46.86;0.88;74;61;82.43;90.0
+2025-12;Administrativo;CC-103;Serviços de terceiros;12400;12424.52;24.52;0.2;36;29;80.56;90.0
+2025-12;Compras;CC-201;Equipe de compras;23000;21521.24;-1478.76;-6.43;100;82;82.0;90.0
+2025-12;Compras;CC-202;Sistemas e licenças (ERP);8000;7829.61;-170.39;-2.13;27;21;77.78;90.0
+2025-12;Compras;CC-203;Fretes e logística;13200;13804.61;604.61;4.58;58;48;82.76;90.0
+2025-12;Facilities;CC-301;Manutenção predial;17700;17548.78;-151.22;-0.85;90;72;80.0;90.0
+2025-12;Facilities;CC-302;Energia e utilidades;15900;16622.84;722.84;4.55;23;19;82.61;90.0
+2025-12;Facilities;CC-303;Limpeza e conservação;10600;10853.91;253.91;2.4;62;51;82.26;90.0
+2026-01;Administrativo;CC-101;Pessoal administrativo;24000;23546.17;-453.83;-1.89;50;42;84.0;90.0
+2026-01;Administrativo;CC-102;Materiais e escritório;4800;4980.04;180.04;3.75;77;66;85.71;90.0
+2026-01;Administrativo;CC-103;Serviços de terceiros;11200;10548.54;-651.46;-5.82;37;31;83.78;90.0
+2026-01;Compras;CC-201;Equipe de compras;20800;18818.52;-1981.48;-9.53;82;66;80.49;90.0
+2026-01;Compras;CC-202;Sistemas e licenças (ERP);7200;7021.08;-178.92;-2.49;33;27;81.82;90.0
+2026-01;Compras;CC-203;Fretes e logística;12000;12603.0;603.0;5.03;66;57;86.36;90.0
+2026-01;Facilities;CC-301;Manutenção predial;16000;15323.48;-676.52;-4.23;96;80;83.33;90.0
+2026-01;Facilities;CC-302;Energia e utilidades;14400;15054.03;654.03;4.54;25;21;84.0;90.0
+2026-01;Facilities;CC-303;Limpeza e conservação;9600;9105.14;-494.86;-5.15;51;42;82.35;90.0
+2026-02;Administrativo;CC-101;Pessoal administrativo;24500;22823.29;-1676.71;-6.84;47;39;82.98;90.0
+2026-02;Administrativo;CC-102;Materiais e escritório;4900;4945.33;45.33;0.93;73;61;83.56;90.0
+2026-02;Administrativo;CC-103;Serviços de terceiros;11400;10577.07;-822.93;-7.22;40;33;82.5;90.0
+2026-02;Compras;CC-201;Equipe de compras;21200;20138.78;-1061.22;-5.01;100;88;88.0;90.0
+2026-02;Compras;CC-202;Sistemas e licenças (ERP);7400;7134.66;-265.34;-3.59;28;24;85.71;90.0
+2026-02;Compras;CC-203;Fretes e logística;12200;12362.61;162.61;1.33;52;45;86.54;90.0
+2026-02;Facilities;CC-301;Manutenção predial;16300;14953.11;-1346.89;-8.26;82;72;87.8;90.0
+2026-02;Facilities;CC-302;Energia e utilidades;14700;15072.12;372.12;2.53;24;20;83.33;90.0
+2026-02;Facilities;CC-303;Limpeza e conservação;9800;9252.23;-547.77;-5.59;49;41;83.67;90.0
+2026-03;Administrativo;CC-101;Pessoal administrativo;25000;23212.67;-1787.33;-7.15;44;39;88.64;90.0
+2026-03;Administrativo;CC-102;Materiais e escritório;5000;4759.84;-240.16;-4.8;63;55;87.3;90.0
+2026-03;Administrativo;CC-103;Serviços de terceiros;11700;10619.67;-1080.33;-9.23;42;36;85.71;90.0
+2026-03;Compras;CC-201;Equipe de compras;21700;19651.52;-2048.48;-9.44;93;81;87.1;90.0
+2026-03;Compras;CC-202;Sistemas e licenças (ERP);7500;7042.08;-457.92;-6.11;27;24;88.89;90.0
+2026-03;Compras;CC-203;Fretes e logística;12500;12854.24;354.24;2.83;64;54;84.38;90.0
+2026-03;Facilities;CC-301;Manutenção predial;16700;14860.82;-1839.18;-11.01;85;75;88.24;90.0
+2026-03;Facilities;CC-302;Energia e utilidades;15000;15347.0;347.0;2.31;24;21;87.5;90.0
+2026-03;Facilities;CC-303;Limpeza e conservação;10000;9746.56;-253.44;-2.53;53;45;84.91;90.0
+2026-04;Administrativo;CC-101;Pessoal administrativo;25000;22565.06;-2434.94;-9.74;48;41;85.42;90.0
+2026-04;Administrativo;CC-102;Materiais e escritório;5000;4667.19;-332.81;-6.66;63;57;90.48;90.0
+2026-04;Administrativo;CC-103;Serviços de terceiros;11700;10838.72;-861.28;-7.36;39;36;92.31;90.0
+2026-04;Compras;CC-201;Equipe de compras;21700;19028.5;-2671.5;-12.31;83;71;85.54;90.0
+2026-04;Compras;CC-202;Sistemas e licenças (ERP);7500;6914.25;-585.75;-7.81;32;29;90.62;90.0
+2026-04;Compras;CC-203;Fretes e logística;12500;12661.19;161.19;1.29;54;47;87.04;90.0
+2026-04;Facilities;CC-301;Manutenção predial;16700;14571.96;-2128.04;-12.74;92;80;86.96;90.0
+2026-04;Facilities;CC-302;Energia e utilidades;15000;15681.46;681.46;4.54;24;21;87.5;90.0
+2026-04;Facilities;CC-303;Limpeza e conservação;10000;9664.87;-335.13;-3.35;59;52;88.14;90.0
+2026-05;Administrativo;CC-101;Pessoal administrativo;25000;22078.12;-2921.88;-11.69;51;46;90.2;90.0
+2026-05;Administrativo;CC-102;Materiais e escritório;5000;4914.4;-85.6;-1.71;73;67;91.78;90.0
+2026-05;Administrativo;CC-103;Serviços de terceiros;11700;10589.38;-1110.62;-9.49;43;39;90.7;90.0
+2026-05;Compras;CC-201;Equipe de compras;21700;18916.9;-2783.1;-12.83;108;94;87.04;90.0
+2026-05;Compras;CC-202;Sistemas e licenças (ERP);7500;6969.62;-530.38;-7.07;29;27;93.1;90.0
+2026-05;Compras;CC-203;Fretes e logística;12500;12101.31;-398.69;-3.19;53;48;90.57;90.0
+2026-05;Facilities;CC-301;Manutenção predial;16700;15537.7;-1162.3;-6.96;77;69;89.61;90.0
+2026-05;Facilities;CC-302;Energia e utilidades;15000;15172.69;172.69;1.15;25;23;92.0;90.0
+2026-05;Facilities;CC-303;Limpeza e conservação;10000;9312.28;-687.72;-6.88;49;45;91.84;90.0
+2026-06;Administrativo;CC-101;Pessoal administrativo;25000;22339.69;-2660.31;-10.64;47;43;91.49;90.0
+2026-06;Administrativo;CC-102;Materiais e escritório;5000;4652.19;-347.81;-6.96;77;72;93.51;90.0
+2026-06;Administrativo;CC-103;Serviços de terceiros;11700;10524.26;-1175.74;-10.05;40;38;95.0;90.0
+2026-06;Compras;CC-201;Equipe de compras;21700;18834.11;-2865.89;-13.21;100;91;91.0;90.0
+2026-06;Compras;CC-202;Sistemas e licenças (ERP);7500;7104.23;-395.77;-5.28;27;24;88.89;90.0
+2026-06;Compras;CC-203;Fretes e logística;12500;11933.04;-566.96;-4.54;60;57;95.0;90.0
+2026-06;Facilities;CC-301;Manutenção predial;16700;15138.5;-1561.5;-9.35;74;68;91.89;90.0
+2026-06;Facilities;CC-302;Energia e utilidades;15000;14861.69;-138.31;-0.92;26;24;92.31;90.0
+2026-06;Facilities;CC-303;Limpeza e conservação;10000;9328.99;-671.01;-6.71;49;46;93.88;90.0

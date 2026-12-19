@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel Executivo — Controle Orçamentário, Custos e SLAs</title>
+<meta name="description" content="Dashboard interativo de Orçado x Realizado, desvios por centro de custo e cumprimento de SLAs (dados fictícios).">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+  .toolbar { display:flex; justify-content:space-between; align-items:end; gap:16px; flex-wrap:wrap; }
+  .chart-box.tall { height: 340px; }
+  .legend-note { font-size:.75rem; color:var(--slate-500); margin-top:6px; }
+  .pill-good { color: var(--good); font-weight:600; }
+  .pill-bad { color: var(--bad); font-weight:600; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html">← Portfólio</a>
+    <nav>
+      <a data-gh="projeto-1-painel-orcamentario-slas/README.md" href="README.md">Estudo de caso</a>
+      <a data-gh="projeto-1-painel-orcamentario-slas/dax_powerbi.md" href="dax_powerbi.md">Fórmulas DAX</a>
+      <a href="data/orcamento_slas.csv" download>Baixar base (CSV)</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero mt0">
+  <div class="wrap">
+    <div class="eyebrow">Projeto 1 · 2025 – 2026 · Gestão Orçamentária & Operações</div>
+    <h1>Painel Executivo de Controle Orçamentário, Custos e SLAs</h1>
+    <p>Acompanhamento mensal de Orçado x Realizado para 3 unidades internas (Administrativo, Compras e Facilities),
+      desvios por centro de custo e evolução do cumprimento de SLAs de atendimento interno.</p>
+    <div class="notice">Dados 100% fictícios e anonimizados, gerados para fins de demonstração. Nenhuma informação corporativa real.</div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="card">
+    <div class="toolbar">
+      <div class="filters">
+        <label>Unidade
+          <select id="fUnidade">
+            <option value="">Todas as unidades</option>
+          </select>
+        </label>
+        <label>De
+          <select id="fIni"></select>
+        </label>
+        <label>Até
+          <select id="fFim"></select>
+        </label>
+        <button type="button" id="btnReset" class="btn ghost">Limpar filtros</button>
+      </div>
+      <small id="escopo" class="muted"></small>
+    </div>
+  </section>
+
+  <section class="grid kpi" id="kpis"></section>
+
+  <section class="grid two">
+    <div class="card chart-card">
+      <h3>Orçado x Realizado por mês</h3>
+      <div class="sub">Barras: valores mensais (R$) · Linha: % de execução orçamentária</div>
+      <div class="chart-box"><canvas id="chMensal"></canvas></div>
+    </div>
+    <div class="card chart-card">
+      <h3>Desvio por centro de custo</h3>
+      <div class="sub">Realizado − Orçado no período (R$). Vermelho = acima do orçamento</div>
+      <div class="chart-box"><canvas id="chDesvio"></canvas></div>
+    </div>
+    <div class="card chart-card">
+      <h3>Cumprimento de SLA</h3>
+      <div class="sub">% de chamados atendidos no prazo vs. meta de 90%</div>
+      <div class="chart-box"><canvas id="chSla"></canvas></div>
+    </div>
+    <div class="card chart-card">
+      <h3>Composição do realizado</h3>
+      <div class="sub" id="subComp">Participação no custo realizado do período</div>
+      <div class="chart-box"><canvas id="chComp"></canvas></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Detalhamento por centro de custo</h3>
+    <div class="table-scroll">
+      <table id="tabela">
+        <thead><tr>
+          <th>Unidade</th><th>Centro de custo</th><th class="num">Orçado</th><th class="num">Realizado</th>
+          <th class="num">Desvio (R$)</th><th class="num">Desvio (%)</th><th class="num">SLA no prazo</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="legend-note">“Redução de custo” compara a média mensal dos 3 últimos meses com a dos 3 primeiros meses do período filtrado.
+      “Evolução do SLA” compara o último mês com o primeiro (em pontos percentuais).</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">Estudo de caso de portfólio · Dados fictícios · Construído com HTML, CSS, JavaScript e Chart.js ·
+    Réplica em Power BI documentada em <a data-gh="projeto-1-painel-orcamentario-slas/dax_powerbi.md" href="dax_powerbi.md">dax_powerbi.md</a></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="../assets/js/links.js"></script>
+<script src="data/orcamento_slas.js"></script>
+<script>
+(function () {
+  const DATA = window.ORCAMENTO_SLAS || [];
+  const C = { navy:'#162F54', navy5:'#2F5A93', navy3:'#7F9CC4', slate:'#64748B', slate3:'#CBD5E1', good:'#1F7A55', bad:'#A93226', warn:'#A4610B' };
+  const UNI_COR = { 'Administrativo': '#162F54', 'Compras': '#2F5A93', 'Facilities': '#7F9CC4' };
+  const NOMES_MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  const brl = v => v.toLocaleString('pt-BR', { style:'currency', currency:'BRL', maximumFractionDigits:0 });
+  const brlK = v => 'R$ ' + (v/1000).toLocaleString('pt-BR', { maximumFractionDigits:0 }) + ' mil';
+  const pct = (v, d=1) => v.toLocaleString('pt-BR', { minimumFractionDigits:d, maximumFractionDigits:d }) + '%';
+  const rotMes = m => { const [a, mm] = m.split('-'); return NOMES_MES[+mm-1] + '/' + a.slice(2); };
+
+  const meses = [...new Set(DATA.map(d => d.mes))].sort();
+  const unidades = [...new Set(DATA.map(d => d.unidade))];
+
+  const fU = document.getElementById('fUnidade'), fI = document.getElementById('fIni'), fF = document.getElementById('fFim');
+  unidades.forEach(u => fU.add(new Option(u, u)));
+  meses.forEach(m => { fI.add(new Option(rotMes(m), m)); fF.add(new Option(rotMes(m), m)); });
+  fI.value = meses[0]; fF.value = meses[meses.length-1];
+
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.color = C.slate;
+  Chart.defaults.plugins.legend.labels.boxWidth = 12;
+  Chart.defaults.maintainAspectRatio = false;
+
+  const charts = {};
+  function chart(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
+
+  const sum = (arr, k) => arr.reduce((s, d) => s + d[k], 0);
+  const groupBy = (arr, key) => arr.reduce((acc, d) => ((acc[d[key]] = acc[d[key]] || []).push(d), acc), {});
+
+  function render() {
+    let ini = fI.value, fim = fF.value;
+    if (ini > fim) { [ini, fim] = [fim, ini]; fI.value = ini; fF.value = fim; }
+    const unidade = fU.value;
+    const rows = DATA.filter(d => d.mes >= ini && d.mes <= fim && (!unidade || d.unidade === unidade));
+    const mesesSel = meses.filter(m => m >= ini && m <= fim);
+    document.getElementById('escopo').textContent =
+      `${unidade || 'Todas as unidades'} · ${rotMes(ini)} a ${rotMes(fim)} · ${mesesSel.length} meses · ${rows.length} registros`;
+
+    // KPIs
+    const orc = sum(rows, 'orcado'), real = sum(rows, 'realizado'), desv = real - orc;
+    const porMes = groupBy(rows, 'mes');
+    const realMes = mesesSel.map(m => sum(porMes[m] || [], 'realizado'));
+    const orcMes = mesesSel.map(m => sum(porMes[m] || [], 'orcado'));
+    const slaMes = mesesSel.map(m => { const r = porMes[m] || []; return sum(r, 'chamados_no_prazo') / sum(r, 'chamados_total') * 100; });
+    const n = Math.min(3, Math.floor(mesesSel.length / 2));
+    let reducao = null;
+    if (n >= 1) {
+      const a = realMes.slice(0, n).reduce((s, v) => s + v, 0) / n;
+      const b = realMes.slice(-n).reduce((s, v) => s + v, 0) / n;
+      reducao = (b / a - 1) * 100;
+    }
+    const slaIni = slaMes[0], slaFim = slaMes[slaMes.length - 1];
+    const slaPeriodo = sum(rows, 'chamados_no_prazo') / sum(rows, 'chamados_total') * 100;
+
+    const kpis = [
+      { label:'Orçado no período', value: brl(orc), delta: `${mesesSel.length} meses · média ${brlK(orc / mesesSel.length)}/mês`, cls:'neutral' },
+      { label:'Realizado no período', value: brl(real), delta: `Execução de ${pct(real / orc * 100)} do orçamento`, cls: real <= orc ? 'good' : 'bad' },
+      { label:'Desvio orçamentário', value: (desv > 0 ? '+' : '') + brl(desv), delta: (desv > 0 ? 'Acima' : 'Abaixo') + ` do orçado (${desv > 0 ? '+' : ''}${pct(desv / orc * 100)})`, cls: desv <= 0 ? 'good' : 'bad' },
+      { label:'Redução de custo operacional', value: reducao === null ? '—' : (reducao > 0 ? '+' : '') + pct(reducao), delta: reducao === null ? 'Selecione 2+ meses' : `Média dos ${n} últimos vs. ${n} primeiros meses`, cls: reducao === null ? 'neutral' : reducao <= 0 ? 'good' : 'bad' },
+      { label:'Evolução do SLA', value: mesesSel.length > 1 ? ((slaFim - slaIni) >= 0 ? '+' : '') + (slaFim - slaIni).toLocaleString('pt-BR', {maximumFractionDigits:1}) + ' p.p.' : '—', delta: `${pct(slaIni)} → ${pct(slaFim)} · média ${pct(slaPeriodo)}`, cls: slaFim >= slaIni ? 'good' : 'bad' },
+    ];
+    document.getElementById('kpis').innerHTML = kpis.map(k =>
+      `<div class="card kpi-card"><div class="label">${k.label}</div><div class="value">${k.value}</div><div class="delta ${k.cls}">${k.delta}</div></div>`).join('');
+
+    // 1. Orçado x Realizado
+    chart('chMensal', {
+      data: {
+        labels: mesesSel.map(rotMes),
+        datasets: [
+          { type:'bar', label:'Orçado', data: orcMes, backgroundColor: C.slate3, borderRadius: 3, yAxisID:'y', order: 2 },
+          { type:'bar', label:'Realizado', data: realMes, backgroundColor: C.navy, borderRadius: 3, yAxisID:'y', order: 2 },
+          { type:'line', label:'% Execução', data: realMes.map((v, i) => v / orcMes[i] * 100), borderColor: C.warn, backgroundColor: C.warn, yAxisID:'y1', tension:.3, pointRadius:3, order: 1 },
+        ]
+      },
+      options: {
+        interaction: { mode:'index', intersect:false },
+        scales: {
+          y: { ticks: { callback: v => brlK(v) }, grid: { color:'#EEF2F7' } },
+          y1: { position:'right', grid: { display:false }, ticks: { callback: v => v + '%' }, suggestedMin: 85, suggestedMax: 110 },
+          x: { grid: { display:false } }
+        },
+        plugins: { tooltip: { callbacks: { label: c => c.dataset.yAxisID === 'y1' ? `${c.dataset.label}: ${pct(c.parsed.y)}` : `${c.dataset.label}: ${brl(c.parsed.y)}` } } }
+      }
+    });
+
+    // 2. Desvio por centro de custo
+    const porCC = groupBy(rows, 'cod_centro_custo');
+    const ccs = Object.keys(porCC).sort().map(cod => {
+      const r = porCC[cod];
+      const o = sum(r, 'orcado'), re = sum(r, 'realizado');
+      return { cod, nome: r[0].centro_custo, unidade: r[0].unidade, orc: o, real: re, desv: re - o,
+               sla: sum(r, 'chamados_no_prazo') / sum(r, 'chamados_total') * 100 };
+    });
+    chart('chDesvio', {
+      type: 'bar',
+      data: { labels: ccs.map(c => c.nome), datasets: [{ label:'Desvio (R$)', data: ccs.map(c => c.desv),
+        backgroundColor: ccs.map(c => c.desv > 0 ? C.bad : C.good), borderRadius: 3 }] },
+      options: {
+        indexAxis: 'y',
+        scales: { x: { ticks: { callback: v => brlK(v) }, grid: { color:'#EEF2F7' } }, y: { grid: { display:false }, ticks: { font: { size: 11 } } } },
+        plugins: { legend: { display:false }, tooltip: { callbacks: { label: c => `${brl(c.parsed.x)} (${pct(c.parsed.x / ccs[c.dataIndex].orc * 100)})` } } }
+      }
+    });
+
+    // 3. SLA por unidade
+    const unidadesSel = unidade ? [unidade] : unidades;
+    const dsSla = unidadesSel.map(u => ({
+      label: u, borderColor: UNI_COR[u], backgroundColor: UNI_COR[u], tension: .3, pointRadius: 3,
+      data: mesesSel.map(m => { const r = (porMes[m] || []).filter(d => d.unidade === u); return r.length ? sum(r, 'chamados_no_prazo') / sum(r, 'chamados_total') * 100 : null; })
+    }));
+    dsSla.push({ label:'Meta (90%)', data: mesesSel.map(() => 90), borderColor: C.bad, borderDash:[6, 4], pointRadius: 0, borderWidth: 1.5 });
+    chart('chSla', {
+      type: 'line',
+      data: { labels: mesesSel.map(rotMes), datasets: dsSla },
+      options: {
+        interaction: { mode:'index', intersect:false },
+        scales: { y: { suggestedMin: 65, suggestedMax: 100, ticks: { callback: v => v + '%' }, grid: { color:'#EEF2F7' } }, x: { grid: { display:false } } },
+        plugins: { tooltip: { callbacks: { label: c => `${c.dataset.label}: ${pct(c.parsed.y)}` } } }
+      }
+    });
+
+    // 4. Composição do realizado
+    let compLabels, compVals, compCores;
+    if (unidade) {
+      compLabels = ccs.map(c => c.nome); compVals = ccs.map(c => c.real);
+      compCores = [C.navy, C.navy5, C.navy3];
+      document.getElementById('subComp').textContent = `Participação dos centros de custo de ${unidade} no realizado`;
+    } else {
+      const porU = groupBy(rows, 'unidade');
+      compLabels = unidades; compVals = unidades.map(u => sum(porU[u] || [], 'realizado'));
+      compCores = unidades.map(u => UNI_COR[u]);
+      document.getElementById('subComp').textContent = 'Participação de cada unidade no custo realizado do período';
+    }
+    const totComp = compVals.reduce((s, v) => s + v, 0);
+    chart('chComp', {
+      type: 'doughnut',
+      data: { labels: compLabels, datasets: [{ data: compVals, backgroundColor: compCores, borderColor:'#fff', borderWidth: 2 }] },
+      options: { cutout: '58%', plugins: { legend: { position:'right' }, tooltip: { callbacks: { label: c => `${c.label}: ${brl(c.parsed)} (${pct(c.parsed / totComp * 100)})` } } } }
+    });
+
+    // Tabela
+    document.querySelector('#tabela tbody').innerHTML = ccs.map(c => {
+      const dp = c.desv / c.orc * 100;
+      return `<tr><td>${c.unidade}</td><td>${c.cod} · ${c.nome}</td><td class="num">${brl(c.orc)}</td><td class="num">${brl(c.real)}</td>
+        <td class="num ${c.desv > 0 ? 'pill-bad' : 'pill-good'}">${c.desv > 0 ? '+' : ''}${brl(c.desv)}</td>
+        <td class="num ${c.desv > 0 ? 'pill-bad' : 'pill-good'}">${dp > 0 ? '+' : ''}${pct(dp)}</td>
+        <td class="num ${c.sla >= 90 ? 'pill-good' : ''}">${pct(c.sla)}</td></tr>`;
+    }).join('') + `<tr><td colspan="2"><strong>Total</strong></td><td class="num"><strong>${brl(orc)}</strong></td><td class="num"><strong>${brl(real)}</strong></td>
+        <td class="num"><strong>${desv > 0 ? '+' : ''}${brl(desv)}</strong></td><td class="num"><strong>${desv > 0 ? '+' : ''}${pct(desv / orc * 100)}</strong></td><td class="num"><strong>${pct(slaPeriodo)}</strong></td></tr>`;
+  }
+
+  [fU, fI, fF].forEach(el => el.addEventListener('change', render));
+  document.getElementById('btnReset').addEventListener('click', () => { fU.value = ''; fI.value = meses[0]; fF.value = meses[meses.length - 1]; render(); });
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,752 @@
+﻿id_lancamento;data_lancamento;documento;contraparte;categoria;centro_custo;tipo;valor;status_erp
+ERP-00060;2025-03-03;NFS-291464;Cliente Cerrado Agro;Recebimento de Clientes;CC-203;Crédito;514,66;Liquidado
+ERP-00066;2025-03-03;NFS-682241;Cliente Boreal Indústria;Recebimento de Clientes;CC-102;Crédito;1111,44;Liquidado
+ERP-00086;2025-03-03;NF-100330;Lambda Consultoria Contábil;Fretes;CC-302;Débito;771,49;Liquidado
+ERP-00089;2025-03-03;NFS-737689;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;1009,33;Liquidado
+ERP-00091;2025-03-03;NFS-422068;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;940,63;Liquidado
+ERP-00092;2025-03-03;NFS-408737;Cliente Boreal Indústria;Recebimento de Clientes;CC-101;Crédito;626,46;Liquidado
+ERP-00143;2025-03-03;NF-789980;Eta Energia Distribuidora;Impostos e Taxas;CC-201;Débito;1861,32;Liquidado
+ERP-00146;2025-03-03;NFS-296978;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;409,99;Liquidado
+ERP-00189;2025-03-03;FAT-342135;Ômicron Software ERP;Fornecedores - Materiais;CC-203;Débito;1041,97;Liquidado
+ERP-00212;2025-03-03;FAT-233587;Pi Logística Integrada;Impostos e Taxas;CC-203;Débito;5828,89;Liquidado
+ERP-00279;2025-03-03;NF-629861;Kappa Locação de Equipamentos;Impostos e Taxas;CC-201;Débito;262,37;Liquidado
+ERP-00287;2025-03-03;FAT-193871;Delta Tecnologia Ltda;Software e Licenças;CC-203;Débito;1080,64;Liquidado
+ERP-00326;2025-03-03;NF-155096;Teta Limpeza e Conservação;Fretes;CC-101;Débito;575,93;Liquidado
+ERP-00332;2025-03-03;NFS-950057;Cliente Cerrado Agro;Recebimento de Clientes;CC-101;Crédito;1091,95;Liquidado
+ERP-00335;2025-03-03;NF-668938;Ni Alimentação Corporativa;Fretes;CC-302;Débito;774,25;Liquidado
+ERP-00348;2025-03-03;NF-255731;Rô Segurança Patrimonial;Fretes;CC-201;Débito;751,04;Liquidado
+ERP-00363;2025-03-03;NFS-218796;Cliente Cerrado Agro;Recebimento de Clientes;CC-203;Crédito;1089,1;Liquidado
+ERP-00375;2025-03-03;BOL-363655;Kappa Locação de Equipamentos;Serviços de Terceiros;CC-201;Débito;1332,35;Liquidado
+ERP-00381;2025-03-03;FAT-278111;Iota Telecom S.A.;Fornecedores - Materiais;CC-302;Débito;1834,71;Liquidado
+ERP-00384;2025-03-03;NF-158192;Gama Transportes S.A.;Software e Licenças;CC-101;Débito;352,47;Liquidado
+ERP-00389;2025-03-03;NFS-126005;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;888,62;Liquidado
+ERP-00408;2025-03-03;BOL-212599;Ômicron Software ERP;Utilidades (energia/telecom);CC-302;Débito;323,96;Liquidado
+ERP-00421;2025-03-03;BOL-207543;Kappa Locação de Equipamentos;Manutenção;CC-102;Débito;1189,18;Liquidado
+ERP-00439;2025-03-03;NF-652076;Iota Telecom S.A.;Manutenção;CC-302;Débito;1387,55;Liquidado
+ERP-00457;2025-03-03;BOL-434173;Épsilon Manutenção Predial;Software e Licenças;CC-203;Débito;1331,87;Liquidado
+ERP-00509;2025-03-03;NF-483918;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-201;Débito;888,06;Liquidado
+ERP-00513;2025-03-03;NF-466535;Teta Limpeza e Conservação;Fretes;CC-102;Débito;490,41;Liquidado
+ERP-00514;2025-03-03;NF-650079;Épsilon Manutenção Predial;Serviços de Terceiros;CC-101;Débito;1891,46;Liquidado
+ERP-00519;2025-03-03;NF-409645;Zeta Papelaria Comercial;Utilidades (energia/telecom);CC-102;Débito;462,73;Liquidado
+ERP-00520;2025-03-03;NFS-243550;Cliente Cerrado Agro;Recebimento de Clientes;CC-201;Crédito;1192,61;Liquidado
+ERP-00532;2025-03-03;NFS-107129;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;726,56;Liquidado
+ERP-00536;2025-03-03;NF-915674;Beta Serviços Gerais ME;Serviços de Terceiros;CC-301;Débito;736,21;Liquidado
+ERP-00546;2025-03-03;BOL-292190;Kappa Locação de Equipamentos;Utilidades (energia/telecom);CC-203;Débito;387,13;Liquidado
+ERP-00556;2025-03-03;NF-392120;Lambda Consultoria Contábil;Impostos e Taxas;CC-101;Débito;400,89;Liquidado
+ERP-00596;2025-03-03;BOL-865496;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-302;Débito;895,77;Liquidado
+ERP-00612;2025-03-03;NF-232067;Zeta Papelaria Comercial;Fretes;CC-301;Débito;184,68;Liquidado
+ERP-00627;2025-03-03;NFS-116159;Cliente Granito Construções;Recebimento de Clientes;CC-201;Crédito;2548,61;Liquidado
+ERP-00636;2025-03-03;NF-619068;Alfa Suprimentos Ltda;Fornecedores - Materiais;CC-301;Débito;1172,29;Liquidado
+ERP-00672;2025-03-03;NF-986470;Ômicron Software ERP;Fretes;CC-101;Débito;592,62;Liquidado
+ERP-00687;2025-03-03;NFS-778975;Cliente Horizonte Saúde;Recebimento de Clientes;CC-101;Crédito;2888,31;Liquidado
+ERP-00693;2025-03-03;NF-259911;Pi Logística Integrada;Utilidades (energia/telecom);CC-301;Débito;2024,25;Liquidado
+ERP-00025;2025-03-04;FAT-278986;Lambda Consultoria Contábil;Manutenção;CC-301;Débito;1447,18;Liquidado
+ERP-00052;2025-03-04;NF-510875;Pi Logística Integrada;Utilidades (energia/telecom);CC-301;Débito;335,43;Liquidado
+ERP-00053;2025-03-04;NF-674679;Ni Alimentação Corporativa;Impostos e Taxas;CC-302;Débito;557,28;Liquidado
+ERP-00076;2025-03-04;NF-482509;Gama Transportes S.A.;Fornecedores - Materiais;CC-301;Débito;588,71;Liquidado
+ERP-00077;2025-03-04;FAT-580359;Kappa Locação de Equipamentos;Fornecedores - Materiais;CC-101;Débito;421,37;Liquidado
+ERP-00100;2025-03-04;NFS-395968;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-201;Crédito;1189,07;Liquidado
+ERP-00119;2025-03-04;FAT-737014;Teta Limpeza e Conservação;Fornecedores - Materiais;CC-101;Débito;546,67;Liquidado
+ERP-00162;2025-03-04;FAT-656805;Ni Alimentação Corporativa;Software e Licenças;CC-101;Débito;320,35;Liquidado
+ERP-00202;2025-03-04;BOL-682746;Ni Alimentação Corporativa;Folha - Benefícios;CC-302;Débito;2385,49;Liquidado
+ERP-00234;2025-03-04;BOL-969199;Iota Telecom S.A.;Manutenção;CC-302;Débito;831,52;Liquidado
+ERP-00241;2025-03-04;FAT-321317;Alfa Suprimentos Ltda;Fretes;CC-203;Débito;318,65;Liquidado
+ERP-00252;2025-03-04;NF-878864;Épsilon Manutenção Predial;Serviços de Terceiros;CC-203;Débito;885,19;Liquidado
+ERP-00285;2025-03-04;NFS-977326;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;404,24;Liquidado
+ERP-00301;2025-03-04;FAT-930773;Lambda Consultoria Contábil;Fornecedores - Materiais;CC-301;Débito;655,74;Liquidado
+ERP-00303;2025-03-04;NF-288361;Épsilon Manutenção Predial;Serviços de Terceiros;CC-102;Débito;392,29;Liquidado
+ERP-00357;2025-03-04;NFS-936232;Cliente Boreal Indústria;Recebimento de Clientes;CC-302;Crédito;541,04;Liquidado
+ERP-00377;2025-03-04;NFS-194601;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;907,58;Liquidado
+ERP-00378;2025-03-04;FAT-228710;Zeta Papelaria Comercial;Fretes;CC-301;Débito;226,73;Liquidado
+ERP-00383;2025-03-04;NF-267372;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-101;Débito;418,43;Liquidado
+ERP-00426;2025-03-04;NFS-377463;Cliente Dunas Varejo;Recebimento de Clientes;CC-102;Crédito;2101,45;Liquidado
+ERP-00432;2025-03-04;BOL-546397;Rô Segurança Patrimonial;Utilidades (energia/telecom);CC-301;Débito;742,4;Liquidado
+ERP-00438;2025-03-04;NF-160318;Épsilon Manutenção Predial;Folha - Benefícios;CC-203;Débito;1436,96;Liquidado
+ERP-00455;2025-03-04;BOL-120955;Kappa Locação de Equipamentos;Folha - Benefícios;CC-203;Débito;926,21;Liquidado
+ERP-00478;2025-03-04;NF-600654;Delta Tecnologia Ltda;Serviços de Terceiros;CC-203;Débito;550,79;Liquidado
+ERP-00482;2025-03-04;NFS-810805;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;1309,36;Liquidado
+ERP-00483;2025-03-04;NF-369524;Pi Logística Integrada;Serviços de Terceiros;CC-302;Débito;607,98;Liquidado
+ERP-00497;2025-03-04;FAT-245134;Ômicron Software ERP;Utilidades (energia/telecom);CC-203;Débito;438,24;Liquidado
+ERP-00560;2025-03-04;NFS-704078;Cliente Aurora Comércio;Recebimento de Clientes;CC-302;Crédito;1016,44;Liquidado
+ERP-00594;2025-03-04;NF-931635;Mi Seguros Gerais;Fretes;CC-201;Débito;525,47;Liquidado
+ERP-00603;2025-03-04;NF-402725;Ni Alimentação Corporativa;Software e Licenças;CC-302;Débito;920,05;Liquidado
+ERP-00624;2025-03-04;NF-324375;Kappa Locação de Equipamentos;Serviços de Terceiros;CC-101;Débito;610,05;Liquidado
+ERP-00706;2025-03-04;NF-219429;Beta Serviços Gerais ME;Manutenção;CC-203;Débito;549,02;Liquidado
+ERP-00708;2025-03-04;BOL-237792;Ômicron Software ERP;Utilidades (energia/telecom);CC-302;Débito;1378,76;Liquidado
+ERP-00713;2025-03-04;BOL-346137;Delta Tecnologia Ltda;Fornecedores - Materiais;CC-102;Débito;297,92;Liquidado
+ERP-00726;2025-03-04;NF-749480;Alfa Suprimentos Ltda;Manutenção;CC-302;Débito;337,91;Liquidado
+ERP-00735;2025-03-04;NFS-716713;Cliente Aurora Comércio;Recebimento de Clientes;CC-301;Crédito;1284,62;Liquidado
+ERP-00749;2025-03-04;NF-952688;Épsilon Manutenção Predial;Folha - Benefícios;CC-302;Débito;2165,02;Liquidado
+ERP-00001;2025-03-05;NF-501284;Rô Segurança Patrimonial;Fretes;CC-203;Débito;456,94;Liquidado
+ERP-00033;2025-03-05;NF-913281;Delta Tecnologia Ltda;Fornecedores - Materiais;CC-301;Débito;884,1;Liquidado
+ERP-00074;2025-03-05;NFS-231885;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-203;Crédito;317,8;Liquidado
+ERP-00105;2025-03-05;NFS-397892;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;2280,64;Liquidado
+ERP-00141;2025-03-05;FAT-696156;Zeta Papelaria Comercial;Utilidades (energia/telecom);CC-302;Débito;491,83;Liquidado
+ERP-00157;2025-03-05;NFS-401427;Cliente Cerrado Agro;Recebimento de Clientes;CC-301;Crédito;1183,87;Liquidado
+ERP-00161;2025-03-05;NFS-709306;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;1041,65;Liquidado
+ERP-00181;2025-03-05;FAT-795303;Zeta Papelaria Comercial;Utilidades (energia/telecom);CC-201;Débito;889,91;Liquidado
+ERP-00237;2025-03-05;NFS-190264;Cliente Horizonte Saúde;Recebimento de Clientes;CC-102;Crédito;568,28;Liquidado
+ERP-00289;2025-03-05;NF-251199;Kappa Locação de Equipamentos;Serviços de Terceiros;CC-101;Débito;1031,44;Liquidado
+ERP-00309;2025-03-05;NF-849744;Gama Transportes S.A.;Fornecedores - Materiais;CC-203;Débito;883,86;Liquidado
+ERP-00345;2025-03-05;NF-585352;Gama Transportes S.A.;Software e Licenças;CC-203;Débito;579,94;Liquidado
+ERP-00368;2025-03-05;NF-992098;Épsilon Manutenção Predial;Utilidades (energia/telecom);CC-302;Débito;815,8;Liquidado
+ERP-00370;2025-03-05;NF-408334;Iota Telecom S.A.;Software e Licenças;CC-302;Débito;814,49;Liquidado
+ERP-00406;2025-03-05;NF-951788;Iota Telecom S.A.;Folha - Benefícios;CC-102;Débito;831,08;Liquidado
+ERP-00418;2025-03-05;NF-991797;Beta Serviços Gerais ME;Software e Licenças;CC-301;Débito;472,71;Liquidado
+ERP-00428;2025-03-05;NFS-269007;Cliente Cerrado Agro;Recebimento de Clientes;CC-102;Crédito;746,36;Liquidado
+ERP-00436;2025-03-05;NFS-788671;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;2102,1;Liquidado
+ERP-00461;2025-03-05;BOL-434448;Rô Segurança Patrimonial;Utilidades (energia/telecom);CC-302;Débito;490,34;Liquidado
+ERP-00503;2025-03-05;NF-661914;Épsilon Manutenção Predial;Impostos e Taxas;CC-101;Débito;795,0;Liquidado
+ERP-00515;2025-03-05;NF-710015;Gama Transportes S.A.;Impostos e Taxas;CC-203;Débito;926,76;Liquidado
+ERP-00579;2025-03-05;NF-876747;Beta Serviços Gerais ME;Fornecedores - Materiais;CC-302;Débito;4978,82;Liquidado
+ERP-00580;2025-03-05;BOL-452099;Alfa Suprimentos Ltda;Fretes;CC-302;Débito;593,18;Liquidado
+ERP-00593;2025-03-05;BOL-920623;Delta Tecnologia Ltda;Fornecedores - Materiais;CC-101;Débito;1149,4;Liquidado
+ERP-00601;2025-03-05;NFS-273533;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;1123,08;Liquidado
+ERP-00615;2025-03-05;NFS-356247;Cliente Cerrado Agro;Recebimento de Clientes;CC-101;Crédito;612,13;Liquidado
+ERP-00628;2025-03-05;NF-774995;Beta Serviços Gerais ME;Folha - Benefícios;CC-201;Débito;1560,17;Liquidado
+ERP-00632;2025-03-05;NF-380410;Eta Energia Distribuidora;Impostos e Taxas;CC-201;Débito;2487,91;Liquidado
+ERP-00633;2025-03-05;BOL-142331;Delta Tecnologia Ltda;Impostos e Taxas;CC-203;Débito;1668,07;Liquidado
+ERP-00640;2025-03-05;FAT-118245;Lambda Consultoria Contábil;Utilidades (energia/telecom);CC-301;Débito;1840,73;Liquidado
+ERP-00645;2025-03-05;NF-108760;Beta Serviços Gerais ME;Folha - Benefícios;CC-102;Débito;1203,06;Liquidado
+ERP-00659;2025-03-05;BOL-869369;Lambda Consultoria Contábil;Impostos e Taxas;CC-201;Débito;1028,26;Liquidado
+ERP-00685;2025-03-05;FAT-843662;Mi Seguros Gerais;Fretes;CC-302;Débito;359,92;Liquidado
+ERP-00711;2025-03-05;BOL-427866;Zeta Papelaria Comercial;Impostos e Taxas;CC-301;Débito;2639,37;Liquidado
+ERP-00721;2025-03-05;NF-700565;Épsilon Manutenção Predial;Folha - Benefícios;CC-201;Débito;629,35;Liquidado
+ERP-00732;2025-03-05;BOL-677446;Beta Serviços Gerais ME;Impostos e Taxas;CC-203;Débito;1123,39;Liquidado
+ERP-00071;2025-03-06;NF-281392;Mi Seguros Gerais;Serviços de Terceiros;CC-101;Débito;1447,95;Liquidado
+ERP-00122;2025-03-06;NFS-452126;Cliente Cerrado Agro;Recebimento de Clientes;CC-203;Crédito;1331,36;Liquidado
+ERP-00132;2025-03-06;NF-890113;Teta Limpeza e Conservação;Impostos e Taxas;CC-203;Débito;1935,19;Liquidado
+ERP-00135;2025-03-06;NFS-787924;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-203;Crédito;2173,71;Liquidado
+ERP-00144;2025-03-06;FAT-955974;Zeta Papelaria Comercial;Impostos e Taxas;CC-203;Débito;783,76;Liquidado
+ERP-00158;2025-03-06;NFS-445766;Cliente Horizonte Saúde;Recebimento de Clientes;CC-203;Crédito;4133,33;Liquidado
+ERP-00159;2025-03-06;NF-549099;Rô Segurança Patrimonial;Folha - Benefícios;CC-301;Débito;1496,61;Liquidado
+ERP-00160;2025-03-06;NFS-470405;Cliente Dunas Varejo;Recebimento de Clientes;CC-203;Crédito;690,0;Liquidado
+ERP-00177;2025-03-06;FAT-976602;Rô Segurança Patrimonial;Fretes;CC-203;Débito;380,13;Liquidado
+ERP-00182;2025-03-06;BOL-471593;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-102;Débito;855,77;Liquidado
+ERP-00222;2025-03-06;NF-699289;Teta Limpeza e Conservação;Impostos e Taxas;CC-201;Débito;1173,53;Liquidado
+ERP-00230;2025-03-06;NF-367476;Ômicron Software ERP;Impostos e Taxas;CC-203;Débito;1321,92;Liquidado
+ERP-00231;2025-03-06;NF-688631;Lambda Consultoria Contábil;Fretes;CC-203;Débito;1246,85;Liquidado
+ERP-00299;2025-03-06;NF-617500;Ômicron Software ERP;Fretes;CC-302;Débito;720,92;Liquidado
+ERP-00312;2025-03-06;NF-989296;Gama Transportes S.A.;Utilidades (energia/telecom);CC-101;Débito;2838,04;Liquidado
+ERP-00321;2025-03-06;NFS-402336;Cliente Cerrado Agro;Recebimento de Clientes;CC-201;Crédito;860,77;Liquidado
+ERP-00330;2025-03-06;FAT-730970;Delta Tecnologia Ltda;Impostos e Taxas;CC-201;Débito;3084,74;Liquidado
+ERP-00336;2025-03-06;NF-573379;Teta Limpeza e Conservação;Serviços de Terceiros;CC-203;Débito;732,39;Liquidado
+ERP-00376;2025-03-06;NFS-527679;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;476,83;Liquidado
+ERP-00379;2025-03-06;NFS-816523;Cliente Farol Serviços;Recebimento de Clientes;CC-302;Crédito;2808,55;Liquidado
+ERP-00444;2025-03-06;NF-607856;Eta Energia Distribuidora;Manutenção;CC-301;Débito;296,14;Liquidado
+ERP-00477;2025-03-06;NFS-596971;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;405,25;Liquidado
+ERP-00557;2025-03-06;NF-916104;Iota Telecom S.A.;Fretes;CC-201;Débito;495,66;Liquidado
+ERP-00568;2025-03-06;BOL-500374;Iota Telecom S.A.;Folha - Benefícios;CC-101;Débito;2038,37;Liquidado
+ERP-00569;2025-03-06;BOL-521011;Kappa Locação de Equipamentos;Manutenção;CC-302;Débito;411,07;Liquidado
+ERP-00586;2025-03-06;NF-407010;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-201;Débito;84,42;Liquidado
+ERP-00592;2025-03-06;BOL-448624;Mi Seguros Gerais;Utilidades (energia/telecom);CC-102;Débito;1797,47;Liquidado
+ERP-00597;2025-03-06;NF-907694;Gama Transportes S.A.;Fretes;CC-302;Débito;417,41;Liquidado
+ERP-00605;2025-03-06;NF-169002;Mi Seguros Gerais;Fornecedores - Materiais;CC-301;Débito;1897,66;Liquidado
+ERP-00614;2025-03-06;NF-389128;Beta Serviços Gerais ME;Software e Licenças;CC-301;Débito;601,62;Liquidado
+ERP-00618;2025-03-06;NFS-472012;Cliente Cerrado Agro;Recebimento de Clientes;CC-203;Crédito;1708,82;Liquidado
+ERP-00629;2025-03-06;NFS-383850;Cliente Aurora Comércio;Recebimento de Clientes;CC-102;Crédito;707,54;Liquidado
+ERP-00637;2025-03-06;NFS-539139;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;1222,2;Liquidado
+ERP-00654;2025-03-06;NFS-986981;Cliente Cerrado Agro;Recebimento de Clientes;CC-102;Crédito;1660,17;Liquidado
+ERP-00696;2025-03-06;NFS-514834;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;837,38;Liquidado
+ERP-00741;2025-03-06;FAT-964589;Eta Energia Distribuidora;Serviços de Terceiros;CC-102;Débito;327,09;Liquidado
+ERP-00028;2025-03-07;NFS-224854;Cliente Boreal Indústria;Recebimento de Clientes;CC-101;Crédito;308,97;Liquidado
+ERP-00031;2025-03-07;NFS-380667;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-302;Crédito;570,44;Liquidado
+ERP-00056;2025-03-07;NFS-523021;Cliente Farol Serviços;Recebimento de Clientes;CC-203;Crédito;2565,34;Liquidado
+ERP-00065;2025-03-07;NF-636513;Gama Transportes S.A.;Utilidades (energia/telecom);CC-101;Débito;971,77;Liquidado
+ERP-00073;2025-03-07;NF-229716;Ni Alimentação Corporativa;Fornecedores - Materiais;CC-101;Débito;1186,3;Liquidado
+ERP-00093;2025-03-07;NF-566421;Lambda Consultoria Contábil;Serviços de Terceiros;CC-203;Débito;550,55;Liquidado
+ERP-00126;2025-03-07;BOL-133669;Teta Limpeza e Conservação;Manutenção;CC-102;Débito;376,29;Liquidado
+ERP-00138;2025-03-07;NFS-574738;Cliente Horizonte Saúde;Recebimento de Clientes;CC-101;Crédito;1266,23;Liquidado
+ERP-00139;2025-03-07;NF-410683;Teta Limpeza e Conservação;Fornecedores - Materiais;CC-203;Débito;1437,05;Liquidado
+ERP-00153;2025-03-07;BOL-709952;Ômicron Software ERP;Serviços de Terceiros;CC-301;Débito;891,31;Liquidado
+ERP-00168;2025-03-07;FAT-837210;Épsilon Manutenção Predial;Serviços de Terceiros;CC-201;Débito;680,65;Liquidado
+ERP-00170;2025-03-07;NFS-718995;Cliente Cerrado Agro;Recebimento de Clientes;CC-302;Crédito;2054,32;Liquidado
+ERP-00173;2025-03-07;NFS-917194;Cliente Aurora Comércio;Recebimento de Clientes;CC-102;Crédito;2014,4;Liquidado
+ERP-00197;2025-03-07;FAT-239412;Ni Alimentação Corporativa;Fretes;CC-301;Débito;428,39;Liquidado
+ERP-00208;2025-03-07;NF-306983;Pi Logística Integrada;Serviços de Terceiros;CC-302;Débito;418,98;Liquidado
+ERP-00216;2025-03-07;NFS-821016;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;1024,66;Liquidado
+ERP-00225;2025-03-07;BOL-223863;Kappa Locação de Equipamentos;Fretes;CC-302;Débito;451,65;Liquidado
+ERP-00247;2025-03-07;NFS-641975;Cliente Dunas Varejo;Recebimento de Clientes;CC-101;Crédito;352,3;Liquidado
+ERP-00324;2025-03-07;FAT-216455;Alfa Suprimentos Ltda;Fretes;CC-101;Débito;253,62;Liquidado
+ERP-00325;2025-03-07;BOL-252005;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-203;Débito;955,14;Liquidado
+ERP-00339;2025-03-07;NF-489655;Ni Alimentação Corporativa;Impostos e Taxas;CC-301;Débito;688,74;Liquidado
+ERP-00356;2025-03-07;FAT-202141;Mi Seguros Gerais;Fretes;CC-201;Débito;1110,37;Liquidado
+ERP-00382;2025-03-07;FAT-890897;Gama Transportes S.A.;Utilidades (energia/telecom);CC-201;Débito;473,91;Liquidado
+ERP-00397;2025-03-07;NF-201058;Teta Limpeza e Conservação;Utilidades (energia/telecom);CC-301;Débito;1082,19;Liquidado
+ERP-00448;2025-03-07;NF-674568;Mi Seguros Gerais;Utilidades (energia/telecom);CC-201;Débito;329,36;Liquidado
+ERP-00470;2025-03-07;NF-220826;Épsilon Manutenção Predial;Serviços de Terceiros;CC-101;Débito;1729,9;Liquidado
+ERP-00489;2025-03-07;NF-341756;Épsilon Manutenção Predial;Impostos e Taxas;CC-201;Débito;259,43;Liquidado
+ERP-00522;2025-03-07;NF-973127;Mi Seguros Gerais;Utilidades (energia/telecom);CC-301;Débito;1059,63;Liquidado
+ERP-00525;2025-03-07;BOL-969430;Iota Telecom S.A.;Fornecedores - Materiais;CC-302;Débito;1069,61;Liquidado
+ERP-00542;2025-03-07;NF-466536;Gama Transportes S.A.;Folha - Benefícios;CC-203;Débito;1222,96;Liquidado
+ERP-00551;2025-03-07;NF-854615;Teta Limpeza e Conservação;Utilidades (energia/telecom);CC-302;Débito;639,39;Liquidado
+ERP-00573;2025-03-07;FAT-522736;Delta Tecnologia Ltda;Fretes;CC-201;Débito;785,15;Liquidado
+ERP-00584;2025-03-07;NFS-222855;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;438,14;Liquidado
+ERP-00617;2025-03-07;NFS-619054;Cliente Boreal Indústria;Recebimento de Clientes;CC-101;Crédito;586,72;Liquidado
+ERP-00634;2025-03-07;FAT-464023;Lambda Consultoria Contábil;Software e Licenças;CC-101;Débito;3535,01;Liquidado
+ERP-00011;2025-03-10;NFS-998575;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;645,14;Liquidado
+ERP-00042;2025-03-10;FAT-515881;Delta Tecnologia Ltda;Fretes;CC-101;Débito;452,35;Liquidado
+ERP-00072;2025-03-10;FAT-665282;Pi Logística Integrada;Impostos e Taxas;CC-301;Débito;1700,87;Liquidado
+ERP-00079;2025-03-10;NFS-538067;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;679,44;Liquidado
+ERP-00084;2025-03-10;NF-677181;Kappa Locação de Equipamentos;Folha - Benefícios;CC-201;Débito;634,85;Liquidado
+ERP-00087;2025-03-10;NFS-146155;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;2060,58;Liquidado
+ERP-00148;2025-03-10;NF-581013;Kappa Locação de Equipamentos;Manutenção;CC-101;Débito;922,83;Liquidado
+ERP-00156;2025-03-10;NFS-871616;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-201;Crédito;2456,14;Liquidado
+ERP-00175;2025-03-10;BOL-894859;Beta Serviços Gerais ME;Impostos e Taxas;CC-101;Débito;1032,9;Liquidado
+ERP-00184;2025-03-10;NF-478612;Pi Logística Integrada;Utilidades (energia/telecom);CC-301;Débito;767,33;Liquidado
+ERP-00190;2025-03-10;NFS-303381;Cliente Dunas Varejo;Recebimento de Clientes;CC-201;Crédito;1384,75;Liquidado
+ERP-00260;2025-03-10;NFS-268691;Cliente Granito Construções;Recebimento de Clientes;CC-201;Crédito;658,18;Liquidado
+ERP-00294;2025-03-10;FAT-449258;Épsilon Manutenção Predial;Folha - Benefícios;CC-301;Débito;946,03;Liquidado
+ERP-00296;2025-03-10;NFS-531028;Cliente Farol Serviços;Recebimento de Clientes;CC-102;Crédito;682,8;Liquidado
+ERP-00319;2025-03-10;FAT-897492;Alfa Suprimentos Ltda;Impostos e Taxas;CC-203;Débito;859,81;Liquidado
+ERP-00373;2025-03-10;NF-687416;Delta Tecnologia Ltda;Utilidades (energia/telecom);CC-203;Débito;446,35;Liquidado
+ERP-00400;2025-03-10;NF-251513;Iota Telecom S.A.;Software e Licenças;CC-302;Débito;580,18;Liquidado
+ERP-00409;2025-03-10;NF-829299;Kappa Locação de Equipamentos;Impostos e Taxas;CC-301;Débito;977,15;Liquidado
+ERP-00413;2025-03-10;NF-160338;Beta Serviços Gerais ME;Manutenção;CC-302;Débito;528,94;Liquidado
+ERP-00420;2025-03-10;BOL-439880;Kappa Locação de Equipamentos;Folha - Benefícios;CC-302;Débito;1957,89;Liquidado
+ERP-00431;2025-03-10;NFS-534563;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;765,62;Liquidado
+ERP-00447;2025-03-10;NF-489985;Gama Transportes S.A.;Folha - Benefícios;CC-102;Débito;896,21;Liquidado
+ERP-00452;2025-03-10;BOL-258732;Rô Segurança Patrimonial;Utilidades (energia/telecom);CC-203;Débito;466,62;Liquidado
+ERP-00458;2025-03-10;FAT-905635;Teta Limpeza e Conservação;Utilidades (energia/telecom);CC-201;Débito;869,1;Liquidado
+ERP-00460;2025-03-10;NF-669736;Rô Segurança Patrimonial;Serviços de Terceiros;CC-302;Débito;443,23;Liquidado
+ERP-00463;2025-03-10;BOL-619681;Ni Alimentação Corporativa;Folha - Benefícios;CC-101;Débito;809,41;Liquidado
+ERP-00466;2025-03-10;NFS-642493;Cliente Dunas Varejo;Recebimento de Clientes;CC-203;Crédito;1142,1;Liquidado
+ERP-00484;2025-03-10;FAT-567241;Mi Seguros Gerais;Fretes;CC-102;Débito;290,1;Liquidado
+ERP-00485;2025-03-10;NFS-641196;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;1295,24;Liquidado
+ERP-00495;2025-03-10;BOL-616614;Iota Telecom S.A.;Fornecedores - Materiais;CC-203;Débito;712,23;Liquidado
+ERP-00508;2025-03-10;NFS-216656;Cliente Dunas Varejo;Recebimento de Clientes;CC-203;Crédito;996,63;Liquidado
+ERP-00521;2025-03-10;NF-176938;Kappa Locação de Equipamentos;Fornecedores - Materiais;CC-201;Débito;1265,78;Liquidado
+ERP-00558;2025-03-10;NFS-948937;Cliente Cerrado Agro;Recebimento de Clientes;CC-101;Crédito;1191,6;Liquidado
+ERP-00565;2025-03-10;NF-267104;Delta Tecnologia Ltda;Utilidades (energia/telecom);CC-301;Débito;464,38;Liquidado
+ERP-00571;2025-03-10;FAT-828211;Zeta Papelaria Comercial;Manutenção;CC-101;Débito;370,99;Liquidado
+ERP-00576;2025-03-10;BOL-207268;Teta Limpeza e Conservação;Manutenção;CC-102;Débito;567,13;Liquidado
+ERP-00589;2025-03-10;NF-340263;Lambda Consultoria Contábil;Fretes;CC-302;Débito;437,28;Liquidado
+ERP-00621;2025-03-10;NF-475134;Épsilon Manutenção Predial;Impostos e Taxas;CC-203;Débito;398,21;Liquidado
+ERP-00644;2025-03-10;NFS-716653;Cliente Boreal Indústria;Recebimento de Clientes;CC-102;Crédito;845,36;Liquidado
+ERP-00646;2025-03-10;NF-840808;Lambda Consultoria Contábil;Serviços de Terceiros;CC-101;Débito;912,21;Liquidado
+ERP-00667;2025-03-10;BOL-693340;Épsilon Manutenção Predial;Fretes;CC-301;Débito;310,27;Liquidado
+ERP-00700;2025-03-10;NF-784627;Ômicron Software ERP;Serviços de Terceiros;CC-301;Débito;451,7;Liquidado
+ERP-00724;2025-03-10;BOL-596867;Lambda Consultoria Contábil;Serviços de Terceiros;CC-301;Débito;1114,53;Liquidado
+ERP-00736;2025-03-10;NF-877148;Teta Limpeza e Conservação;Serviços de Terceiros;CC-301;Débito;1224,81;Liquidado
+ERP-00737;2025-03-10;FAT-473736;Delta Tecnologia Ltda;Fretes;CC-302;Débito;740,88;Liquidado
+ERP-00002;2025-03-11;NF-127916;Beta Serviços Gerais ME;Serviços de Terceiros;CC-102;Débito;1262,05;Liquidado
+ERP-00003;2025-03-11;NF-227900;Ni Alimentação Corporativa;Folha - Benefícios;CC-101;Débito;2709,03;Liquidado
+ERP-00081;2025-03-11;NFS-525712;Cliente Boreal Indústria;Recebimento de Clientes;CC-201;Crédito;425,02;Liquidado
+ERP-00102;2025-03-11;NF-105624;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-203;Débito;655,71;Liquidado
+ERP-00113;2025-03-11;NF-333295;Alfa Suprimentos Ltda;Serviços de Terceiros;CC-301;Débito;692,93;Liquidado
+ERP-00131;2025-03-11;BOL-761953;Pi Logística Integrada;Impostos e Taxas;CC-203;Débito;1606,04;Liquidado
+ERP-00136;2025-03-11;FAT-295527;Alfa Suprimentos Ltda;Impostos e Taxas;CC-302;Débito;1164,25;Liquidado
+ERP-00140;2025-03-11;BOL-698428;Delta Tecnologia Ltda;Impostos e Taxas;CC-301;Débito;899,4;Liquidado
+ERP-00150;2025-03-11;NF-151640;Delta Tecnologia Ltda;Folha - Benefícios;CC-101;Débito;895,07;Liquidado
+ERP-00174;2025-03-11;NF-248639;Gama Transportes S.A.;Software e Licenças;CC-201;Débito;447,37;Liquidado
+ERP-00185;2025-03-11;NF-949167;Épsilon Manutenção Predial;Fornecedores - Materiais;CC-102;Débito;1520,59;Liquidado
+ERP-00196;2025-03-11;NF-395752;Gama Transportes S.A.;Folha - Benefícios;CC-302;Débito;598,31;Liquidado
+ERP-00204;2025-03-11;NF-150745;Beta Serviços Gerais ME;Folha - Benefícios;CC-101;Débito;246,31;Liquidado
+ERP-00249;2025-03-11;FAT-286580;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-201;Débito;1934,36;Liquidado
+ERP-00251;2025-03-11;NF-955380;Rô Segurança Patrimonial;Manutenção;CC-203;Débito;991,5;Liquidado
+ERP-00261;2025-03-11;NFS-938536;Cliente Boreal Indústria;Recebimento de Clientes;CC-102;Crédito;615,79;Liquidado
+ERP-00265;2025-03-11;BOL-678243;Mi Seguros Gerais;Fretes;CC-101;Débito;404,63;Liquidado
+ERP-00269;2025-03-11;NF-828401;Pi Logística Integrada;Fretes;CC-301;Débito;428,59;Liquidado
+ERP-00272;2025-03-11;NF-978215;Delta Tecnologia Ltda;Fretes;CC-201;Débito;1243,65;Liquidado
+ERP-00280;2025-03-11;NF-827363;Ômicron Software ERP;Folha - Benefícios;CC-201;Débito;621,24;Liquidado
+ERP-00291;2025-03-11;NFS-504027;Cliente Horizonte Saúde;Recebimento de Clientes;CC-203;Crédito;679,26;Liquidado
+ERP-00306;2025-03-11;NF-809680;Gama Transportes S.A.;Fornecedores - Materiais;CC-301;Débito;844,14;Liquidado
+ERP-00323;2025-03-11;BOL-206281;Épsilon Manutenção Predial;Software e Licenças;CC-301;Débito;370,92;Liquidado
+ERP-00327;2025-03-11;NFS-683006;Cliente Dunas Varejo;Recebimento de Clientes;CC-201;Crédito;1762,25;Liquidado
+ERP-00338;2025-03-11;NF-855614;Épsilon Manutenção Predial;Manutenção;CC-101;Débito;566,94;Liquidado
+ERP-00344;2025-03-11;NF-568644;Rô Segurança Patrimonial;Utilidades (energia/telecom);CC-101;Débito;605,12;Liquidado
+ERP-00410;2025-03-11;FAT-937937;Ômicron Software ERP;Software e Licenças;CC-301;Débito;2159,25;Liquidado
+ERP-00488;2025-03-11;FAT-595869;Mi Seguros Gerais;Impostos e Taxas;CC-302;Débito;2041,4;Liquidado
+ERP-00506;2025-03-11;NFS-111949;Cliente Boreal Indústria;Recebimento de Clientes;CC-302;Crédito;2872,84;Liquidado
+ERP-00545;2025-03-11;NFS-177192;Cliente Dunas Varejo;Recebimento de Clientes;CC-302;Crédito;966,06;Liquidado
+ERP-00595;2025-03-11;NFS-421299;Cliente Granito Construções;Recebimento de Clientes;CC-101;Crédito;1945,51;Liquidado
+ERP-00652;2025-03-11;NF-947214;Teta Limpeza e Conservação;Utilidades (energia/telecom);CC-302;Débito;1361,85;Liquidado
+ERP-00656;2025-03-11;BOL-663204;Kappa Locação de Equipamentos;Fretes;CC-301;Débito;493,23;Liquidado
+ERP-00678;2025-03-11;NFS-699491;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;770,01;Liquidado
+ERP-00699;2025-03-11;BOL-639961;Teta Limpeza e Conservação;Fornecedores - Materiais;CC-102;Débito;2112,06;Liquidado
+ERP-00710;2025-03-11;NF-330394;Pi Logística Integrada;Manutenção;CC-301;Débito;231,97;Liquidado
+ERP-00712;2025-03-11;NF-445108;Alfa Suprimentos Ltda;Serviços de Terceiros;CC-101;Débito;369,24;Liquidado
+ERP-00723;2025-03-11;NFS-886460;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;2180,66;Liquidado
+ERP-00731;2025-03-11;NF-256273;Beta Serviços Gerais ME;Folha - Benefícios;CC-302;Débito;4769,58;Liquidado
+ERP-00012;2025-03-12;FAT-734212;Lambda Consultoria Contábil;Manutenção;CC-301;Débito;602,13;Liquidado
+ERP-00018;2025-03-12;BOL-811359;Alfa Suprimentos Ltda;Serviços de Terceiros;CC-302;Débito;7938,71;Liquidado
+ERP-00046;2025-03-12;FAT-802574;Pi Logística Integrada;Folha - Benefícios;CC-302;Débito;4424,83;Liquidado
+ERP-00082;2025-03-12;NF-362580;Zeta Papelaria Comercial;Manutenção;CC-301;Débito;848,0;Liquidado
+ERP-00115;2025-03-12;NFS-995993;Cliente Horizonte Saúde;Recebimento de Clientes;CC-203;Crédito;289,82;Liquidado
+ERP-00120;2025-03-12;NFS-393063;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;302,22;Liquidado
+ERP-00129;2025-03-12;NF-681985;Ni Alimentação Corporativa;Fornecedores - Materiais;CC-203;Débito;726,36;Liquidado
+ERP-00142;2025-03-12;BOL-352252;Rô Segurança Patrimonial;Fretes;CC-301;Débito;660,75;Liquidado
+ERP-00151;2025-03-12;NF-906042;Lambda Consultoria Contábil;Impostos e Taxas;CC-301;Débito;1598,71;Liquidado
+ERP-00253;2025-03-12;NFS-234069;Cliente Horizonte Saúde;Recebimento de Clientes;CC-102;Crédito;986,9;Liquidado
+ERP-00256;2025-03-12;BOL-945959;Iota Telecom S.A.;Manutenção;CC-201;Débito;860,4;Liquidado
+ERP-00288;2025-03-12;NFS-221197;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;186,26;Liquidado
+ERP-00308;2025-03-12;FAT-429084;Alfa Suprimentos Ltda;Fornecedores - Materiais;CC-102;Débito;1098,77;Liquidado
+ERP-00310;2025-03-12;BOL-304751;Eta Energia Distribuidora;Utilidades (energia/telecom);CC-102;Débito;321,51;Liquidado
+ERP-00313;2025-03-12;FAT-432400;Iota Telecom S.A.;Folha - Benefícios;CC-302;Débito;311,43;Liquidado
+ERP-00318;2025-03-12;FAT-566168;Beta Serviços Gerais ME;Manutenção;CC-203;Débito;1342,6;Liquidado
+ERP-00343;2025-03-12;FAT-637431;Delta Tecnologia Ltda;Utilidades (energia/telecom);CC-302;Débito;881,53;Liquidado
+ERP-00353;2025-03-12;NF-945623;Beta Serviços Gerais ME;Manutenção;CC-102;Débito;863,37;Liquidado
+ERP-00361;2025-03-12;NFS-275075;Cliente Farol Serviços;Recebimento de Clientes;CC-302;Crédito;927,84;Liquidado
+ERP-00401;2025-03-12;NF-293341;Delta Tecnologia Ltda;Manutenção;CC-101;Débito;1770,22;Liquidado
+ERP-00414;2025-03-12;NFS-103625;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;1021,09;Liquidado
+ERP-00429;2025-03-12;NFS-139870;Cliente Boreal Indústria;Recebimento de Clientes;CC-201;Crédito;1094,06;Liquidado
+ERP-00490;2025-03-12;NF-895805;Teta Limpeza e Conservação;Utilidades (energia/telecom);CC-301;Débito;2219,2;Liquidado
+ERP-00534;2025-03-12;NFS-315082;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-302;Crédito;3213,55;Liquidado
+ERP-00581;2025-03-12;NF-760845;Kappa Locação de Equipamentos;Manutenção;CC-301;Débito;1275,16;Liquidado
+ERP-00587;2025-03-12;NF-584814;Delta Tecnologia Ltda;Impostos e Taxas;CC-101;Débito;1934,33;Liquidado
+ERP-00671;2025-03-12;NFS-887597;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;1145,08;Liquidado
+ERP-00673;2025-03-12;NFS-834279;Cliente Cerrado Agro;Recebimento de Clientes;CC-201;Crédito;811,35;Liquidado
+ERP-00698;2025-03-12;FAT-730014;Lambda Consultoria Contábil;Impostos e Taxas;CC-301;Débito;870,7;Liquidado
+ERP-00717;2025-03-12;NF-400502;Alfa Suprimentos Ltda;Folha - Benefícios;CC-203;Débito;497,62;Liquidado
+ERP-00751;2025-03-12;NF-150745;Beta Serviços Gerais ME;Folha - Benefícios;CC-101;Débito;246,31;Liquidado
+ERP-00010;2025-03-13;NF-634846;Beta Serviços Gerais ME;Utilidades (energia/telecom);CC-101;Débito;272,67;Liquidado
+ERP-00083;2025-03-13;NFS-284397;Cliente Horizonte Saúde;Recebimento de Clientes;CC-203;Crédito;922,62;Liquidado
+ERP-00106;2025-03-13;FAT-480512;Iota Telecom S.A.;Utilidades (energia/telecom);CC-101;Débito;1301,8;Liquidado
+ERP-00116;2025-03-13;NF-773275;Beta Serviços Gerais ME;Manutenção;CC-302;Débito;813,7;Liquidado
+ERP-00128;2025-03-13;BOL-287766;Ômicron Software ERP;Impostos e Taxas;CC-201;Débito;1175,77;Liquidado
+ERP-00137;2025-03-13;BOL-557997;Lambda Consultoria Contábil;Utilidades (energia/telecom);CC-203;Débito;819,27;Liquidado
+ERP-00147;2025-03-13;BOL-481300;Ni Alimentação Corporativa;Folha - Benefícios;CC-101;Débito;1403,16;Liquidado
+ERP-00155;2025-03-13;FAT-378072;Eta Energia Distribuidora;Software e Licenças;CC-203;Débito;541,85;Liquidado
+ERP-00179;2025-03-13;NF-534231;Gama Transportes S.A.;Serviços de Terceiros;CC-102;Débito;2761,27;Liquidado
+ERP-00193;2025-03-13;FAT-617937;Ni Alimentação Corporativa;Folha - Benefícios;CC-101;Débito;755,88;Liquidado
+ERP-00218;2025-03-13;FAT-239265;Ni Alimentação Corporativa;Software e Licenças;CC-101;Débito;468,19;Liquidado
+ERP-00224;2025-03-13;FAT-951938;Ômicron Software ERP;Fretes;CC-302;Débito;789,54;Liquidado
+ERP-00239;2025-03-13;NF-468129;Beta Serviços Gerais ME;Manutenção;CC-302;Débito;3994,77;Liquidado
+ERP-00257;2025-03-13;NFS-398585;Cliente Farol Serviços;Recebimento de Clientes;CC-203;Crédito;1392,33;Liquidado
+ERP-00304;2025-03-13;FAT-487619;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-102;Débito;796,91;Liquidado
+ERP-00305;2025-03-13;BOL-936597;Rô Segurança Patrimonial;Serviços de Terceiros;CC-301;Débito;1187,1;Liquidado
+ERP-00328;2025-03-13;FAT-371986;Beta Serviços Gerais ME;Serviços de Terceiros;CC-301;Débito;719,64;Liquidado
+ERP-00349;2025-03-13;BOL-735875;Rô Segurança Patrimonial;Software e Licenças;CC-102;Débito;565,78;Liquidado
+ERP-00355;2025-03-13;FAT-593218;Gama Transportes S.A.;Fretes;CC-101;Débito;474,83;Liquidado
+ERP-00391;2025-03-13;FAT-667375;Mi Seguros Gerais;Impostos e Taxas;CC-203;Débito;1989,04;Liquidado
+ERP-00416;2025-03-13;NFS-890934;Cliente Aurora Comércio;Recebimento de Clientes;CC-102;Crédito;495,31;Liquidado
+ERP-00419;2025-03-13;BOL-363619;Beta Serviços Gerais ME;Folha - Benefícios;CC-301;Débito;1096,48;Liquidado
+ERP-00423;2025-03-13;BOL-419673;Gama Transportes S.A.;Software e Licenças;CC-203;Débito;477,13;Liquidado
+ERP-00435;2025-03-13;NFS-662308;Cliente Horizonte Saúde;Recebimento de Clientes;CC-301;Crédito;1122,81;Liquidado
+ERP-00445;2025-03-13;NF-277064;Delta Tecnologia Ltda;Fornecedores - Materiais;CC-301;Débito;519,15;Liquidado
+ERP-00451;2025-03-13;FAT-533427;Ni Alimentação Corporativa;Software e Licenças;CC-302;Débito;713,5;Liquidado
+ERP-00479;2025-03-13;NFS-382090;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;940,42;Liquidado
+ERP-00501;2025-03-13;BOL-758380;Gama Transportes S.A.;Serviços de Terceiros;CC-102;Débito;2024,49;Liquidado
+ERP-00517;2025-03-13;NFS-977578;Cliente Granito Construções;Recebimento de Clientes;CC-101;Crédito;1208,73;Liquidado
+ERP-00529;2025-03-13;BOL-888631;Alfa Suprimentos Ltda;Manutenção;CC-102;Débito;280,88;Liquidado
+ERP-00531;2025-03-13;NF-110266;Beta Serviços Gerais ME;Serviços de Terceiros;CC-203;Débito;944,56;Liquidado
+ERP-00570;2025-03-13;NF-965109;Teta Limpeza e Conservação;Software e Licenças;CC-201;Débito;783,98;Liquidado
+ERP-00575;2025-03-13;NFS-286813;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-201;Crédito;674,05;Liquidado
+ERP-00590;2025-03-13;NF-840300;Iota Telecom S.A.;Serviços de Terceiros;CC-101;Débito;1727,26;Liquidado
+ERP-00591;2025-03-13;BOL-579386;Teta Limpeza e Conservação;Serviços de Terceiros;CC-101;Débito;736,93;Liquidado
+ERP-00611;2025-03-13;NFS-693138;Cliente Cerrado Agro;Recebimento de Clientes;CC-302;Crédito;525,51;Liquidado
+ERP-00668;2025-03-13;NFS-307341;Cliente Horizonte Saúde;Recebimento de Clientes;CC-102;Crédito;951,33;Liquidado
+ERP-00675;2025-03-13;FAT-841273;Beta Serviços Gerais ME;Folha - Benefícios;CC-102;Débito;1019,97;Liquidado
+ERP-00679;2025-03-13;NFS-649246;Cliente Granito Construções;Recebimento de Clientes;CC-203;Crédito;1621,91;Liquidado
+ERP-00681;2025-03-13;FAT-544037;Épsilon Manutenção Predial;Manutenção;CC-301;Débito;826,54;Liquidado
+ERP-00704;2025-03-13;NFS-514107;Cliente Boreal Indústria;Recebimento de Clientes;CC-102;Crédito;1786,38;Liquidado
+ERP-00709;2025-03-13;NF-284653;Rô Segurança Patrimonial;Fornecedores - Materiais;CC-201;Débito;536,48;Liquidado
+ERP-00744;2025-03-13;NF-735967;Ômicron Software ERP;Impostos e Taxas;CC-101;Débito;745,92;Liquidado
+ERP-00019;2025-03-14;NFS-689044;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-201;Crédito;738,04;Liquidado
+ERP-00022;2025-03-14;NF-192559;Delta Tecnologia Ltda;Impostos e Taxas;CC-102;Débito;840,91;Liquidado
+ERP-00030;2025-03-14;FAT-510082;Eta Energia Distribuidora;Fornecedores - Materiais;CC-301;Débito;1324,27;Liquidado
+ERP-00094;2025-03-14;NFS-913298;Cliente Cerrado Agro;Recebimento de Clientes;CC-302;Crédito;903,94;Liquidado
+ERP-00133;2025-03-14;NF-270593;Delta Tecnologia Ltda;Impostos e Taxas;CC-301;Débito;1113,4;Liquidado
+ERP-00149;2025-03-14;FAT-240636;Teta Limpeza e Conservação;Folha - Benefícios;CC-301;Débito;1045,26;Liquidado
+ERP-00164;2025-03-14;NF-391662;Ni Alimentação Corporativa;Folha - Benefícios;CC-102;Débito;665,45;Liquidado
+ERP-00188;2025-03-14;NF-901698;Ni Alimentação Corporativa;Software e Licenças;CC-302;Débito;623,83;Liquidado
+ERP-00195;2025-03-14;NFS-968974;Cliente Dunas Varejo;Recebimento de Clientes;CC-203;Crédito;1056,38;Liquidado
+ERP-00200;2025-03-14;NFS-802514;Cliente Aurora Comércio;Recebimento de Clientes;CC-302;Crédito;520,48;Liquidado
+ERP-00227;2025-03-14;NFS-269973;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;3964,89;Liquidado
+ERP-00245;2025-03-14;NF-954866;Lambda Consultoria Contábil;Fretes;CC-101;Débito;3169,39;Liquidado
+ERP-00250;2025-03-14;NF-601950;Rô Segurança Patrimonial;Fretes;CC-301;Débito;165,42;Liquidado
+ERP-00258;2025-03-14;BOL-629656;Iota Telecom S.A.;Folha - Benefícios;CC-201;Débito;1281,99;Liquidado
+ERP-00264;2025-03-14;NFS-122661;Cliente Granito Construções;Recebimento de Clientes;CC-301;Crédito;1267,05;Liquidado
+ERP-00270;2025-03-14;NF-280660;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-201;Débito;333,04;Liquidado
+ERP-00315;2025-03-14;BOL-875277;Gama Transportes S.A.;Software e Licenças;CC-201;Débito;605,42;Liquidado
+ERP-00333;2025-03-14;NF-287041;Kappa Locação de Equipamentos;Software e Licenças;CC-201;Débito;1322,65;Liquidado
+ERP-00394;2025-03-14;NF-191784;Mi Seguros Gerais;Impostos e Taxas;CC-102;Débito;624,41;Liquidado
+ERP-00404;2025-03-14;NFS-329315;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;1754,7;Liquidado
+ERP-00462;2025-03-14;NF-286301;Mi Seguros Gerais;Fornecedores - Materiais;CC-201;Débito;996,38;Liquidado
+ERP-00465;2025-03-14;NFS-613160;Cliente Aurora Comércio;Recebimento de Clientes;CC-203;Crédito;1370,02;Liquidado
+ERP-00472;2025-03-14;NF-730804;Iota Telecom S.A.;Software e Licenças;CC-101;Débito;602,69;Liquidado
+ERP-00494;2025-03-14;BOL-648736;Iota Telecom S.A.;Manutenção;CC-301;Débito;1651,3;Liquidado
+ERP-00500;2025-03-14;NF-578386;Ni Alimentação Corporativa;Utilidades (energia/telecom);CC-201;Débito;597,28;Liquidado
+ERP-00511;2025-03-14;BOL-472580;Beta Serviços Gerais ME;Serviços de Terceiros;CC-203;Débito;1392,16;Liquidado
+ERP-00523;2025-03-14;NF-547633;Zeta Papelaria Comercial;Serviços de Terceiros;CC-102;Débito;671,53;Liquidado
+ERP-00524;2025-03-14;BOL-597607;Alfa Suprimentos Ltda;Software e Licenças;CC-302;Débito;463,79;Liquidado
+ERP-00540;2025-03-14;FAT-766775;Beta Serviços Gerais ME;Impostos e Taxas;CC-101;Débito;3256,91;Liquidado
+ERP-00543;2025-03-14;NF-496356;Rô Segurança Patrimonial;Impostos e Taxas;CC-201;Débito;1215,11;Liquidado
+ERP-00547;2025-03-14;NFS-462235;Cliente Granito Construções;Recebimento de Clientes;CC-302;Crédito;3204,82;Liquidado
+ERP-00548;2025-03-14;NF-724775;Kappa Locação de Equipamentos;Manutenção;CC-102;Débito;690,42;Liquidado
+ERP-00562;2025-03-14;FAT-640410;Kappa Locação de Equipamentos;Fretes;CC-301;Débito;418,45;Liquidado
+ERP-00599;2025-03-14;BOL-969431;Gama Transportes S.A.;Fornecedores - Materiais;CC-101;Débito;893,98;Liquidado
+ERP-00638;2025-03-14;NFS-660025;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;1281,49;Liquidado
+ERP-00639;2025-03-14;NFS-912026;Cliente Horizonte Saúde;Recebimento de Clientes;CC-101;Crédito;757,78;Liquidado
+ERP-00664;2025-03-14;FAT-975824;Pi Logística Integrada;Fretes;CC-301;Débito;910,52;Liquidado
+ERP-00677;2025-03-14;NFS-706566;Cliente Aurora Comércio;Recebimento de Clientes;CC-203;Crédito;1671,97;Liquidado
+ERP-00716;2025-03-14;NF-836402;Lambda Consultoria Contábil;Manutenção;CC-302;Débito;712,13;Liquidado
+ERP-00739;2025-03-14;NF-178165;Iota Telecom S.A.;Manutenção;CC-301;Débito;821,99;Liquidado
+ERP-00747;2025-03-14;NF-317064;Ni Alimentação Corporativa;Fretes;CC-201;Débito;380,03;Liquidado
+ERP-00006;2025-03-17;NFS-996923;Cliente Granito Construções;Recebimento de Clientes;CC-302;Crédito;1550,68;Liquidado
+ERP-00007;2025-03-17;BOL-408571;Teta Limpeza e Conservação;Software e Licenças;CC-102;Débito;542,76;Liquidado
+ERP-00014;2025-03-17;FAT-372491;Alfa Suprimentos Ltda;Software e Licenças;CC-301;Débito;1284,52;Liquidado
+ERP-00015;2025-03-17;FAT-447077;Épsilon Manutenção Predial;Manutenção;CC-201;Débito;757,19;Liquidado
+ERP-00034;2025-03-17;NF-681697;Mi Seguros Gerais;Fretes;CC-101;Débito;694,79;Liquidado
+ERP-00035;2025-03-17;NFS-924365;Cliente Dunas Varejo;Recebimento de Clientes;CC-101;Crédito;733,0;Liquidado
+ERP-00039;2025-03-17;BOL-242943;Delta Tecnologia Ltda;Software e Licenças;CC-201;Débito;243,75;Liquidado
+ERP-00068;2025-03-17;NFS-125284;Cliente Dunas Varejo;Recebimento de Clientes;CC-201;Crédito;1128,82;Liquidado
+ERP-00097;2025-03-17;NF-221907;Teta Limpeza e Conservação;Folha - Benefícios;CC-302;Débito;1003,93;Liquidado
+ERP-00103;2025-03-17;FAT-568444;Iota Telecom S.A.;Software e Licenças;CC-201;Débito;1097,86;Liquidado
+ERP-00114;2025-03-17;NF-667457;Alfa Suprimentos Ltda;Impostos e Taxas;CC-101;Débito;920,59;Liquidado
+ERP-00127;2025-03-17;FAT-847984;Beta Serviços Gerais ME;Folha - Benefícios;CC-203;Débito;959,81;Liquidado
+ERP-00171;2025-03-17;NFS-169927;Cliente Boreal Indústria;Recebimento de Clientes;CC-302;Crédito;904,4;Liquidado
+ERP-00191;2025-03-17;NFS-982346;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;1347,43;Liquidado
+ERP-00203;2025-03-17;FAT-191987;Lambda Consultoria Contábil;Utilidades (energia/telecom);CC-301;Débito;734,35;Liquidado
+ERP-00232;2025-03-17;NFS-374231;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;887,93;Liquidado
+ERP-00233;2025-03-17;FAT-510916;Zeta Papelaria Comercial;Serviços de Terceiros;CC-101;Débito;605,37;Liquidado
+ERP-00248;2025-03-17;NF-226520;Eta Energia Distribuidora;Fretes;CC-101;Débito;660,06;Liquidado
+ERP-00262;2025-03-17;NFS-588002;Cliente Horizonte Saúde;Recebimento de Clientes;CC-301;Crédito;498,89;Liquidado
+ERP-00346;2025-03-17;BOL-372417;Ni Alimentação Corporativa;Manutenção;CC-102;Débito;1100,59;Liquidado
+ERP-00359;2025-03-17;FAT-705388;Zeta Papelaria Comercial;Fretes;CC-302;Débito;582,32;Liquidado
+ERP-00364;2025-03-17;NF-847121;Kappa Locação de Equipamentos;Software e Licenças;CC-302;Débito;168,92;Liquidado
+ERP-00372;2025-03-17;NFS-512258;Cliente Aurora Comércio;Recebimento de Clientes;CC-203;Crédito;1149,61;Liquidado
+ERP-00390;2025-03-17;BOL-863042;Épsilon Manutenção Predial;Fornecedores - Materiais;CC-203;Débito;1599,8;Liquidado
+ERP-00430;2025-03-17;NF-306428;Kappa Locação de Equipamentos;Fornecedores - Materiais;CC-203;Débito;594,68;Liquidado
+ERP-00440;2025-03-17;BOL-612404;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-302;Débito;2529,38;Liquidado
+ERP-00443;2025-03-17;NF-588855;Mi Seguros Gerais;Utilidades (energia/telecom);CC-102;Débito;436,54;Liquidado
+ERP-00510;2025-03-17;NF-262827;Alfa Suprimentos Ltda;Manutenção;CC-302;Débito;288,07;Liquidado
+ERP-00566;2025-03-17;BOL-213077;Pi Logística Integrada;Folha - Benefícios;CC-102;Débito;1321,55;Liquidado
+ERP-00585;2025-03-17;NFS-201377;Cliente Horizonte Saúde;Recebimento de Clientes;CC-101;Crédito;907,77;Liquidado
+ERP-00620;2025-03-17;BOL-330469;Ômicron Software ERP;Serviços de Terceiros;CC-102;Débito;559,02;Liquidado
+ERP-00625;2025-03-17;NFS-562388;Cliente Boreal Indústria;Recebimento de Clientes;CC-201;Crédito;469,33;Liquidado
+ERP-00691;2025-03-17;NFS-211580;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;865,14;Liquidado
+ERP-00718;2025-03-17;NF-729741;Mi Seguros Gerais;Fretes;CC-101;Débito;631,88;Liquidado
+ERP-00734;2025-03-17;NFS-867284;Cliente Farol Serviços;Recebimento de Clientes;CC-203;Crédito;920,46;Liquidado
+ERP-00004;2025-03-18;NFS-190801;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;579,55;Liquidado
+ERP-00008;2025-03-18;NF-865443;Épsilon Manutenção Predial;Manutenção;CC-201;Débito;1259,42;Liquidado
+ERP-00023;2025-03-18;BOL-895535;Ômicron Software ERP;Folha - Benefícios;CC-101;Débito;2045,45;Liquidado
+ERP-00038;2025-03-18;NF-281291;Delta Tecnologia Ltda;Impostos e Taxas;CC-203;Débito;1144,33;Liquidado
+ERP-00045;2025-03-18;NF-974727;Kappa Locação de Equipamentos;Manutenção;CC-101;Débito;417,87;Liquidado
+ERP-00048;2025-03-18;BOL-568783;Épsilon Manutenção Predial;Fornecedores - Materiais;CC-301;Débito;514,73;Liquidado
+ERP-00049;2025-03-18;NFS-545035;Cliente Horizonte Saúde;Recebimento de Clientes;CC-302;Crédito;1011,92;Liquidado
+ERP-00051;2025-03-18;NFS-294146;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-203;Crédito;3263,16;Liquidado
+ERP-00064;2025-03-18;NF-897144;Lambda Consultoria Contábil;Folha - Benefícios;CC-301;Débito;1877,14;Liquidado
+ERP-00180;2025-03-18;FAT-479188;Mi Seguros Gerais;Utilidades (energia/telecom);CC-301;Débito;831,1;Liquidado
+ERP-00187;2025-03-18;FAT-628648;Gama Transportes S.A.;Manutenção;CC-203;Débito;398,56;Liquidado
+ERP-00211;2025-03-18;NF-320195;Mi Seguros Gerais;Fretes;CC-301;Débito;270,86;Liquidado
+ERP-00221;2025-03-18;NF-326925;Delta Tecnologia Ltda;Fretes;CC-101;Débito;205,01;Liquidado
+ERP-00236;2025-03-18;NFS-234310;Cliente Granito Construções;Recebimento de Clientes;CC-101;Crédito;1713,28;Liquidado
+ERP-00263;2025-03-18;NF-613202;Kappa Locação de Equipamentos;Manutenção;CC-301;Débito;825,86;Liquidado
+ERP-00329;2025-03-18;NFS-155599;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-201;Crédito;528,54;Liquidado
+ERP-00331;2025-03-18;NF-105155;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-301;Débito;1392,04;Liquidado
+ERP-00396;2025-03-18;NF-906784;Teta Limpeza e Conservação;Fretes;CC-102;Débito;696,5;Liquidado
+ERP-00468;2025-03-18;FAT-610958;Ômicron Software ERP;Utilidades (energia/telecom);CC-301;Débito;1081,99;Liquidado
+ERP-00549;2025-03-18;FAT-191932;Teta Limpeza e Conservação;Serviços de Terceiros;CC-201;Débito;398,43;Liquidado
+ERP-00559;2025-03-18;BOL-401276;Ômicron Software ERP;Fretes;CC-201;Débito;450,59;Liquidado
+ERP-00650;2025-03-18;BOL-430743;Kappa Locação de Equipamentos;Manutenção;CC-203;Débito;291,18;Liquidado
+ERP-00655;2025-03-18;BOL-514336;Eta Energia Distribuidora;Fretes;CC-302;Débito;299,13;Liquidado
+ERP-00660;2025-03-18;NF-197279;Zeta Papelaria Comercial;Fornecedores - Materiais;CC-102;Débito;504,69;Liquidado
+ERP-00661;2025-03-18;NF-624513;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-201;Débito;1852,66;Liquidado
+ERP-00686;2025-03-18;NF-656931;Iota Telecom S.A.;Utilidades (energia/telecom);CC-301;Débito;296,29;Liquidado
+ERP-00743;2025-03-18;NF-584165;Épsilon Manutenção Predial;Fretes;CC-102;Débito;524,25;Liquidado
+ERP-00745;2025-03-18;NF-518265;Kappa Locação de Equipamentos;Serviços de Terceiros;CC-301;Débito;544,57;Liquidado
+ERP-00748;2025-03-18;NF-415329;Mi Seguros Gerais;Serviços de Terceiros;CC-302;Débito;756,11;Liquidado
+ERP-00005;2025-03-19;FAT-823898;Pi Logística Integrada;Manutenção;CC-301;Débito;1018,03;Liquidado
+ERP-00080;2025-03-19;NF-210492;Alfa Suprimentos Ltda;Impostos e Taxas;CC-301;Débito;618,43;Liquidado
+ERP-00085;2025-03-19;FAT-251259;Gama Transportes S.A.;Utilidades (energia/telecom);CC-301;Débito;713,11;Liquidado
+ERP-00095;2025-03-19;NFS-697374;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-203;Crédito;636,0;Liquidado
+ERP-00096;2025-03-19;NFS-295697;Cliente Boreal Indústria;Recebimento de Clientes;CC-101;Crédito;524,38;Liquidado
+ERP-00121;2025-03-19;NFS-849965;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;1588,68;Liquidado
+ERP-00130;2025-03-19;NFS-794029;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;631,55;Liquidado
+ERP-00169;2025-03-19;FAT-793699;Lambda Consultoria Contábil;Software e Licenças;CC-302;Débito;1145,64;Liquidado
+ERP-00223;2025-03-19;FAT-493400;Beta Serviços Gerais ME;Manutenção;CC-201;Débito;606,87;Liquidado
+ERP-00246;2025-03-19;FAT-259415;Eta Energia Distribuidora;Fornecedores - Materiais;CC-301;Débito;2533,37;Liquidado
+ERP-00266;2025-03-19;NFS-198262;Cliente Dunas Varejo;Recebimento de Clientes;CC-101;Crédito;1129,77;Liquidado
+ERP-00267;2025-03-19;BOL-396556;Épsilon Manutenção Predial;Software e Licenças;CC-302;Débito;631,89;Liquidado
+ERP-00281;2025-03-19;BOL-735235;Alfa Suprimentos Ltda;Folha - Benefícios;CC-101;Débito;904,06;Liquidado
+ERP-00282;2025-03-19;FAT-785039;Eta Energia Distribuidora;Fornecedores - Materiais;CC-102;Débito;713,73;Liquidado
+ERP-00286;2025-03-19;NFS-856343;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;1780,47;Liquidado
+ERP-00311;2025-03-19;FAT-568004;Iota Telecom S.A.;Utilidades (energia/telecom);CC-302;Débito;793,13;Liquidado
+ERP-00337;2025-03-19;NF-666699;Épsilon Manutenção Predial;Serviços de Terceiros;CC-101;Débito;1665,98;Liquidado
+ERP-00354;2025-03-19;FAT-125188;Iota Telecom S.A.;Fretes;CC-301;Débito;471,43;Liquidado
+ERP-00392;2025-03-19;NF-373800;Ni Alimentação Corporativa;Fornecedores - Materiais;CC-201;Débito;693,55;Liquidado
+ERP-00446;2025-03-19;NFS-394248;Cliente Farol Serviços;Recebimento de Clientes;CC-203;Crédito;1075,18;Liquidado
+ERP-00456;2025-03-19;BOL-859879;Kappa Locação de Equipamentos;Serviços de Terceiros;CC-101;Débito;810,22;Liquidado
+ERP-00467;2025-03-19;NFS-431699;Cliente Granito Construções;Recebimento de Clientes;CC-101;Crédito;852,49;Liquidado
+ERP-00481;2025-03-19;BOL-281689;Rô Segurança Patrimonial;Serviços de Terceiros;CC-102;Débito;491,06;Liquidado
+ERP-00492;2025-03-19;NF-147441;Lambda Consultoria Contábil;Serviços de Terceiros;CC-203;Débito;441,55;Liquidado
+ERP-00498;2025-03-19;NFS-400364;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;395,27;Liquidado
+ERP-00512;2025-03-19;NFS-912206;Cliente Dunas Varejo;Recebimento de Clientes;CC-302;Crédito;1438,92;Liquidado
+ERP-00526;2025-03-19;NF-531770;Iota Telecom S.A.;Fornecedores - Materiais;CC-201;Débito;1339,61;Liquidado
+ERP-00528;2025-03-19;BOL-224050;Épsilon Manutenção Predial;Folha - Benefícios;CC-302;Débito;1896,45;Liquidado
+ERP-00535;2025-03-19;NF-730755;Zeta Papelaria Comercial;Folha - Benefícios;CC-101;Débito;363,88;Liquidado
+ERP-00552;2025-03-19;NFS-836729;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-102;Crédito;601,18;Liquidado
+ERP-00582;2025-03-19;BOL-296056;Ômicron Software ERP;Serviços de Terceiros;CC-101;Débito;522,09;Liquidado
+ERP-00604;2025-03-19;FAT-629004;Kappa Locação de Equipamentos;Manutenção;CC-301;Débito;376,73;Liquidado
+ERP-00609;2025-03-19;FAT-440922;Teta Limpeza e Conservação;Software e Licenças;CC-101;Débito;548,62;Liquidado
+ERP-00626;2025-03-19;NFS-621582;Cliente Dunas Varejo;Recebimento de Clientes;CC-102;Crédito;1310,56;Liquidado
+ERP-00641;2025-03-19;NF-762318;Teta Limpeza e Conservação;Serviços de Terceiros;CC-302;Débito;402,11;Liquidado
+ERP-00658;2025-03-19;BOL-654247;Gama Transportes S.A.;Manutenção;CC-101;Débito;678,28;Liquidado
+ERP-00676;2025-03-19;BOL-599406;Gama Transportes S.A.;Folha - Benefícios;CC-301;Débito;717,75;Liquidado
+ERP-00722;2025-03-19;NF-729579;Alfa Suprimentos Ltda;Folha - Benefícios;CC-301;Débito;1429,52;Liquidado
+ERP-00729;2025-03-19;NF-274257;Ni Alimentação Corporativa;Fornecedores - Materiais;CC-201;Débito;907,85;Liquidado
+ERP-00044;2025-03-20;NFS-598720;Cliente Boreal Indústria;Recebimento de Clientes;CC-102;Crédito;816,46;Liquidado
+ERP-00067;2025-03-20;NFS-325183;Cliente Dunas Varejo;Recebimento de Clientes;CC-101;Crédito;761,92;Liquidado
+ERP-00069;2025-03-20;NFS-777916;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;1570,57;Liquidado
+ERP-00090;2025-03-20;NF-268776;Zeta Papelaria Comercial;Folha - Benefícios;CC-102;Débito;781,12;Liquidado
+ERP-00167;2025-03-20;NF-565955;Pi Logística Integrada;Utilidades (energia/telecom);CC-101;Débito;1225,5;Liquidado
+ERP-00183;2025-03-20;NF-140222;Ômicron Software ERP;Fornecedores - Materiais;CC-301;Débito;597,04;Liquidado
+ERP-00213;2025-03-20;BOL-264839;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-203;Débito;1284,05;Liquidado
+ERP-00243;2025-03-20;BOL-812837;Alfa Suprimentos Ltda;Manutenção;CC-102;Débito;421,02;Liquidado
+ERP-00268;2025-03-20;FAT-676986;Teta Limpeza e Conservação;Manutenção;CC-101;Débito;552,27;Liquidado
+ERP-00273;2025-03-20;BOL-947425;Ômicron Software ERP;Manutenção;CC-301;Débito;1029,2;Liquidado
+ERP-00276;2025-03-20;FAT-757905;Épsilon Manutenção Predial;Folha - Benefícios;CC-101;Débito;317,64;Liquidado
+ERP-00307;2025-03-20;NF-952774;Pi Logística Integrada;Folha - Benefícios;CC-302;Débito;2638,52;Liquidado
+ERP-00317;2025-03-20;NFS-200785;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;708,37;Liquidado
+ERP-00341;2025-03-20;FAT-402738;Ni Alimentação Corporativa;Manutenção;CC-203;Débito;175,89;Liquidado
+ERP-00358;2025-03-20;BOL-806870;Épsilon Manutenção Predial;Fretes;CC-301;Débito;572,2;Liquidado
+ERP-00360;2025-03-20;NFS-201679;Cliente Aurora Comércio;Recebimento de Clientes;CC-203;Crédito;2225,12;Liquidado
+ERP-00371;2025-03-20;BOL-462594;Gama Transportes S.A.;Utilidades (energia/telecom);CC-302;Débito;945,23;Liquidado
+ERP-00399;2025-03-20;NFS-764321;Cliente Farol Serviços;Recebimento de Clientes;CC-102;Crédito;2448,28;Liquidado
+ERP-00403;2025-03-20;NFS-324226;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;698,39;Liquidado
+ERP-00434;2025-03-20;NF-679528;Alfa Suprimentos Ltda;Utilidades (energia/telecom);CC-201;Débito;1221,28;Liquidado
+ERP-00453;2025-03-20;BOL-654991;Gama Transportes S.A.;Serviços de Terceiros;CC-201;Débito;1898,71;Liquidado
+ERP-00469;2025-03-20;NFS-841069;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;1103,45;Liquidado
+ERP-00496;2025-03-20;FAT-791667;Épsilon Manutenção Predial;Manutenção;CC-201;Débito;431,68;Liquidado
+ERP-00505;2025-03-20;FAT-890194;Rô Segurança Patrimonial;Folha - Benefícios;CC-101;Débito;839,05;Liquidado
+ERP-00550;2025-03-20;NF-653573;Teta Limpeza e Conservação;Software e Licenças;CC-201;Débito;514,56;Liquidado
+ERP-00563;2025-03-20;NFS-212600;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;517,07;Liquidado
+ERP-00578;2025-03-20;NFS-990148;Cliente Horizonte Saúde;Recebimento de Clientes;CC-302;Crédito;477,33;Liquidado
+ERP-00583;2025-03-20;BOL-262447;Zeta Papelaria Comercial;Manutenção;CC-201;Débito;878,09;Liquidado
+ERP-00598;2025-03-20;FAT-326391;Teta Limpeza e Conservação;Software e Licenças;CC-301;Débito;547,66;Liquidado
+ERP-00608;2025-03-20;NF-788275;Ômicron Software ERP;Impostos e Taxas;CC-301;Débito;609,97;Liquidado
+ERP-00642;2025-03-20;NFS-342829;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;1930,66;Liquidado
+ERP-00674;2025-03-20;FAT-760773;Ni Alimentação Corporativa;Manutenção;CC-101;Débito;345,23;Liquidado
+ERP-00694;2025-03-20;NF-931876;Delta Tecnologia Ltda;Manutenção;CC-301;Débito;438,26;Liquidado
+ERP-00697;2025-03-20;NF-181908;Delta Tecnologia Ltda;Fornecedores - Materiais;CC-302;Débito;1124,54;Liquidado
+ERP-00714;2025-03-20;NF-996710;Alfa Suprimentos Ltda;Fretes;CC-102;Débito;464,61;Liquidado
+ERP-00070;2025-03-21;NFS-726746;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;1548,49;Liquidado
+ERP-00108;2025-03-21;NF-751243;Gama Transportes S.A.;Software e Licenças;CC-102;Débito;332,76;Liquidado
+ERP-00109;2025-03-21;NF-414725;Delta Tecnologia Ltda;Utilidades (energia/telecom);CC-203;Débito;617,12;Liquidado
+ERP-00124;2025-03-21;BOL-208120;Delta Tecnologia Ltda;Manutenção;CC-301;Débito;801,11;Liquidado
+ERP-00178;2025-03-21;NFS-487421;Cliente Granito Construções;Recebimento de Clientes;CC-201;Crédito;795,28;Liquidado
+ERP-00201;2025-03-21;BOL-468601;Pi Logística Integrada;Manutenção;CC-301;Débito;697,29;Liquidado
+ERP-00220;2025-03-21;NFS-115336;Cliente Dunas Varejo;Recebimento de Clientes;CC-102;Crédito;1663,46;Liquidado
+ERP-00242;2025-03-21;NFS-508646;Cliente Aurora Comércio;Recebimento de Clientes;CC-203;Crédito;5099,53;Liquidado
+ERP-00244;2025-03-21;NF-608075;Rô Segurança Patrimonial;Folha - Benefícios;CC-301;Débito;727,24;Liquidado
+ERP-00284;2025-03-21;NF-588897;Alfa Suprimentos Ltda;Serviços de Terceiros;CC-101;Débito;1278,94;Liquidado
+ERP-00293;2025-03-21;NF-203447;Lambda Consultoria Contábil;Serviços de Terceiros;CC-101;Débito;1360,6;Liquidado
+ERP-00298;2025-03-21;FAT-481731;Alfa Suprimentos Ltda;Folha - Benefícios;CC-203;Débito;694,3;Liquidado
+ERP-00302;2025-03-21;FAT-704673;Mi Seguros Gerais;Fretes;CC-302;Débito;556,58;Liquidado
+ERP-00385;2025-03-21;FAT-761478;Rô Segurança Patrimonial;Manutenção;CC-102;Débito;530,55;Liquidado
+ERP-00398;2025-03-21;NF-671089;Gama Transportes S.A.;Manutenção;CC-201;Débito;836,59;Liquidado
+ERP-00427;2025-03-21;NF-662514;Gama Transportes S.A.;Software e Licenças;CC-301;Débito;701,5;Liquidado
+ERP-00442;2025-03-21;FAT-181895;Eta Energia Distribuidora;Software e Licenças;CC-302;Débito;320,02;Liquidado
+ERP-00476;2025-03-21;NFS-153533;Cliente Cerrado Agro;Recebimento de Clientes;CC-301;Crédito;951,79;Liquidado
+ERP-00480;2025-03-21;NF-646908;Beta Serviços Gerais ME;Serviços de Terceiros;CC-101;Débito;337,31;Liquidado
+ERP-00486;2025-03-21;NF-921327;Delta Tecnologia Ltda;Folha - Benefícios;CC-101;Débito;1169,45;Liquidado
+ERP-00487;2025-03-21;BOL-685622;Zeta Papelaria Comercial;Folha - Benefícios;CC-201;Débito;3673,94;Liquidado
+ERP-00533;2025-03-21;NFS-369851;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;718,32;Liquidado
+ERP-00537;2025-03-21;BOL-842677;Pi Logística Integrada;Manutenção;CC-203;Débito;839,06;Liquidado
+ERP-00564;2025-03-21;FAT-831147;Lambda Consultoria Contábil;Software e Licenças;CC-203;Débito;1139,02;Liquidado
+ERP-00606;2025-03-21;NF-145013;Beta Serviços Gerais ME;Utilidades (energia/telecom);CC-101;Débito;389,58;Liquidado
+ERP-00631;2025-03-21;NF-464310;Teta Limpeza e Conservação;Manutenção;CC-102;Débito;913,92;Liquidado
+ERP-00657;2025-03-21;FAT-464813;Teta Limpeza e Conservação;Serviços de Terceiros;CC-102;Débito;1126,31;Liquidado
+ERP-00016;2025-03-24;NFS-783093;Cliente Dunas Varejo;Recebimento de Clientes;CC-102;Crédito;460,94;Liquidado
+ERP-00024;2025-03-24;NF-101214;Épsilon Manutenção Predial;Folha - Benefícios;CC-301;Débito;1003,71;Liquidado
+ERP-00027;2025-03-24;NFS-293738;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;5247,53;Liquidado
+ERP-00037;2025-03-24;NF-631043;Beta Serviços Gerais ME;Software e Licenças;CC-203;Débito;765,32;Liquidado
+ERP-00055;2025-03-24;NFS-597348;Cliente Dunas Varejo;Recebimento de Clientes;CC-101;Crédito;491,22;Liquidado
+ERP-00063;2025-03-24;NF-943873;Lambda Consultoria Contábil;Manutenção;CC-302;Débito;408,41;Liquidado
+ERP-00075;2025-03-24;FAT-898545;Épsilon Manutenção Predial;Software e Licenças;CC-201;Débito;809,31;Liquidado
+ERP-00118;2025-03-24;BOL-512711;Rô Segurança Patrimonial;Software e Licenças;CC-102;Débito;684,41;Liquidado
+ERP-00199;2025-03-24;NF-947944;Mi Seguros Gerais;Fornecedores - Materiais;CC-302;Débito;761,41;Liquidado
+ERP-00229;2025-03-24;FAT-760129;Teta Limpeza e Conservação;Serviços de Terceiros;CC-102;Débito;786,46;Liquidado
+ERP-00235;2025-03-24;NF-479309;Eta Energia Distribuidora;Folha - Benefícios;CC-201;Débito;591,16;Liquidado
+ERP-00322;2025-03-24;FAT-723814;Delta Tecnologia Ltda;Serviços de Terceiros;CC-102;Débito;1078,86;Liquidado
+ERP-00347;2025-03-24;NFS-943419;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-102;Crédito;2357,66;Liquidado
+ERP-00350;2025-03-24;NFS-969651;Cliente Aurora Comércio;Recebimento de Clientes;CC-301;Crédito;534,43;Liquidado
+ERP-00365;2025-03-24;BOL-335986;Pi Logística Integrada;Folha - Benefícios;CC-302;Débito;1532,94;Liquidado
+ERP-00366;2025-03-24;NFS-853987;Cliente Cerrado Agro;Recebimento de Clientes;CC-301;Crédito;931,29;Liquidado
+ERP-00407;2025-03-24;FAT-615498;Ni Alimentação Corporativa;Serviços de Terceiros;CC-101;Débito;1041,2;Liquidado
+ERP-00411;2025-03-24;NFS-571227;Cliente Horizonte Saúde;Recebimento de Clientes;CC-301;Crédito;818,61;Liquidado
+ERP-00417;2025-03-24;BOL-415629;Mi Seguros Gerais;Utilidades (energia/telecom);CC-203;Débito;741,05;Liquidado
+ERP-00424;2025-03-24;NFS-652653;Cliente Granito Construções;Recebimento de Clientes;CC-201;Crédito;634,63;Liquidado
+ERP-00471;2025-03-24;NFS-507807;Cliente Dunas Varejo;Recebimento de Clientes;CC-302;Crédito;2124,91;Liquidado
+ERP-00473;2025-03-24;NF-468169;Gama Transportes S.A.;Folha - Benefícios;CC-203;Débito;899,51;Liquidado
+ERP-00507;2025-03-24;FAT-760448;Zeta Papelaria Comercial;Serviços de Terceiros;CC-302;Débito;3781,44;Liquidado
+ERP-00613;2025-03-24;NF-153200;Teta Limpeza e Conservação;Folha - Benefícios;CC-301;Débito;4246,65;Liquidado
+ERP-00643;2025-03-24;NFS-221888;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;446,34;Liquidado
+ERP-00682;2025-03-24;NFS-574693;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;3128,55;Liquidado
+ERP-00695;2025-03-24;FAT-682057;Rô Segurança Patrimonial;Serviços de Terceiros;CC-101;Débito;3050,54;Liquidado
+ERP-00707;2025-03-24;FAT-840278;Épsilon Manutenção Predial;Fretes;CC-102;Débito;775,63;Liquidado
+ERP-00715;2025-03-24;NFS-675852;Cliente Cerrado Agro;Recebimento de Clientes;CC-302;Crédito;628,73;Liquidado
+ERP-00720;2025-03-24;NFS-297161;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;522,97;Liquidado
+ERP-00725;2025-03-24;NF-849197;Alfa Suprimentos Ltda;Fretes;CC-203;Débito;1001,4;Liquidado
+ERP-00009;2025-03-25;NF-701519;Épsilon Manutenção Predial;Impostos e Taxas;CC-102;Débito;1465,78;Liquidado
+ERP-00041;2025-03-25;NF-424845;Iota Telecom S.A.;Utilidades (energia/telecom);CC-203;Débito;1348,54;Liquidado
+ERP-00078;2025-03-25;NFS-734297;Cliente Cerrado Agro;Recebimento de Clientes;CC-301;Crédito;957,78;Liquidado
+ERP-00104;2025-03-25;BOL-906096;Pi Logística Integrada;Serviços de Terceiros;CC-301;Débito;918,32;Liquidado
+ERP-00117;2025-03-25;NF-953130;Ni Alimentação Corporativa;Folha - Benefícios;CC-302;Débito;984,76;Liquidado
+ERP-00205;2025-03-25;NFS-768002;Cliente Aurora Comércio;Recebimento de Clientes;CC-301;Crédito;423,03;Liquidado
+ERP-00210;2025-03-25;NFS-920870;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-302;Crédito;518,19;Liquidado
+ERP-00215;2025-03-25;NFS-872100;Cliente Dunas Varejo;Recebimento de Clientes;CC-302;Crédito;1662,42;Liquidado
+ERP-00228;2025-03-25;NFS-685330;Cliente Granito Construções;Recebimento de Clientes;CC-301;Crédito;414,98;Liquidado
+ERP-00255;2025-03-25;NFS-932033;Cliente Farol Serviços;Recebimento de Clientes;CC-301;Crédito;978,54;Liquidado
+ERP-00274;2025-03-25;NFS-445213;Cliente Granito Construções;Recebimento de Clientes;CC-203;Crédito;672,92;Liquidado
+ERP-00278;2025-03-25;FAT-130577;Épsilon Manutenção Predial;Serviços de Terceiros;CC-302;Débito;1137,08;Liquidado
+ERP-00334;2025-03-25;NFS-219036;Cliente Granito Construções;Recebimento de Clientes;CC-203;Crédito;332,91;Liquidado
+ERP-00380;2025-03-25;NFS-348202;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;553,81;Liquidado
+ERP-00386;2025-03-25;NF-102176;Épsilon Manutenção Predial;Utilidades (energia/telecom);CC-102;Débito;861,11;Liquidado
+ERP-00388;2025-03-25;NF-305590;Iota Telecom S.A.;Folha - Benefícios;CC-102;Débito;1071,4;Liquidado
+ERP-00402;2025-03-25;NFS-691017;Cliente Cerrado Agro;Recebimento de Clientes;CC-203;Crédito;788,33;Liquidado
+ERP-00433;2025-03-25;FAT-741414;Eta Energia Distribuidora;Manutenção;CC-102;Débito;862,54;Liquidado
+ERP-00454;2025-03-25;NF-953677;Gama Transportes S.A.;Fretes;CC-101;Débito;571,95;Liquidado
+ERP-00464;2025-03-25;NF-988160;Eta Energia Distribuidora;Impostos e Taxas;CC-102;Débito;1319,32;Liquidado
+ERP-00499;2025-03-25;BOL-955042;Eta Energia Distribuidora;Fornecedores - Materiais;CC-101;Débito;1330,6;Liquidado
+ERP-00504;2025-03-25;NF-505226;Gama Transportes S.A.;Fretes;CC-301;Débito;866,06;Liquidado
+ERP-00516;2025-03-25;BOL-956945;Rô Segurança Patrimonial;Impostos e Taxas;CC-101;Débito;619,08;Liquidado
+ERP-00527;2025-03-25;NF-358339;Kappa Locação de Equipamentos;Folha - Benefícios;CC-101;Débito;920,07;Liquidado
+ERP-00588;2025-03-25;FAT-102870;Gama Transportes S.A.;Fretes;CC-302;Débito;885,15;Liquidado
+ERP-00607;2025-03-25;NF-642808;Alfa Suprimentos Ltda;Manutenção;CC-101;Débito;370,27;Liquidado
+ERP-00651;2025-03-25;FAT-539320;Ni Alimentação Corporativa;Utilidades (energia/telecom);CC-101;Débito;2960,24;Liquidado
+ERP-00663;2025-03-25;NF-968915;Eta Energia Distribuidora;Serviços de Terceiros;CC-101;Débito;651,28;Liquidado
+ERP-00665;2025-03-25;BOL-537259;Kappa Locação de Equipamentos;Utilidades (energia/telecom);CC-101;Débito;1209,34;Liquidado
+ERP-00705;2025-03-25;NFS-933302;Cliente Cerrado Agro;Recebimento de Clientes;CC-102;Crédito;503,95;Liquidado
+ERP-00727;2025-03-25;NF-100124;Gama Transportes S.A.;Fretes;CC-301;Débito;423,91;Liquidado
+ERP-00742;2025-03-25;NF-865281;Rô Segurança Patrimonial;Fretes;CC-201;Débito;1395,99;Liquidado
+ERP-00746;2025-03-25;NF-865727;Beta Serviços Gerais ME;Fretes;CC-302;Débito;1866,49;Liquidado
+ERP-00021;2025-03-26;FAT-256513;Beta Serviços Gerais ME;Software e Licenças;CC-102;Débito;522,57;Liquidado
+ERP-00057;2025-03-26;NFS-576275;Cliente Granito Construções;Recebimento de Clientes;CC-302;Crédito;689,71;Liquidado
+ERP-00058;2025-03-26;NF-630530;Ni Alimentação Corporativa;Utilidades (energia/telecom);CC-201;Débito;671,2;Liquidado
+ERP-00059;2025-03-26;NFS-789300;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-203;Crédito;801,7;Liquidado
+ERP-00061;2025-03-26;NF-417936;Delta Tecnologia Ltda;Fornecedores - Materiais;CC-203;Débito;490,86;Liquidado
+ERP-00107;2025-03-26;NFS-806116;Cliente Horizonte Saúde;Recebimento de Clientes;CC-203;Crédito;1933,94;Liquidado
+ERP-00112;2025-03-26;NF-677480;Pi Logística Integrada;Utilidades (energia/telecom);CC-102;Débito;956,64;Liquidado
+ERP-00123;2025-03-26;BOL-617312;Ni Alimentação Corporativa;Utilidades (energia/telecom);CC-101;Débito;1193,96;Liquidado
+ERP-00125;2025-03-26;NF-493199;Pi Logística Integrada;Serviços de Terceiros;CC-101;Débito;453,73;Liquidado
+ERP-00154;2025-03-26;FAT-359151;Épsilon Manutenção Predial;Manutenção;CC-302;Débito;548,11;Liquidado
+ERP-00176;2025-03-26;NF-521965;Kappa Locação de Equipamentos;Impostos e Taxas;CC-102;Débito;569,02;Liquidado
+ERP-00192;2025-03-26;NF-391938;Alfa Suprimentos Ltda;Software e Licenças;CC-102;Débito;1702,24;Liquidado
+ERP-00194;2025-03-26;NF-364442;Ômicron Software ERP;Manutenção;CC-302;Débito;284,01;Liquidado
+ERP-00238;2025-03-26;BOL-623297;Eta Energia Distribuidora;Manutenção;CC-102;Débito;607,55;Liquidado
+ERP-00240;2025-03-26;BOL-594110;Delta Tecnologia Ltda;Manutenção;CC-302;Débito;246,84;Liquidado
+ERP-00259;2025-03-26;NFS-764322;Cliente Cerrado Agro;Recebimento de Clientes;CC-301;Crédito;1446,32;Liquidado
+ERP-00275;2025-03-26;FAT-301967;Gama Transportes S.A.;Software e Licenças;CC-102;Débito;1052,96;Liquidado
+ERP-00290;2025-03-26;FAT-218431;Teta Limpeza e Conservação;Manutenção;CC-301;Débito;500,32;Liquidado
+ERP-00320;2025-03-26;NFS-505076;Cliente Farol Serviços;Recebimento de Clientes;CC-302;Crédito;1005,68;Liquidado
+ERP-00342;2025-03-26;FAT-515990;Zeta Papelaria Comercial;Serviços de Terceiros;CC-301;Débito;1045,6;Liquidado
+ERP-00367;2025-03-26;BOL-131602;Zeta Papelaria Comercial;Software e Licenças;CC-101;Débito;739,61;Liquidado
+ERP-00412;2025-03-26;FAT-160544;Delta Tecnologia Ltda;Impostos e Taxas;CC-201;Débito;528,62;Liquidado
+ERP-00415;2025-03-26;BOL-647575;Zeta Papelaria Comercial;Utilidades (energia/telecom);CC-201;Débito;999,64;Liquidado
+ERP-00449;2025-03-26;FAT-729457;Kappa Locação de Equipamentos;Folha - Benefícios;CC-302;Débito;1566,99;Liquidado
+ERP-00530;2025-03-26;NF-589318;Teta Limpeza e Conservação;Manutenção;CC-101;Débito;1530,54;Liquidado
+ERP-00538;2025-03-26;NF-778744;Gama Transportes S.A.;Impostos e Taxas;CC-201;Débito;927,15;Liquidado
+ERP-00553;2025-03-26;NFS-525160;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;1366,73;Liquidado
+ERP-00554;2025-03-26;NF-722224;Lambda Consultoria Contábil;Serviços de Terceiros;CC-301;Débito;1463,69;Liquidado
+ERP-00555;2025-03-26;NF-429080;Épsilon Manutenção Predial;Folha - Benefícios;CC-301;Débito;1238,72;Liquidado
+ERP-00567;2025-03-26;NFS-632790;Cliente Dunas Varejo;Recebimento de Clientes;CC-201;Crédito;826,9;Liquidado
+ERP-00600;2025-03-26;NFS-468395;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-203;Crédito;559,43;Liquidado
+ERP-00619;2025-03-26;FAT-647677;Eta Energia Distribuidora;Utilidades (energia/telecom);CC-302;Débito;1711,18;Liquidado
+ERP-00623;2025-03-26;BOL-918439;Mi Seguros Gerais;Manutenção;CC-203;Débito;942,06;Liquidado
+ERP-00662;2025-03-26;BOL-752342;Ômicron Software ERP;Fretes;CC-201;Débito;1193,86;Liquidado
+ERP-00692;2025-03-26;NF-691599;Zeta Papelaria Comercial;Impostos e Taxas;CC-102;Débito;1219,27;Liquidado
+ERP-00701;2025-03-26;NFS-885465;Cliente Dunas Varejo;Recebimento de Clientes;CC-201;Crédito;287,35;Liquidado
+ERP-00733;2025-03-26;NF-521686;Alfa Suprimentos Ltda;Serviços de Terceiros;CC-302;Débito;542,77;Liquidado
+ERP-00740;2025-03-26;FAT-402886;Mi Seguros Gerais;Serviços de Terceiros;CC-101;Débito;2708,17;Liquidado
+ERP-00750;2025-03-26;FAT-202670;Beta Serviços Gerais ME;Folha - Benefícios;CC-101;Débito;1782,08;Liquidado
+ERP-00050;2025-03-27;NFS-952848;Cliente Granito Construções;Recebimento de Clientes;CC-101;Crédito;1533,05;Liquidado
+ERP-00054;2025-03-27;NFS-141040;Cliente Aurora Comércio;Recebimento de Clientes;CC-203;Crédito;2722,44;Liquidado
+ERP-00088;2025-03-27;NFS-584224;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;2646,41;Liquidado
+ERP-00152;2025-03-27;NF-772891;Épsilon Manutenção Predial;Fornecedores - Materiais;CC-301;Débito;1063,15;Liquidado
+ERP-00163;2025-03-27;NFS-781483;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;662,9;Liquidado
+ERP-00165;2025-03-27;NF-667084;Ômicron Software ERP;Fornecedores - Materiais;CC-201;Débito;411,71;Liquidado
+ERP-00166;2025-03-27;NFS-654447;Cliente Boreal Indústria;Recebimento de Clientes;CC-203;Crédito;1374,59;Liquidado
+ERP-00172;2025-03-27;NF-864847;Eta Energia Distribuidora;Utilidades (energia/telecom);CC-101;Débito;883,5;Liquidado
+ERP-00186;2025-03-27;NFS-719863;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;2187,4;Liquidado
+ERP-00198;2025-03-27;NF-333410;Delta Tecnologia Ltda;Serviços de Terceiros;CC-203;Débito;1658,99;Liquidado
+ERP-00206;2025-03-27;BOL-548259;Ni Alimentação Corporativa;Fretes;CC-102;Débito;732,17;Liquidado
+ERP-00207;2025-03-27;NFS-134548;Cliente Horizonte Saúde;Recebimento de Clientes;CC-301;Crédito;1237,51;Liquidado
+ERP-00226;2025-03-27;BOL-659073;Gama Transportes S.A.;Utilidades (energia/telecom);CC-101;Débito;1566,73;Liquidado
+ERP-00254;2025-03-27;NF-399723;Ômicron Software ERP;Utilidades (energia/telecom);CC-102;Débito;501,29;Liquidado
+ERP-00271;2025-03-27;NF-833355;Beta Serviços Gerais ME;Fornecedores - Materiais;CC-101;Débito;1081,72;Liquidado
+ERP-00283;2025-03-27;FAT-408422;Iota Telecom S.A.;Software e Licenças;CC-203;Débito;245,89;Liquidado
+ERP-00314;2025-03-27;FAT-363541;Rô Segurança Patrimonial;Impostos e Taxas;CC-201;Débito;1556,38;Liquidado
+ERP-00316;2025-03-27;FAT-381730;Ni Alimentação Corporativa;Folha - Benefícios;CC-101;Débito;347,73;Liquidado
+ERP-00351;2025-03-27;NFS-162051;Cliente Aurora Comércio;Recebimento de Clientes;CC-302;Crédito;2366,09;Liquidado
+ERP-00369;2025-03-27;NF-458704;Rô Segurança Patrimonial;Manutenção;CC-302;Débito;439,25;Liquidado
+ERP-00387;2025-03-27;NF-352509;Lambda Consultoria Contábil;Fornecedores - Materiais;CC-203;Débito;636,98;Liquidado
+ERP-00441;2025-03-27;BOL-649656;Zeta Papelaria Comercial;Manutenção;CC-301;Débito;570,13;Liquidado
+ERP-00450;2025-03-27;NF-486218;Beta Serviços Gerais ME;Impostos e Taxas;CC-203;Débito;935,16;Liquidado
+ERP-00459;2025-03-27;NFS-185400;Cliente Boreal Indústria;Recebimento de Clientes;CC-101;Crédito;1124,23;Liquidado
+ERP-00474;2025-03-27;BOL-852660;Zeta Papelaria Comercial;Serviços de Terceiros;CC-203;Débito;1101,62;Liquidado
+ERP-00491;2025-03-27;NF-943572;Épsilon Manutenção Predial;Impostos e Taxas;CC-102;Débito;1379,59;Liquidado
+ERP-00493;2025-03-27;NFS-700562;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;533,66;Liquidado
+ERP-00572;2025-03-27;NFS-534591;Cliente Farol Serviços;Recebimento de Clientes;CC-302;Crédito;918,27;Liquidado
+ERP-00577;2025-03-27;NFS-393945;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-102;Crédito;4206,14;Liquidado
+ERP-00616;2025-03-27;NF-173202;Zeta Papelaria Comercial;Manutenção;CC-101;Débito;343,36;Liquidado
+ERP-00630;2025-03-27;NFS-426825;Cliente Horizonte Saúde;Recebimento de Clientes;CC-301;Crédito;1370,05;Liquidado
+ERP-00647;2025-03-27;NFS-819092;Cliente Horizonte Saúde;Recebimento de Clientes;CC-102;Crédito;3254,9;Liquidado
+ERP-00649;2025-03-27;NFS-775528;Cliente Dunas Varejo;Recebimento de Clientes;CC-203;Crédito;836,43;Liquidado
+ERP-00653;2025-03-27;BOL-269122;Delta Tecnologia Ltda;Folha - Benefícios;CC-301;Débito;2484,58;Liquidado
+ERP-00683;2025-03-27;NF-384139;Ni Alimentação Corporativa;Manutenção;CC-102;Débito;528,06;Liquidado
+ERP-00719;2025-03-27;NF-391693;Épsilon Manutenção Predial;Impostos e Taxas;CC-101;Débito;2964,62;Liquidado
+ERP-00730;2025-03-27;NF-256985;Delta Tecnologia Ltda;Folha - Benefícios;CC-203;Débito;2332,96;Liquidado
+ERP-00738;2025-03-27;NFS-432347;Cliente Granito Construções;Recebimento de Clientes;CC-102;Crédito;1301,27;Liquidado
+ERP-00017;2025-03-28;NFS-162882;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;516,73;Liquidado
+ERP-00026;2025-03-28;NF-954744;Mi Seguros Gerais;Software e Licenças;CC-302;Débito;1628,23;Liquidado
+ERP-00032;2025-03-28;NFS-712980;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;507,56;Liquidado
+ERP-00062;2025-03-28;FAT-807911;Kappa Locação de Equipamentos;Manutenção;CC-203;Débito;1332,15;Liquidado
+ERP-00098;2025-03-28;FAT-271495;Gama Transportes S.A.;Fornecedores - Materiais;CC-302;Débito;751,69;Liquidado
+ERP-00099;2025-03-28;NFS-897641;Cliente Aurora Comércio;Recebimento de Clientes;CC-102;Crédito;1825,27;Liquidado
+ERP-00110;2025-03-28;BOL-411586;Alfa Suprimentos Ltda;Folha - Benefícios;CC-201;Débito;651,28;Liquidado
+ERP-00145;2025-03-28;NFS-274841;Cliente Horizonte Saúde;Recebimento de Clientes;CC-201;Crédito;1102,53;Liquidado
+ERP-00214;2025-03-28;NF-660253;Rô Segurança Patrimonial;Fretes;CC-301;Débito;877,49;Liquidado
+ERP-00217;2025-03-28;FAT-666992;Ni Alimentação Corporativa;Fornecedores - Materiais;CC-203;Débito;1254,89;Liquidado
+ERP-00277;2025-03-28;FAT-444613;Ni Alimentação Corporativa;Serviços de Terceiros;CC-203;Débito;1111,83;Liquidado
+ERP-00295;2025-03-28;NF-785050;Gama Transportes S.A.;Utilidades (energia/telecom);CC-201;Débito;683,71;Liquidado
+ERP-00297;2025-03-28;NFS-155236;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;614,76;Liquidado
+ERP-00352;2025-03-28;BOL-313618;Alfa Suprimentos Ltda;Impostos e Taxas;CC-301;Débito;299,47;Liquidado
+ERP-00393;2025-03-28;FAT-104317;Épsilon Manutenção Predial;Folha - Benefícios;CC-301;Débito;551,14;Liquidado
+ERP-00425;2025-03-28;BOL-885321;Kappa Locação de Equipamentos;Manutenção;CC-302;Débito;285,03;Liquidado
+ERP-00475;2025-03-28;NFS-587337;Cliente Horizonte Saúde;Recebimento de Clientes;CC-201;Crédito;1038,2;Liquidado
+ERP-00502;2025-03-28;BOL-429750;Ômicron Software ERP;Serviços de Terceiros;CC-302;Débito;1360,86;Liquidado
+ERP-00544;2025-03-28;NFS-847714;Cliente Horizonte Saúde;Recebimento de Clientes;CC-203;Crédito;626,61;Liquidado
+ERP-00561;2025-03-28;NF-576022;Pi Logística Integrada;Fornecedores - Materiais;CC-203;Débito;1438,13;Liquidado
+ERP-00602;2025-03-28;BOL-751198;Ni Alimentação Corporativa;Fornecedores - Materiais;CC-203;Débito;2152,38;Liquidado
+ERP-00635;2025-03-28;NFS-916803;Cliente Boreal Indústria;Recebimento de Clientes;CC-201;Crédito;662,34;Liquidado
+ERP-00648;2025-03-28;BOL-112274;Mi Seguros Gerais;Impostos e Taxas;CC-102;Débito;1594,21;Liquidado
+ERP-00666;2025-03-28;NFS-666188;Cliente Aurora Comércio;Recebimento de Clientes;CC-101;Crédito;681,13;Liquidado
+ERP-00669;2025-03-28;BOL-786694;Rô Segurança Patrimonial;Fretes;CC-301;Débito;227,88;Liquidado
+ERP-00670;2025-03-28;NFS-857133;Cliente Boreal Indústria;Recebimento de Clientes;CC-301;Crédito;631,07;Liquidado
+ERP-00688;2025-03-28;FAT-268002;Pi Logística Integrada;Folha - Benefícios;CC-302;Débito;2570,28;Liquidado
+ERP-00702;2025-03-28;NFS-545315;Cliente Farol Serviços;Recebimento de Clientes;CC-101;Crédito;2273,27;Liquidado
+ERP-00703;2025-03-28;NFS-296757;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-301;Crédito;648,03;Liquidado
+ERP-00013;2025-03-31;BOL-716964;Zeta Papelaria Comercial;Serviços de Terceiros;CC-201;Débito;503,23;Liquidado
+ERP-00020;2025-03-31;NFS-769270;Cliente Farol Serviços;Recebimento de Clientes;CC-102;Crédito;598,7;Liquidado
+ERP-00029;2025-03-31;FAT-758015;Iota Telecom S.A.;Utilidades (energia/telecom);CC-101;Débito;921,95;Liquidado
+ERP-00036;2025-03-31;NF-301504;Pi Logística Integrada;Software e Licenças;CC-203;Débito;875,08;Liquidado
+ERP-00040;2025-03-31;BOL-783167;Pi Logística Integrada;Serviços de Terceiros;CC-102;Débito;1596,4;Liquidado
+ERP-00043;2025-03-31;NF-427132;Kappa Locação de Equipamentos;Utilidades (energia/telecom);CC-101;Débito;1368,11;Liquidado
+ERP-00047;2025-03-31;NFS-321482;Cliente Cerrado Agro;Recebimento de Clientes;CC-101;Crédito;682,01;Liquidado
+ERP-00101;2025-03-31;FAT-827515;Ni Alimentação Corporativa;Folha - Benefícios;CC-301;Débito;1716,81;Liquidado
+ERP-00111;2025-03-31;NF-271297;Ni Alimentação Corporativa;Folha - Benefícios;CC-301;Débito;1562,3;Liquidado
+ERP-00134;2025-03-31;CHQ-007734;Kappa Locação de Equipamentos;Impostos e Taxas;CC-203;Débito;716,23;Emitido
+ERP-00209;2025-03-31;NFS-977558;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-101;Crédito;870,34;Liquidado
+ERP-00219;2025-03-31;FAT-606770;Beta Serviços Gerais ME;Folha - Benefícios;CC-203;Débito;2886,69;Liquidado
+ERP-00292;2025-03-31;NF-272550;Iota Telecom S.A.;Folha - Benefícios;CC-101;Débito;771,28;Liquidado
+ERP-00300;2025-03-31;FAT-456715;Mi Seguros Gerais;Impostos e Taxas;CC-201;Débito;658,73;Liquidado
+ERP-00340;2025-03-31;NFS-819389;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;796,31;Liquidado
+ERP-00362;2025-03-31;NF-708142;Teta Limpeza e Conservação;Manutenção;CC-301;Débito;804,56;Liquidado
+ERP-00374;2025-03-31;NFS-945960;Cliente Horizonte Saúde;Recebimento de Clientes;CC-201;Crédito;575,97;Liquidado
+ERP-00395;2025-03-31;NF-929447;Gama Transportes S.A.;Manutenção;CC-302;Débito;403,58;Liquidado
+ERP-00405;2025-03-31;NFS-834940;Cliente Dunas Varejo;Recebimento de Clientes;CC-301;Crédito;373,07;Liquidado
+ERP-00422;2025-03-31;NFS-556355;Cliente Aurora Comércio;Recebimento de Clientes;CC-201;Crédito;2163,84;Liquidado
+ERP-00437;2025-03-31;NF-821212;Ni Alimentação Corporativa;Impostos e Taxas;CC-301;Débito;1071,89;Liquidado
+ERP-00518;2025-03-31;NF-973999;Iota Telecom S.A.;Utilidades (energia/telecom);CC-201;Débito;554,16;Liquidado
+ERP-00539;2025-03-31;NFS-213970;Cliente Farol Serviços;Recebimento de Clientes;CC-201;Crédito;973,03;Liquidado
+ERP-00541;2025-03-31;BOL-246963;Rô Segurança Patrimonial;Impostos e Taxas;CC-203;Débito;789,62;Liquidado
+ERP-00574;2025-03-31;NFS-466420;Cliente Granito Construções;Recebimento de Clientes;CC-203;Crédito;267,04;Liquidado
+ERP-00610;2025-03-31;NF-490529;Épsilon Manutenção Predial;Utilidades (energia/telecom);CC-301;Débito;590,12;Liquidado
+ERP-00622;2025-03-31;BOL-212945;Lambda Consultoria Contábil;Fretes;CC-302;Débito;236,56;Liquidado
+ERP-00680;2025-03-31;BOL-879445;Zeta Papelaria Comercial;Folha - Benefícios;CC-302;Débito;1038,76;Liquidado
+ERP-00684;2025-03-31;BOL-387007;Lambda Consultoria Contábil;Serviços de Terceiros;CC-302;Débito;2249,12;Liquidado
+ERP-00689;2025-03-31;NF-293312;Pi Logística Integrada;Manutenção;CC-301;Débito;583,21;Liquidado
+ERP-00690;2025-03-31;NF-671050;Mi Seguros Gerais;Folha - Benefícios;CC-102;Débito;2133,71;Liquidado
+ERP-00728;2025-03-31;NFS-562456;Cliente Estrela Distribuidora;Recebimento de Clientes;CC-301;Crédito;2510,69;Liquidado

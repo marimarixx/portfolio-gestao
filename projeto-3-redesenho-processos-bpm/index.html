@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redesenho de Processos Administrativos — As-Is vs. To-Be + POP</title>
+<meta name="description" content="Mapeamento As-Is e To-Be do processo de compras e aprovação de despesas, matriz de gargalos, POP e matriz RACI (cenário fictício).">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+  .doc { max-width: 1040px; }
+  .doc section.card { margin: 22px 0; }
+  .diagram { background:#fff; border:1px solid #E5EAF1; border-radius:8px; padding:14px; overflow-x:auto; text-align:center; }
+  .diagram .mermaid { min-height: 120px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; font-size:.78rem; color:var(--slate-700); margin:10px 0 0; }
+  .legend span::before { content:""; display:inline-block; width:12px; height:12px; border-radius:3px; margin-right:6px; vertical-align:-1px; background:var(--c); border:1px solid var(--b, transparent); }
+  .compare { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 760px) { .compare { grid-template-columns: 1fr; } }
+  .bar-row { display:grid; grid-template-columns: 190px 1fr 70px; gap:10px; align-items:center; font-size:.85rem; margin:6px 0; }
+  .bar-track { background:var(--slate-100); border-radius:4px; height:12px; position:relative; }
+  .bar { height:12px; border-radius:4px; }
+  .bar.asis { background: var(--slate-300); }
+  .bar.tobe { background: var(--navy); margin-top:3px; }
+  .raci td, .raci th { text-align:center; }
+  .raci td:first-child, .raci th:first-child { text-align:left; }
+  .raci .R { background:#162F54 !important; color:#fff; font-weight:700; }
+  .raci .A { background:#2F5A93 !important; color:#fff; font-weight:700; }
+  .raci .C { background:#E6ECF5 !important; color:#162F54; font-weight:600; }
+  .raci .I { background:#F1F5F9 !important; color:#64748B; }
+  .print-bar { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+  .meta-table td:first-child { font-weight:600; color:var(--navy); width: 190px; }
+  .gain { color: var(--good); font-weight:700; }
+  .toc { columns: 2; font-size:.9rem; margin:0; padding-left: 18px; }
+  @media (max-width: 600px) { .toc { columns: 1; } }
+
+  @media print {
+    @page { size: A4; margin: 14mm 12mm; }
+    body { background:#fff; font-size: 10.5pt; }
+    .topbar, .print-bar, footer.site, .no-print { display:none !important; }
+    .hero { background:#fff !important; color: var(--navy); padding: 0 0 8px; border-bottom: 3px solid var(--navy); }
+    .hero h1, .hero .eyebrow { color: var(--navy) !important; }
+    .hero p, .hero .notice { color: var(--slate-700) !important; background:#fff !important; }
+    .card { box-shadow:none; border:1px solid #D5DCE6; break-inside: avoid; }
+    .page-break { break-before: page; }
+    .diagram { border:none; padding:0; }
+    .diagram svg { max-width: 100% !important; height: auto; }
+    th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .raci td, .bar, .kpi-card { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: none; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html">← Portfólio</a>
+    <nav>
+      <a data-gh="projeto-3-redesenho-processos-bpm/pop_executivo.md" href="pop_executivo.md">POP em Markdown</a>
+      <a data-gh="projeto-3-redesenho-processos-bpm/README.md" href="README.md">README</a>
+      <a href="#" onclick="window.print();return false;">Imprimir / PDF</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero mt0">
+  <div class="wrap doc">
+    <div class="eyebrow">Projeto 3 · 2024 · Processos, BPM & Melhoria Contínua</div>
+    <h1>Mapeamento e Redesenho de Processos Administrativos<br>As-Is vs. To-Be + POP</h1>
+    <p>Estudo de caso de otimização do processo de <strong>compras e aprovação de despesas</strong> abrangendo 4 áreas operacionais
+      (Administrativo, Facilities, Compras e Financeiro). Com a migração do fluxo para o ERP, o redesenho entregou
+      <strong>+20% de eficiência</strong> e <strong>~25% de redução no tempo de ciclo</strong>.</p>
+    <div class="notice">Cenário fictício e genérico, construído para portfólio. Não reproduz processos, normas ou dados de nenhuma organização real.</div>
+    <div class="print-bar">
+      <button type="button" onclick="window.print()">⎙ Salvar como PDF</button>
+      <a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.4)" href="#pop">Ir para o POP</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap doc">
+
+  <section class="grid kpi">
+    <div class="card kpi-card"><div class="label">Tempo de ciclo</div><div class="value">−25%</div><div class="delta good">12,4 → 9,3 dias úteis</div></div>
+    <div class="card kpi-card"><div class="label">Eficiência</div><div class="value">+20%</div><div class="delta good">150 → 180 RC/analista/mês</div></div>
+    <div class="card kpi-card"><div class="label">Etapas do fluxo</div><div class="value">14 → 9</div><div class="delta good">−36% de atividades</div></div>
+    <div class="card kpi-card"><div class="label">Retrabalho</div><div class="value">18% → 6%</div><div class="delta good">RC devolvidas</div></div>
+  </section>
+
+  <section class="card">
+    <h3>Sumário</h3>
+    <ol class="toc">
+      <li><a href="#metodo">Método</a></li>
+      <li><a href="#asis">Fluxo As-Is (antes)</a></li>
+      <li><a href="#gargalos">Matriz de gargalos e ganhos</a></li>
+      <li><a href="#tobe">Fluxo To-Be (depois)</a></li>
+      <li><a href="#indicadores">Indicadores antes × depois</a></li>
+      <li><a href="#pop">POP — Procedimento Operacional Padrão</a></li>
+      <li><a href="#raci">Matriz RACI</a></li>
+    </ol>
+  </section>
+
+  <section class="card" id="metodo">
+    <h2 class="mt0">1. Método</h2>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>Fase</th><th>Atividades</th><th>Entregável</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Diagnóstico</strong></td><td>Entrevistas com as 4 áreas, acompanhamento de 40 requisições ponta a ponta, levantamento de tempos por etapa</td><td>Linha de base de tempos e volumes</td></tr>
+        <tr><td><strong>Mapeamento As-Is</strong></td><td>Fluxo atual em notação de processos com raias por área; marcação de esperas, retrabalho e handoffs</td><td>Diagrama As-Is</td></tr>
+        <tr><td><strong>Análise</strong></td><td>Causa-raiz (5 Porquês / Ishikawa), priorização dos gargalos por impacto × esforço</td><td>Matriz de gargalos</td></tr>
+        <tr><td><strong>Redesenho To-Be</strong></td><td>Eliminação de etapas sem valor, alçadas automáticas e conferência 3-way match no ERP</td><td>Diagrama To-Be</td></tr>
+        <tr><td><strong>Padronização</strong></td><td>POP, matriz de alçadas, matriz RACI e indicadores de acompanhamento</td><td>POP-ADM-007 v2.0</td></tr>
+        <tr><td><strong>Implantação e medição</strong></td><td>Treinamento das áreas, piloto de 30 dias e medição dos mesmos indicadores da linha de base</td><td>Comparativo antes × depois</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="card page-break" id="asis">
+    <h2 class="mt0">2. Fluxo As-Is (antes)</h2>
+    <p class="muted">Requisição por e-mail/planilha, aprovações em papel com assinatura sequencial, redigitação no ERP e conferência manual da nota fiscal. Tempo de ciclo médio: <strong>12,4 dias úteis</strong>.</p>
+    <div class="diagram"><pre class="mermaid">
+flowchart TD
+  classDef gargalo fill:#FBE7E5,stroke:#A93226,color:#5E1A14,stroke-width:1.5px
+  classDef normal fill:#F1F5F9,stroke:#94A3B8,color:#1E293B
+  classDef evento fill:#162F54,stroke:#162F54,color:#fff
+  subgraph S1["Solicitante"]
+    A1([Necessidade identificada]):::evento --> A2[Preenche formulário em planilha]:::normal
+    A2 --> A3[Envia por e-mail ao gestor]:::normal
+  end
+  subgraph S2["Gestor da área"]
+    A4{Aprova?}:::normal
+    A5[Imprime e assina o formulário]:::gargalo
+  end
+  subgraph S3["Compras"]
+    A6[Redigita a requisição no ERP]:::gargalo
+    A7[Cota por e-mail e telefone]:::gargalo
+    A8[Monta planilha comparativa]:::normal
+    A9[Leva o processo físico à Diretoria]:::gargalo
+    A11[Emite pedido de compra]:::normal
+  end
+  subgraph S4["Diretoria"]
+    A10{Aprova e assina?}:::normal
+  end
+  subgraph S5["Financeiro"]
+    A12[Aguarda NF física e pedido impresso]:::gargalo
+    A13{NF confere com o pedido?}:::normal
+    A14[Lança no ERP e paga]:::normal
+    A15([Arquiva papel]):::evento
+  end
+  A3 --> A4
+  A4 -- não --> A2
+  A4 -- sim --> A5 --> A6 --> A7 --> A8 --> A9 --> A10
+  A10 -- não --> A7
+  A10 -- sim --> A11 --> A12 --> A13
+  A13 -- não --> A6
+  A13 -- sim --> A14 --> A15
+    </pre></div>
+    <div class="legend">
+      <span style="--c:#FBE7E5;--b:#A93226">Gargalo (espera, retrabalho ou redigitação)</span>
+      <span style="--c:#F1F5F9;--b:#94A3B8">Atividade</span>
+      <span style="--c:#162F54">Início / fim</span>
+    </div>
+  </section>
+
+  <section class="card" id="gargalos">
+    <h2 class="mt0">3. Matriz de gargalos e ganhos</h2>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>#</th><th>Gargalo (As-Is)</th><th>Causa-raiz</th><th>Impacto medido</th><th>Solução (To-Be)</th><th>Ganho</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Aprovação em papel com assinaturas sequenciais</td><td>Ausência de workflow; aprovador fora da sede</td><td>3,1 dias de espera média</td><td>Aprovação no ERP por alçada, com notificação e SLA</td><td class="gain">−1,3 dia</td></tr>
+        <tr><td>2</td><td>Redigitação da requisição pelo Compras</td><td>Requisição nasce fora do sistema</td><td>22 min/RC e 9% de erros de digitação</td><td>RC aberta pelo solicitante direto no ERP</td><td class="gain">−22 min/RC</td></tr>
+        <tr><td>3</td><td>Cotação por e-mail sem registro</td><td>Sem padrão mínimo de cotações</td><td>2,4 dias; sem trilha de auditoria</td><td>Cotação no ERP com mínimo de 3 fornecedores</td><td class="gain">−0,6 dia</td></tr>
+        <tr><td>4</td><td>Processo físico levado à Diretoria</td><td>Toda compra passava pela Diretoria</td><td>1,5 dia; 70% das RC abaixo de R$ 2 mil</td><td>Matriz de alçadas: Diretoria só acima de R$ 20 mil</td><td class="gain">−1,0 dia</td></tr>
+        <tr><td>5</td><td>Conferência manual NF × pedido</td><td>Pedido impresso, NF física</td><td>18% de devoluções ao Compras</td><td>3-way match automático (PC × NF × recebimento)</td><td class="gain">Retrabalho 18% → 6%</td></tr>
+        <tr><td>6</td><td>Falta de visibilidade do status</td><td>Controle em e-mails dispersos</td><td>~35 cobranças/semana ao Compras</td><td>Status da RC consultável no ERP</td><td class="gain">−80% cobranças</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="card page-break" id="tobe">
+    <h2 class="mt0">4. Fluxo To-Be (depois)</h2>
+    <p class="muted">Fluxo único no ERP, alçadas automáticas, cotação registrada e conferência 3-way match. Tempo de ciclo médio: <strong>9,3 dias úteis</strong>.</p>
+    <div class="diagram"><pre class="mermaid">
+flowchart TD
+  classDef auto fill:#E3F3EC,stroke:#1F7A55,color:#10402C,stroke-width:1.5px
+  classDef normal fill:#F1F5F9,stroke:#94A3B8,color:#1E293B
+  classDef evento fill:#162F54,stroke:#162F54,color:#fff
+  subgraph T1["Solicitante"]
+    B1([Necessidade identificada]):::evento --> B2[Abre RC no ERP com centro de custo e anexos]:::normal
+    B9[Registra o recebimento no ERP]:::normal
+  end
+  subgraph T2["ERP (automático)"]
+    B3{Saldo no centro de custo?}:::auto
+    B4[Roteia ao aprovador pela alçada]:::auto
+    B8[Gera e envia o Pedido de Compra]:::auto
+    B11{3-way match PC × NF × recebimento}:::auto
+  end
+  subgraph T3["Aprovadores"]
+    B5{Aprova no ERP?}:::normal
+  end
+  subgraph T4["Compras"]
+    B7[Cota no ERP · mínimo 3 fornecedores]:::normal
+    B12[Trata divergência com fornecedor]:::normal
+  end
+  subgraph T5["Financeiro"]
+    B10[Lança NF vinculada ao PC]:::normal
+    B13[Programa pagamento e concilia]:::normal
+    B14([Fim]):::evento
+  end
+  B2 --> B3
+  B3 -- sim --> B4
+  B3 -- não --> B5
+  B4 --> B5
+  B5 -- "não · devolve com motivo" --> B2
+  B5 -- sim --> B7 --> B8 --> B9 --> B10 --> B11
+  B11 -- "divergência > 2%" --> B12 --> B10
+  B11 -- ok --> B13 --> B14
+    </pre></div>
+    <div class="legend">
+      <span style="--c:#E3F3EC;--b:#1F7A55">Automatizado no ERP</span>
+      <span style="--c:#F1F5F9;--b:#94A3B8">Atividade</span>
+      <span style="--c:#162F54">Início / fim</span>
+    </div>
+  </section>
+
+  <section class="card" id="indicadores">
+    <h2 class="mt0">5. Indicadores antes × depois</h2>
+    <div class="compare">
+      <div>
+        <div class="table-scroll">
+        <table>
+          <thead><tr><th>Indicador</th><th class="num">As-Is</th><th class="num">To-Be</th><th class="num">Variação</th></tr></thead>
+          <tbody>
+            <tr><td>Tempo de ciclo total (dias úteis)</td><td class="num">12,4</td><td class="num">9,3</td><td class="num gain">−25%</td></tr>
+            <tr><td>RC processadas por analista/mês</td><td class="num">150</td><td class="num">180</td><td class="num gain">+20%</td></tr>
+            <tr><td>Etapas do fluxo</td><td class="num">14</td><td class="num">9</td><td class="num gain">−36%</td></tr>
+            <tr><td>Passagens entre áreas (handoffs)</td><td class="num">9</td><td class="num">5</td><td class="num gain">−44%</td></tr>
+            <tr><td>RC devolvidas (retrabalho)</td><td class="num">18%</td><td class="num">6%</td><td class="num gain">−12 p.p.</td></tr>
+            <tr><td>Compras com 3 cotações</td><td class="num">41%</td><td class="num">96%</td><td class="num gain">+55 p.p.</td></tr>
+            <tr><td>Aprovações fora da alçada</td><td class="num">7%</td><td class="num">0%</td><td class="num gain">−7 p.p.</td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+      <div>
+        <h3>Tempo por etapa (dias úteis)</h3>
+        <div id="bars"></div>
+        <div class="legend"><span style="--c:#CBD5E1">As-Is</span><span style="--c:#162F54">To-Be</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card page-break" id="pop">
+    <h2 class="mt0">6. POP-ADM-007 — Requisição, Compra e Aprovação de Despesas</h2>
+    <table class="meta-table">
+      <tbody>
+        <tr><td>Código / versão</td><td>POP-ADM-007 · v2.0 (To-Be) · vigência 2024</td></tr>
+        <tr><td>Objetivo</td><td>Padronizar requisição, cotação, aprovação, recebimento e pagamento, garantindo rastreabilidade no ERP, cumprimento das alçadas e ciclo de até 10 dias úteis.</td></tr>
+        <tr><td>Escopo</td><td>Compras de materiais, serviços e despesas operacionais de Administrativo, Facilities, Compras e Financeiro. Não se aplica a folha, tributos e CAPEX.</td></tr>
+        <tr><td>Dono do processo</td><td>Coordenação Administrativa</td></tr>
+        <tr><td>Sistema</td><td>ERP — módulos de Requisição, Compras, Recebimento e Contas a Pagar</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="margin-top:20px">6.1 Matriz de alçadas</h3>
+    <table>
+      <thead><tr><th>Valor da RC</th><th>Aprovador</th><th>SLA</th></tr></thead>
+      <tbody>
+        <tr><td>Até R$ 2.000</td><td>Gestor da área</td><td>1 dia útil</td></tr>
+        <tr><td>R$ 2.000,01 a R$ 20.000</td><td>Gestor da área + Coordenação Administrativa</td><td>2 dias úteis</td></tr>
+        <tr><td>Acima de R$ 20.000</td><td>+ Diretoria</td><td>3 dias úteis</td></tr>
+        <tr><td>Fora do orçamento do centro de custo</td><td>Diretoria (qualquer valor)</td><td>3 dias úteis</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="margin-top:20px">6.2 Procedimento</h3>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>#</th><th>Etapa</th><th>Responsável</th><th>Como</th><th>SLA</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Abrir RC no ERP</td><td>Solicitante</td><td>Item/serviço, quantidade, centro de custo, justificativa e especificação anexada</td><td>—</td></tr>
+        <tr><td>2</td><td>Validar orçamento</td><td>ERP</td><td>Sem saldo no centro de custo → encaminha à Diretoria</td><td>imediato</td></tr>
+        <tr><td>3</td><td>Aprovar RC</td><td>Gestor / Coord. / Diretoria</td><td>Aprovar ou devolver com motivo, conforme a alçada</td><td>1–3 dias</td></tr>
+        <tr><td>4</td><td>Cotar</td><td>Compras</td><td>Mínimo de 3 cotações no ERP (exceto contrato vigente ou fornecedor único justificado)</td><td>3 dias</td></tr>
+        <tr><td>5</td><td>Emitir PC</td><td>Compras</td><td>PC gerado da RC aprovada e enviado automaticamente</td><td>1 dia</td></tr>
+        <tr><td>6</td><td>Receber</td><td>Solicitante</td><td>Registrar recebimento no ERP conferindo com o PC</td><td>no ato</td></tr>
+        <tr><td>7</td><td>Lançar NF</td><td>Financeiro</td><td>NF vinculada ao PC; ERP executa o 3-way match</td><td>1 dia</td></tr>
+        <tr><td>8</td><td>Tratar divergência</td><td>Compras + Financeiro</td><td>Divergência de preço/quantidade &gt; 2% bloqueia o pagamento</td><td>2 dias</td></tr>
+        <tr><td>9</td><td>Pagar e conciliar</td><td>Financeiro</td><td>Programar no vencimento, pagar e conciliar com o extrato</td><td>vencimento</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="muted" style="margin-top:10px"><strong>Compra emergencial:</strong> RC marcada como “Emergencial”, aprovada pela Diretoria em até 4 h; pode dispensar cotação, com regularização da documentação em até 2 dias úteis.</p>
+
+    <h3 style="margin-top:20px">6.3 Indicadores do processo</h3>
+    <table>
+      <thead><tr><th>Indicador</th><th>Fórmula</th><th>Meta</th></tr></thead>
+      <tbody>
+        <tr><td>Tempo de ciclo total</td><td>Média de dias úteis entre a RC e o pagamento programado</td><td>≤ 10 dias</td></tr>
+        <tr><td>Retrabalho</td><td>RC devolvidas ÷ RC abertas</td><td>≤ 8%</td></tr>
+        <tr><td>Aderência à cotação</td><td>PC com 3+ cotações ÷ PC elegíveis</td><td>≥ 95%</td></tr>
+        <tr><td>Aderência às alçadas</td><td>Aprovações corretas ÷ total</td><td>100%</td></tr>
+        <tr><td>3-way match sem divergência</td><td>NF sem bloqueio ÷ NF lançadas</td><td>≥ 92%</td></tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin-top:10px"><strong>Registros:</strong> RC, cotações, PC, recebimento, NF e comprovante de pagamento anexados e vinculados no ERP por no mínimo 5 anos.</p>
+  </section>
+
+  <section class="card" id="raci">
+    <h2 class="mt0">7. Matriz RACI</h2>
+    <p class="muted">R = Responsável (executa) · A = Aprovador (presta contas) · C = Consultado · I = Informado</p>
+    <div class="table-scroll">
+    <table class="raci">
+      <thead><tr><th>Atividade</th><th>Solicitante</th><th>Gestor da área</th><th>Compras</th><th>Financeiro</th><th>Diretoria</th></tr></thead>
+      <tbody id="raciBody"></tbody>
+    </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site"><div class="wrap">Estudo de caso de portfólio · Cenário fictício · Diagramas em Mermaid · Use “Salvar como PDF” para anexar em “Em destaque” no LinkedIn</div></footer>
+
+<script src="../assets/js/links.js"></script>
+<script>
+  // Barras de tempo por etapa
+  const etapas = [
+    ['Requisição + aprovação', 3.1, 1.8],
+    ['Cotação', 2.4, 1.8],
+    ['Aprovação da Diretoria', 1.5, 0.5],
+    ['Emissão do pedido', 1.0, 0.8],
+    ['Entrega do fornecedor', 2.4, 2.4],
+    ['Conferência e pagamento', 2.0, 2.0],
+  ];
+  // Totais: As-Is = 12,4 dias úteis · To-Be = 9,3 dias úteis (−25%)
+  const max = Math.max(...etapas.flatMap(e => [e[1], e[2]]));
+  const fmt = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1 });
+  document.getElementById('bars').innerHTML = etapas.map(([n, a, t]) => `
+    <div class="bar-row"><div>${n}</div>
+      <div><div class="bar-track"><div class="bar asis" style="width:${a / max * 100}%"></div></div>
+           <div class="bar-track"><div class="bar tobe" style="width:${t / max * 100}%"></div></div></div>
+      <div class="num" style="text-align:right">${fmt(a)} → ${fmt(t)}</div></div>`).join('');
+
+  // RACI
+  const raci = [
+    ['Abrir RC no ERP', 'R', 'A', 'I', '', ''],
+    ['Validar orçamento do centro de custo', 'I', 'R', '', 'C', 'A'],
+    ['Aprovar RC (alçada)', 'I', 'R/A', 'I', '', 'A > R$ 20 mil'],
+    ['Cotar fornecedores', 'C', 'I', 'R/A', '', ''],
+    ['Emitir Pedido de Compra', 'I', 'I', 'R/A', 'I', ''],
+    ['Receber material/serviço', 'R', 'A', 'I', 'I', ''],
+    ['Lançar NF e 3-way match', '', '', 'C', 'R/A', ''],
+    ['Tratar divergências', 'C', 'I', 'R', 'A', ''],
+    ['Pagar e conciliar', '', '', '', 'R/A', 'I'],
+    ['Monitorar indicadores do processo', '', 'C', 'C', 'C', 'A'],
+  ];
+  document.getElementById('raciBody').innerHTML = raci.map(([atv, ...cols]) =>
+    `<tr><td>${atv}</td>${cols.map(c => `<td class="${c ? c[0] : ''}">${c || '—'}</td>`).join('')}</tr>`).join('');
+</script>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: true, theme: 'base', securityLevel: 'strict',
+    flowchart: { htmlLabels: true, curve: 'basis', nodeSpacing: 34, rankSpacing: 40 },
+    themeVariables: { fontFamily: 'Segoe UI, system-ui, sans-serif', fontSize: '14px', primaryColor: '#F1F5F9',
+      primaryBorderColor: '#94A3B8', lineColor: '#64748B', clusterBkg: '#FAFBFD', clusterBorder: '#CBD5E1', titleColor: '#162F54' }
+  });
+</script>
+</body>
+</html>

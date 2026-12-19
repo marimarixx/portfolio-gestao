@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Capa do LinkedIn — 1584 × 396 px</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0F2442; }
+  .banner { width: 1584px; height: 396px; display: block; }
+  body.guia { background: #E9EEF5; padding: 24px; font-family: "Segoe UI", Arial, sans-serif; color: #162F54; }
+  body.guia .moldura { position: relative; width: 1584px; height: 396px; box-shadow: 0 6px 24px rgba(22,47,84,.25); }
+  body.guia .foto { position: absolute; left: 56px; top: 236px; width: 300px; height: 300px; border-radius: 50%;
+    border: 4px dashed #E11D48; background: rgba(225,29,72,.10); }
+  body.guia p { max-width: 1584px; font-size: 14px; }
+</style>
+</head>
+<body>
+  <!-- Para exportar: abra este arquivo e use o PNG em assets/linkedin-banner.png,
+       ou rode:  msedge --headless --screenshot=linkedin-banner.png --window-size=1584,396 linkedin-banner.html
+       Acrescente ?guia na URL para ver a área aproximada da foto de perfil. -->
+  <div class="moldura"><img class="banner" src="linkedin-banner.svg" alt="Capa do LinkedIn: Gestão Administrativa, Operações, Finanças, Processos e Dados"><div class="foto" hidden></div></div>
+  <p class="nota" hidden>Círculo tracejado = posição aproximada da foto de perfil no LinkedIn (desktop). Mantenha essa área sem texto. Tamanho exato: 1584 × 396 px.</p>
+  <script>
+    if (location.search.includes('guia')) {
+      document.body.classList.add('guia');
+      document.querySelectorAll('[hidden]').forEach(el => el.hidden = false);
+    }
+  </script>
+</body>
+</html>

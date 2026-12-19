@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automação de Conciliação Financeira e Auditoria de Despesas</title>
+<meta name="description" content="Motor de conciliação ERP x extrato bancário em Python, com relatório de auditoria em Excel (dados fictícios).">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+  pre.term { background:#0F1E36; color:#D5DEEC; padding:16px 18px; border-radius:var(--radius); overflow-x:auto; font-size:.8rem; line-height:1.45; }
+  .flow { display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:.88rem; }
+  .flow .step { background:var(--white); border:1px solid #E5EAF1; border-radius:8px; padding:10px 14px; box-shadow:var(--shadow); }
+  .flow .step strong { color:var(--navy); display:block; }
+  .flow .arrow { color:var(--navy-300); font-size:1.3rem; }
+  .downloads { display:flex; gap:10px; flex-wrap:wrap; }
+  .tag-bad { color:var(--bad); font-weight:600; } .tag-warn { color:var(--warn); font-weight:600; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html">← Portfólio</a>
+    <nav>
+      <a data-gh="projeto-2-conciliacao-financeira-python/README.md" href="README.md">Estudo de caso técnico</a>
+      <a data-gh="projeto-2-conciliacao-financeira-python/reconciler.py" href="reconciler.py">reconciler.py</a>
+      <a data-gh="projeto-2-conciliacao-financeira-python/generate_mock_data.py" href="generate_mock_data.py">generate_mock_data.py</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero mt0">
+  <div class="wrap">
+    <div class="eyebrow">Projeto 2 · 2025 · Finanças, Controles Internos & Automação</div>
+    <h1>Automação de Conciliação Financeira e Auditoria de Despesas</h1>
+    <p>Motor em Python que cruza os lançamentos do ERP com o extrato bancário de uma rotina de ~R$ 800 mil/mês,
+      identifica divergências de valor, duplicidades e pendências e exporta um relatório de auditoria formatado em Excel.</p>
+    <div class="notice">Dados 100% fictícios gerados por script. Nenhum dado bancário ou corporativo real.</div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="grid kpi">
+    <div class="card kpi-card"><div class="label">Taxa de conciliação</div><div class="value">99,6%</div><div class="delta good">748 de 751 lançamentos</div></div>
+    <div class="card kpi-card"><div class="label">Conciliação em valor</div><div class="value">99,8%</div><div class="delta good">R$ 798,6 mil de R$ 800,2 mil</div></div>
+    <div class="card kpi-card"><div class="label">Exceções detectadas</div><div class="value">5 / 5</div><div class="delta neutral">100% das inconsistências inseridas</div></div>
+    <div class="card kpi-card"><div class="label">Casados sem nº de documento</div><div class="value">85</div><div class="delta neutral">por valor + janela de datas</div></div>
+    <div class="card kpi-card"><div class="label">Tempo de execução</div><div class="value">&lt; 5 s</div><div class="delta good">vs. horas em planilha</div></div>
+  </section>
+
+  <section>
+    <h2>Fluxo</h2>
+    <div class="flow">
+      <div class="step"><strong>generate_mock_data.py</strong>ERP (751) + extrato (751)</div>
+      <span class="arrow">→</span>
+      <div class="step"><strong>reconciler.py</strong>Regras R0 → R3</div>
+      <span class="arrow">→</span>
+      <div class="step"><strong>relatorio_auditoria.xlsx</strong>Resumo · Conciliados · Divergências</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Regras de conciliação</h3>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>Regra</th><th>Critério</th><th>Classificação</th></tr></thead>
+      <tbody>
+        <tr><td><strong>R0</strong></td><td>Documento + contraparte + valor repetidos no ERP</td><td class="tag-bad">Duplicidade</td></tr>
+        <tr><td><strong>R1</strong></td><td>Documento e valor iguais, data dentro da tolerância</td><td>Conciliado</td></tr>
+        <tr><td><strong>R2</strong></td><td>Mesmo documento, valor diferente</td><td class="tag-bad">Divergência de valor</td></tr>
+        <tr><td><strong>R3</strong></td><td>Sem documento no banco: valor exato + data ± tolerância (1 para 1)</td><td>Conciliado</td></tr>
+        <tr><td>Sobras</td><td>Item sem correspondente na outra fonte</td><td class="tag-warn">Pendente no banco / no ERP</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Aba “Divergências” — exceções encontradas</h3>
+    <div class="table-scroll">
+    <table>
+      <thead><tr><th>Ocorrência</th><th>ID</th><th>Documento</th><th class="num">Valor ERP</th><th class="num">Valor banco</th><th class="num">Diferença</th><th>Ação recomendada</th></tr></thead>
+      <tbody>
+        <tr><td class="tag-bad">Duplicidade</td><td>ERP-00751</td><td>NF-150745</td><td class="num">R$ 246,31</td><td class="num">—</td><td class="num">—</td><td>Estornar o lançamento duplicado e bloquear novo pagamento</td></tr>
+        <tr><td class="tag-bad">Divergência de valor</td><td>ERP-00295</td><td>NF-785050</td><td class="num">R$ 683,71</td><td class="num">R$ 871,16</td><td class="num">R$ 187,45</td><td>Validar juros/multa e ajustar em encargos financeiros</td></tr>
+        <tr><td class="tag-warn">Pendente no banco</td><td>ERP-00134</td><td>CHQ-007734</td><td class="num">R$ 716,23</td><td class="num">—</td><td class="num">—</td><td>Acompanhar compensação do cheque</td></tr>
+        <tr><td class="tag-warn">Pendente no ERP</td><td>BCO-00337</td><td>—</td><td class="num">—</td><td class="num">R$ 389,90</td><td class="num">—</td><td>Lançar tarifa bancária com documento-suporte</td></tr>
+        <tr><td class="tag-warn">Pendente no ERP</td><td>BCO-00549</td><td>—</td><td class="num">—</td><td class="num">R$ 1.250,00</td><td class="num">—</td><td>Identificar o estorno e registrar no ERP</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Saída no terminal</h2>
+<pre class="term">$ python generate_mock_data.py
+ERP:      751 lançamentos · volume R$ 800,246.21
+Extrato:  751 movimentos  · 87 sem nº de documento
+
+$ python reconciler.py
+==============================================================
+ CONCILIAÇÃO BANCÁRIA — RESUMO EXECUTIVO (dados fictícios)
+==============================================================
+ Lançamentos no ERP                                       751
+ Lançamentos conciliados                                  748
+ Taxa de conciliação (quantidade)                      99.60%
+ Taxa de conciliação (valor)                           99.79%
+ Exceções para tratativa                                    5
+ Conciliados por documento + valor (R1)                   663
+ Conciliados por valor + data (R3)                         85
+ Prazo médio de compensação (dias)                        1.4
+--------------------------------------------------------------
+ Relatório: output/relatorio_auditoria.xlsx</pre>
+  </section>
+
+  <section class="card">
+    <h3>Arquivos</h3>
+    <div class="downloads">
+      <a class="btn" href="output/relatorio_auditoria.xlsx" download>Relatório de auditoria (.xlsx)</a>
+      <a class="btn ghost" href="output/divergencias.csv" download>Divergências (.csv)</a>
+      <a class="btn ghost" href="data/lancamentos_erp.xlsx" download>Lançamentos ERP (.xlsx)</a>
+      <a class="btn ghost" href="data/extrato_bancario.xlsx" download>Extrato bancário (.xlsx)</a>
+    </div>
+    <p class="muted" style="margin-top:12px">Para reproduzir: <code>pip install -r requirements.txt</code> → <code>python generate_mock_data.py</code> → <code>python reconciler.py</code></p>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">Estudo de caso de portfólio · Dados fictícios · Python, pandas e openpyxl</div></footer>
+<script src="../assets/js/links.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+﻿origem;tipo_ocorrencia;id;data;documento;contraparte;valor_erp;valor_banco;diferenca;referencia;regra;acao_recomendada
+ERP;Duplicidade;ERP-00751;2025-03-12;NF-150745;Beta Serviços Gerais ME;246,31;;;ERP-00204;R0 · documento+contraparte+valor repetidos;Estornar o lançamento em duplicidade no ERP e bloquear novo pagamento do documento.
+ERP;Divergência de valor;ERP-00295;2025-03-28;NF-785050;Gama Transportes S.A.;683,71;871,16;187,45;BCO-00660;R2 · documento igual, valor diferente;Validar juros/multa com o fornecedor e ajustar o lançamento (conta de encargos financeiros).
+ERP;Pendente no banco;ERP-00134;2025-03-31;CHQ-007734;Kappa Locação de Equipamentos;716,23;;;;Sem movimento bancário correspondente;"Acompanhar compensação; se > 30 dias, contatar o favorecido e avaliar cancelamento."
+Banco;Pendente no ERP;BCO-00337;2025-03-14;;TARIFA PACOTE DE SERVICOS;;389,9;;;Movimento bancário sem lançamento no ERP;Registrar no ERP (tarifa/estorno) com documento-suporte e aprovação do gestor.
+Banco;Pendente no ERP;BCO-00549;2025-03-24;;ESTORNO PIX NAO IDENTIFICADO;;1250,0;;;Movimento bancário sem lançamento no ERP;Registrar no ERP (tarifa/estorno) com documento-suporte e aprovação do gestor.

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-depth="0">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfólio — Gestão Administrativa, Operações, Finanças, Processos & Dados</title>
+<meta name="description" content="Portfólio de estudos de caso em Gestão Administrativa, Operações, Finanças, Processos, Garantia de Qualidade e Análise de Dados.">
+<meta property="og:title" content="Portfólio — Gestão Administrativa • Operações • Finanças • Processos & Dados">
+<meta property="og:description" content="4 estudos de caso com dashboards interativos, automação em Python, redesenho de processos e QA.">
+<link rel="stylesheet" href="assets/css/base.css">
+<style>
+  .hero { padding: 54px 0 60px; }
+  .hero h1 { font-size: clamp(1.8rem, 4vw, 2.7rem); max-width: 900px; }
+  .tools { display:flex; gap:8px; flex-wrap:wrap; margin-top: 18px; }
+  .formacao { display:flex; gap:24px; flex-wrap:wrap; margin-top: 22px; font-size:.9rem; color:#D5DEEC; }
+  .formacao strong { color:#fff; display:block; }
+  .metrics { margin-top: -34px; position: relative; }
+  .projects { display:grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 20px; }
+  @media (max-width: 560px) { .projects { grid-template-columns: 1fr; } }
+  .project { display:flex; flex-direction:column; text-decoration:none; color:inherit; transition: transform .15s, box-shadow .15s; position:relative; overflow:hidden; }
+  .project:hover { transform: translateY(-3px); box-shadow: 0 8px 26px rgba(22,47,84,.14); color:inherit; }
+  .project::before { content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background: var(--navy); }
+  .project .num { font-size:.75rem; font-weight:700; letter-spacing:.1em; color:var(--navy-500); text-transform:uppercase; }
+  .project h3 { font-size:1.15rem; margin:6px 0 6px; }
+  .project p { font-size:.9rem; color:var(--slate-700); flex:1; }
+  .project .stats { display:flex; gap:18px; flex-wrap:wrap; margin: 6px 0 14px; }
+  .project .stat b { display:block; font-size:1.25rem; color:var(--navy); font-variant-numeric: tabular-nums; }
+  .project .stat span { font-size:.74rem; color:var(--slate-500); }
+  .project .tags { display:flex; gap:6px; flex-wrap:wrap; margin-bottom: 12px; }
+  .project .links { display:flex; gap:14px; flex-wrap:wrap; font-size:.85rem; font-weight:600; border-top:1px solid #E5EAF1; padding-top:12px; }
+  .project .links a { text-decoration:none; }
+  .competencias { columns: 3 220px; font-size:.9rem; color:var(--slate-700); padding-left: 18px; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <span class="brand">Portfólio Profissional</span>
+    <nav>
+      <a href="#projetos">Projetos</a>
+      <a href="#competencias">Competências</a>
+      <a data-gh="README.md" href="README.md">Sobre este repositório</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero mt0">
+  <div class="wrap">
+    <div class="eyebrow">Estudos de caso · 2024 – 2026</div>
+    <h1>Gestão Administrativa • Operações • Finanças • Processos &amp; Dados</h1>
+    <p>Projetos que unem rotina administrativa e financeira com análise de dados e automação: controle orçamentário,
+      conciliação financeira em Python, redesenho de processos com ERP e garantia de qualidade para respostas de IA.</p>
+    <div class="tools">
+      <span class="badge on-dark">ERP Sankhya</span><span class="badge on-dark">SAP</span><span class="badge on-dark">Power BI · DAX</span>
+      <span class="badge on-dark">Python · pandas</span><span class="badge on-dark">Excel avançado</span><span class="badge on-dark">BPM · POP</span>
+      <span class="badge on-dark">JavaScript · Chart.js</span>
+    </div>
+    <div class="formacao">
+      <div><strong>Bacharelado em Administração</strong>Unitri · 2020 – 2024</div>
+      <div><strong>Sistemas de Informação</strong>Uniube · 2025 – 2028 (em curso)</div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="grid kpi metrics">
+    <div class="card kpi-card"><div class="label">Orçamento monitorado</div><div class="value">R$ 1,5 mi</div><div class="delta good">−12% em custos operacionais</div></div>
+    <div class="card kpi-card"><div class="label">Cumprimento de SLA</div><div class="value">+18 p.p.</div><div class="delta good">74,6% → 92,6%</div></div>
+    <div class="card kpi-card"><div class="label">Conciliação automática</div><div class="value">99,6%</div><div class="delta good">~R$ 800 mil/mês</div></div>
+    <div class="card kpi-card"><div class="label">Tempo de ciclo de compras</div><div class="value">−25%</div><div class="delta good">+20% de eficiência</div></div>
+    <div class="card kpi-card"><div class="label">Falhas em respostas de IA</div><div class="value">−70%</div><div class="delta good">κ 0,47 → 0,84</div></div>
+  </section>
+  <p class="notice">Todos os projetos usam <strong>dados 100% fictícios e anonimizados</strong>, construídos para demonstrar metodologia e respeitar o sigilo corporativo.
+    Os indicadores acima são resultados das simulações de cada estudo de caso.</p>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projects">
+
+      <article class="card project">
+        <div class="num">Projeto 1 · 2025 – 2026</div>
+        <h3>Painel Executivo de Controle Orçamentário, Custos e SLAs</h3>
+        <p>Dashboard interativo de Orçado x Realizado para 3 unidades internas e 9 centros de custo, com desvios, filtros por unidade e período e evolução do cumprimento de SLAs. Inclui réplica em Power BI com DAX.</p>
+        <div class="stats">
+          <div class="stat"><b>R$ 1,5 mi</b><span>orçamento anual</span></div>
+          <div class="stat"><b>−12%</b><span>custo operacional</span></div>
+          <div class="stat"><b>+18 p.p.</b><span>SLA no prazo</span></div>
+        </div>
+        <div class="tags"><span class="badge">Orçamento</span><span class="badge">KPIs</span><span class="badge">Power BI / DAX</span><span class="badge">Chart.js</span></div>
+        <div class="links">
+          <a href="projeto-1-painel-orcamentario-slas/index.html">▶ Abrir dashboard</a>
+          <a data-gh="projeto-1-painel-orcamentario-slas/README.md" href="projeto-1-painel-orcamentario-slas/README.md">Estudo de caso</a>
+          <a data-gh="projeto-1-painel-orcamentario-slas/dax_powerbi.md" href="projeto-1-painel-orcamentario-slas/dax_powerbi.md">DAX</a>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="num">Projeto 2 · 2025</div>
+        <h3>Automação de Conciliação Financeira e Auditoria de Despesas</h3>
+        <p>Motor em Python que cruza lançamentos do ERP com o extrato bancário, identifica divergências de valor, duplicidades e pendências e exporta um relatório de auditoria formatado em Excel.</p>
+        <div class="stats">
+          <div class="stat"><b>99,6%</b><span>taxa de conciliação</span></div>
+          <div class="stat"><b>751</b><span>lançamentos/mês</span></div>
+          <div class="stat"><b>5/5</b><span>exceções detectadas</span></div>
+        </div>
+        <div class="tags"><span class="badge">Python</span><span class="badge">pandas</span><span class="badge">Controles internos</span><span class="badge">Excel</span></div>
+        <div class="links">
+          <a href="projeto-2-conciliacao-financeira-python/index.html">▶ Ver projeto</a>
+          <a data-gh="projeto-2-conciliacao-financeira-python/README.md" href="projeto-2-conciliacao-financeira-python/README.md">Estudo técnico</a>
+          <a href="projeto-2-conciliacao-financeira-python/output/relatorio_auditoria.xlsx" download>Relatório .xlsx</a>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="num">Projeto 3 · 2024</div>
+        <h3>Mapeamento e Redesenho de Processos: As-Is vs. To-Be + POP</h3>
+        <p>Otimização do processo de compras e aprovação de despesas em 4 áreas, com fluxos As-Is e To-Be, matriz de gargalos, POP completo, matriz de alçadas e matriz RACI — pronto para salvar em PDF.</p>
+        <div class="stats">
+          <div class="stat"><b>−25%</b><span>tempo de ciclo</span></div>
+          <div class="stat"><b>+20%</b><span>eficiência</span></div>
+          <div class="stat"><b>14 → 9</b><span>etapas</span></div>
+        </div>
+        <div class="tags"><span class="badge">BPM</span><span class="badge">POP</span><span class="badge">RACI</span><span class="badge">ERP</span></div>
+        <div class="links">
+          <a href="projeto-3-redesenho-processos-bpm/index.html">▶ Abrir documento</a>
+          <a data-gh="projeto-3-redesenho-processos-bpm/pop_executivo.md" href="projeto-3-redesenho-processos-bpm/pop_executivo.md">POP</a>
+          <a data-gh="projeto-3-redesenho-processos-bpm/README.md" href="projeto-3-redesenho-processos-bpm/README.md">README</a>
+        </div>
+      </article>
+
+      <article class="card project">
+        <div class="num">Projeto 4 · 2025 – 2026</div>
+        <h3>Framework de QA e Auditoria para Respostas de IA</h3>
+        <p>Framework autoral e genérico para avaliar respostas de IA e resultados de busca: rubrica em 5 dimensões, falhas críticas, taxonomia de erros, calibração entre avaliadores e painel de métricas por sprint.</p>
+        <div class="stats">
+          <div class="stat"><b>0,84</b><span>κ de Fleiss</span></div>
+          <div class="stat"><b>91,4%</b><span>concordância</span></div>
+          <div class="stat"><b>−70%</b><span>taxa de falhas</span></div>
+        </div>
+        <div class="tags"><span class="badge">QA</span><span class="badge">Auditoria</span><span class="badge">IA</span><span class="badge">Estatística</span></div>
+        <div class="links">
+          <a href="projeto-4-framework-qa-ia/index.html">▶ Abrir painel</a>
+          <a data-gh="projeto-4-framework-qa-ia/rubrica_qa.md" href="projeto-4-framework-qa-ia/rubrica_qa.md">Rubrica</a>
+          <a data-gh="projeto-4-framework-qa-ia/README.md" href="projeto-4-framework-qa-ia/README.md">README</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="competencias" class="card">
+    <h2 class="mt0">Competências demonstradas</h2>
+    <ul class="competencias">
+      <li>Controle orçamentário e gestão de custos</li>
+      <li>Análise Orçado x Realizado</li>
+      <li>Indicadores de desempenho (KPIs e SLAs)</li>
+      <li>Conciliação bancária e controles internos</li>
+      <li>Auditoria de despesas</li>
+      <li>Contas a pagar e a receber</li>
+      <li>Mapeamento e redesenho de processos (BPM)</li>
+      <li>POP, matriz RACI e matriz de alçadas</li>
+      <li>Compras e aprovação de despesas (P2P)</li>
+      <li>Implantação e uso de ERP (Sankhya, SAP)</li>
+      <li>Garantia de qualidade e rubricas de avaliação</li>
+      <li>Concordância entre avaliadores (Kappa)</li>
+      <li>Power BI e DAX</li>
+      <li>Python (pandas, openpyxl)</li>
+      <li>Excel avançado</li>
+      <li>Visualização de dados (Chart.js)</li>
+      <li>Comunicação executiva</li>
+      <li>Melhoria contínua</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">Portfólio de estudos de caso · Dados fictícios e anonimizados · Publicado com GitHub Pages</div>
+</footer>
+<script src="assets/js/links.js"></script>
+</body>
+</html>

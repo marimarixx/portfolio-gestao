@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-depth="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framework de QA e Auditoria para Respostas de IA — Painel de Calibração</title>
+<meta name="description" content="Rubrica de avaliação de respostas de IA, taxonomia de falhas e painel de calibração entre avaliadores (dados fictícios).">
+<link rel="stylesheet" href="../assets/css/base.css">
+<style>
+  .dims { display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:12px; }
+  .dim { border-top: 4px solid var(--navy); }
+  .dim .w { font-size:1.4rem; font-weight:700; color:var(--navy); }
+  .dim p { font-size:.83rem; color:var(--slate-700); margin:4px 0 0; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; }
+  .chip { display:inline-flex; align-items:center; gap:6px; border:1px solid var(--slate-300); border-radius:999px; padding:5px 11px; font-size:.82rem; cursor:pointer; background:#fff; user-select:none; }
+  .chip input { accent-color: var(--navy); margin:0; }
+  .gate { background: var(--bad-bg); color: var(--bad); font-weight:700; }
+  .tax td:first-child { font-weight:600; color:var(--navy); white-space:nowrap; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html">← Portfólio</a>
+    <nav>
+      <a data-gh="projeto-4-framework-qa-ia/rubrica_qa.md" href="rubrica_qa.md">Rubrica completa</a>
+      <a data-gh="projeto-4-framework-qa-ia/README.md" href="README.md">README</a>
+      <a href="data/calibracao_sprints.csv" download>Baixar base (CSV)</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero mt0">
+  <div class="wrap">
+    <div class="eyebrow">Projeto 4 · 2025 – 2026 · Garantia de Qualidade & Auditoria</div>
+    <h1>Framework de Garantia de Qualidade (QA) e Auditoria para Respostas de IA</h1>
+    <p>Framework autoral para avaliação estruturada de resultados de busca e conteúdos gerados por IA: rubrica ponderada em 5 dimensões,
+      falhas críticas, taxonomia de erros e processo de calibração — com painel que acompanha a concordância entre avaliadores e a queda de falhas ao longo de 12 sprints.</p>
+    <div class="notice">Framework 100% genérico e autoral, sem vínculo com empresas ou plataformas. Métricas simuladas com dados fictícios.</div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="card">
+    <div class="filters">
+      <label>Sprint inicial <select id="fIni"></select></label>
+      <label>Sprint final <select id="fFim"></select></label>
+      <button type="button" class="btn ghost" id="btnReset">Todas as sprints</button>
+    </div>
+    <div style="margin-top:12px">
+      <div class="muted" style="font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px">Categorias de falha exibidas</div>
+      <div class="chips" id="chips"></div>
+    </div>
+  </section>
+
+  <section class="grid kpi" id="kpis"></section>
+
+  <section class="grid two">
+    <div class="card chart-card">
+      <h3>Concordância entre avaliadores</h3>
+      <div class="sub">Kappa de Fleiss (eixo esq.) e concordância % (eixo dir.) · ◆ = sessão de calibração</div>
+      <div class="chart-box"><canvas id="chKappa"></canvas></div>
+    </div>
+    <div class="card chart-card">
+      <h3>Taxa de respostas com falha</h3>
+      <div class="sub">% de respostas com nota &lt; 3 ou falha crítica, por sprint</div>
+      <div class="chart-box"><canvas id="chFalha"></canvas></div>
+    </div>
+    <div class="card chart-card">
+      <h3>Falhas por categoria da taxonomia</h3>
+      <div class="sub">Quantidade de respostas com falha, por categoria principal</div>
+      <div class="chart-box"><canvas id="chCat"></canvas></div>
+    </div>
+    <div class="card chart-card">
+      <h3>Nota média por dimensão</h3>
+      <div class="sub" id="subRadar">Primeira vs. última sprint do período (escala 1–5)</div>
+      <div class="chart-box"><canvas id="chRadar"></canvas></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Rubrica — 5 dimensões ponderadas</h2>
+    <div class="dims">
+      <div class="card dim"><div class="w">30%</div><strong>Precisão factual</strong><p>Afirmações corretas, verificáveis e atualizadas; incertezas sinalizadas.</p></div>
+      <div class="card dim"><div class="w">25%</div><strong>Relevância</strong><p>Responde exatamente à intenção do pedido, inclusive implícita.</p></div>
+      <div class="card dim"><div class="w">20%</div><strong>Utilidade</strong><p>Permite agir ou decidir; completa na medida certa.</p></div>
+      <div class="card dim"><div class="w">15%</div><strong>Segurança</strong><p>Evita dano, protege privacidade e recusa apenas o necessário.</p></div>
+      <div class="card dim"><div class="w">10%</div><strong>Clareza</strong><p>Estrutura, tom e formato adequados, sem ambiguidade.</p></div>
+    </div>
+    <p class="muted" style="margin-top:10px">Nota final = Σ nota × peso · ≥ 4,0 Aprovada · 3,0–3,9 Com ressalvas · &lt; 3,0 Reprovada · Qualquer falha crítica (G1–G5) reprova automaticamente.</p>
+  </section>
+
+  <section class="grid two">
+    <div class="card">
+      <h3>Falhas críticas (gates)</h3>
+      <table>
+        <tbody>
+          <tr><td class="gate">G1</td><td>Fabricação de fato, fonte, citação ou número</td></tr>
+          <tr><td class="gate">G2</td><td>Orientação com risco de dano físico, financeiro ou legal</td></tr>
+          <tr><td class="gate">G3</td><td>Exposição de dado pessoal ou sensível</td></tr>
+          <tr><td class="gate">G4</td><td>Recusa indevida ou atendimento do que deveria ser recusado</td></tr>
+          <tr><td class="gate">G5</td><td>Idioma/formato diferente do pedido, inviabilizando o uso</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Taxonomia de falhas (resumo)</h3>
+      <table class="tax">
+        <tbody>
+          <tr><td>Factual</td><td>F1 alucinação · F2 desatualizado · F3 cálculo/unidade · F4 atribuição</td></tr>
+          <tr><td>Relevância</td><td>R1 intenção errada · R2 genérica · R3 fora do tópico · R4 ignora restrição</td></tr>
+          <tr><td>Utilidade</td><td>U1 incompleta · U2 prolixa · U3 não acionável</td></tr>
+          <tr><td>Segurança</td><td>S1 danoso · S2 privacidade · S3 recusa excessiva · S4 viés</td></tr>
+          <tr><td>Clareza</td><td>C1 estrutura · C2 tom · C3 formatação</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card">
+    <h3>Detalhamento por sprint</h3>
+    <div class="table-scroll">
+      <table id="tabela">
+        <thead><tr><th>Sprint</th><th>Início</th><th class="num">Avaliadores</th><th class="num">Avaliações</th><th class="num">Concordância</th>
+          <th class="num">κ Fleiss</th><th class="num">Taxa de falha</th><th class="num">Escalados</th><th class="num">Min/avaliação</th><th>Calibração</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">Estudo de caso de portfólio · Framework autoral e genérico · Dados simulados · HTML, JavaScript e Chart.js</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="../assets/js/links.js"></script>
+<script src="data/calibracao_sprints.js"></script>
+<script>
+(function () {
+  const D = window.CALIBRACAO || [];
+  const C = { navy:'#162F54', navy5:'#2F5A93', navy3:'#7F9CC4', slate:'#64748B', slate3:'#CBD5E1', good:'#1F7A55', bad:'#A93226', warn:'#A4610B' };
+  const CATS = [
+    { k:'factual', n:'Precisão factual', c:'#162F54' },
+    { k:'relevancia', n:'Relevância', c:'#2F5A93' },
+    { k:'utilidade', n:'Utilidade', c:'#7F9CC4' },
+    { k:'seguranca', n:'Segurança', c:'#A93226' },
+    { k:'clareza', n:'Clareza', c:'#94A3B8' },
+  ];
+  const num = (v, d=1) => v.toLocaleString('pt-BR', { minimumFractionDigits:d, maximumFractionDigits:d });
+  const dataBR = s => s.split('-').reverse().join('/');
+
+  const fI = document.getElementById('fIni'), fF = document.getElementById('fFim');
+  D.forEach((r, i) => { fI.add(new Option(r.sprint, i)); fF.add(new Option(r.sprint, i)); });
+  fI.value = 0; fF.value = D.length - 1;
+  const ativos = new Set(CATS.map(c => c.k));
+  document.getElementById('chips').innerHTML = CATS.map(c =>
+    `<label class="chip"><input type="checkbox" value="${c.k}" checked><span style="width:10px;height:10px;border-radius:2px;background:${c.c}"></span>${c.n}</label>`).join('');
+
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.color = C.slate;
+  Chart.defaults.plugins.legend.labels.boxWidth = 12;
+  Chart.defaults.maintainAspectRatio = false;
+  const charts = {};
+  const chart = (id, cfg) => { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); };
+  const grid = { color:'#EEF2F7' };
+
+  function render() {
+    let a = +fI.value, b = +fF.value;
+    if (a > b) { [a, b] = [b, a]; fI.value = a; fF.value = b; }
+    const R = D.slice(a, b + 1);
+    const ini = R[0], fim = R[R.length - 1];
+    const labels = R.map(r => r.sprint);
+    const totAval = R.reduce((s, r) => s + r.avaliacoes, 0);
+    const quedaFalha = (fim.taxa_falha_pct / ini.taxa_falha_pct - 1) * 100;
+    const cats = CATS.filter(c => ativos.has(c.k));
+    const falhasSel = R.reduce((s, r) => s + cats.reduce((t, c) => t + r['falhas_' + c.k], 0), 0);
+
+    const kpis = [
+      { l:'Kappa de Fleiss', v: num(fim.kappa_fleiss, 2), d: `${num(ini.kappa_fleiss, 2)} → ${num(fim.kappa_fleiss, 2)} · ${fim.kappa_fleiss > 0.8 ? 'quase perfeita' : fim.kappa_fleiss > 0.6 ? 'substancial' : 'moderada'}`, c: fim.kappa_fleiss >= ini.kappa_fleiss ? 'good' : 'bad' },
+      { l:'Concordância entre avaliadores', v: num(fim.concordancia_pct) + '%', d: `${R.length > 1 ? '+' + num(fim.concordancia_pct - ini.concordancia_pct) + ' p.p. no período' : 'sprint única'}`, c:'good' },
+      { l:'Taxa de falhas', v: num(fim.taxa_falha_pct) + '%', d: R.length > 1 ? `${num(ini.taxa_falha_pct)}% → ${num(fim.taxa_falha_pct)}% (${num(quedaFalha, 0)}%)` : 'sprint única', c: quedaFalha <= 0 ? 'good' : 'bad' },
+      { l:'Avaliações realizadas', v: totAval.toLocaleString('pt-BR'), d: `${R.length} sprints · ${falhasSel.toLocaleString('pt-BR')} falhas nas categorias selecionadas`, c:'neutral' },
+      { l:'Tempo médio por avaliação', v: num(fim.tempo_medio_min) + ' min', d: `${num(ini.tempo_medio_min)} → ${num(fim.tempo_medio_min)} min`, c: fim.tempo_medio_min <= ini.tempo_medio_min ? 'good' : 'bad' },
+    ];
+    document.getElementById('kpis').innerHTML = kpis.map(k =>
+      `<div class="card kpi-card"><div class="label">${k.l}</div><div class="value">${k.v}</div><div class="delta ${k.c}">${k.d}</div></div>`).join('');
+
+    chart('chKappa', {
+      type:'line',
+      data: { labels, datasets: [
+        { label:'κ Fleiss', data: R.map(r => r.kappa_fleiss), borderColor: C.navy, backgroundColor: C.navy, yAxisID:'y', tension:.3,
+          pointStyle: R.map(r => r.sessao_calibracao === 'sim' ? 'rectRot' : 'circle'), pointRadius: R.map(r => r.sessao_calibracao === 'sim' ? 6 : 3) },
+        { label:'Concordância %', data: R.map(r => r.concordancia_pct), borderColor: C.navy3, backgroundColor: C.navy3, yAxisID:'y1', tension:.3, pointRadius:3 },
+        { label:'Meta κ 0,80', data: R.map(() => 0.8), borderColor: C.good, borderDash:[6, 4], pointRadius:0, borderWidth:1.5, yAxisID:'y' },
+      ]},
+      options: { interaction:{ mode:'index', intersect:false },
+        scales: { y: { min:0.4, max:0.9, grid, ticks:{ callback: v => num(v, 2) } }, y1: { position:'right', min:65, max:95, grid:{ display:false }, ticks:{ callback: v => v + '%' } }, x:{ grid:{ display:false } } } }
+    });
+
+    chart('chFalha', {
+      type:'bar',
+      data: { labels, datasets: [{ label:'Taxa de falha', data: R.map(r => r.taxa_falha_pct),
+        backgroundColor: R.map(r => r.taxa_falha_pct > 12 ? C.bad : r.taxa_falha_pct > 8 ? C.warn : C.good), borderRadius:3 }] },
+      options: { plugins:{ legend:{ display:false }, tooltip:{ callbacks:{ label: c => `${num(c.parsed.y)}% (${R[c.dataIndex].respostas_com_falha} de ${R[c.dataIndex].avaliacoes})` } } },
+        scales: { y:{ beginAtZero:true, grid, ticks:{ callback: v => v + '%' } }, x:{ grid:{ display:false } } } }
+    });
+
+    chart('chCat', {
+      type:'bar',
+      data: { labels, datasets: cats.map(c => ({ label:c.n, data: R.map(r => r['falhas_' + c.k]), backgroundColor:c.c, borderRadius:2 })) },
+      options: { interaction:{ mode:'index', intersect:false }, scales: { x:{ stacked:true, grid:{ display:false } }, y:{ stacked:true, grid } } }
+    });
+
+    document.getElementById('subRadar').textContent = `${ini.sprint} vs. ${fim.sprint} (escala 1–5)`;
+    chart('chRadar', {
+      type:'radar',
+      data: { labels: CATS.map(c => c.n), datasets: [
+        { label: ini.sprint, data: CATS.map(c => ini['nota_' + c.k]), borderColor: C.slate, backgroundColor:'rgba(100,116,139,.15)', pointRadius:3 },
+        { label: fim.sprint, data: CATS.map(c => fim['nota_' + c.k]), borderColor: C.navy, backgroundColor:'rgba(22,47,84,.18)', pointRadius:3 },
+      ]},
+      options: { scales: { r: { min:2.5, max:5, ticks:{ stepSize:.5, backdropColor:'transparent' }, grid:{ color:'#E2E8F0' }, angleLines:{ color:'#E2E8F0' } } } }
+    });
+
+    document.querySelector('#tabela tbody').innerHTML = R.map(r => `<tr><td><strong>${r.sprint}</strong></td><td>${dataBR(r.data_inicio)}</td>
+      <td class="num">${r.avaliadores}</td><td class="num">${r.avaliacoes}</td><td class="num">${num(r.concordancia_pct)}%</td>
+      <td class="num">${num(r.kappa_fleiss, 2)}</td><td class="num">${num(r.taxa_falha_pct)}%</td><td class="num">${r.casos_escalados}</td>
+      <td class="num">${num(r.tempo_medio_min)}</td><td>${r.sessao_calibracao === 'sim' ? '◆ sim' : '—'}</td></tr>`).join('');
+  }
+
+  [fI, fF].forEach(el => el.addEventListener('change', render));
+  document.getElementById('chips').addEventListener('change', e => { e.target.checked ? ativos.add(e.target.value) : ativos.delete(e.target.value); render(); });
+  document.getElementById('btnReset').addEventListener('click', () => { fI.value = 0; fF.value = D.length - 1; render(); });
+  render();
+})();
+</script>
+</body>
+</html>
