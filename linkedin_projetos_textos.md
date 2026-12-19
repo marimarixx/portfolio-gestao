@@ -1,14 +1,13 @@
 # Textos prontos para o LinkedIn — Seção “Projetos”, “Em destaque” e Feed
 
-> Substitua `SEU-USUARIO` pelo seu usuário do GitHub depois de publicar (passo a passo no `README.md`).
 > Os números vêm das simulações de cada estudo de caso; por transparência, os textos deixam claro que os dados são fictícios — isso protege você em entrevistas e mostra ética com informação corporativa.
 
-Links (após publicar):
-- Portfólio: `https://SEU-USUARIO.github.io/portfolio-gestao/`
-- Projeto 1: `https://SEU-USUARIO.github.io/portfolio-gestao/projeto-1-painel-orcamentario-slas/`
-- Projeto 2: `https://SEU-USUARIO.github.io/portfolio-gestao/projeto-2-conciliacao-financeira-python/`
-- Projeto 3: `https://SEU-USUARIO.github.io/portfolio-gestao/projeto-3-redesenho-processos-bpm/`
-- Projeto 4: `https://SEU-USUARIO.github.io/portfolio-gestao/projeto-4-framework-qa-ia/`
+Links ao vivo:
+- Portfólio: https://marimarixx.github.io/portfolio-gestao/
+- Projeto 1: https://marimarixx.github.io/portfolio-gestao/projeto-1-painel-orcamentario-slas/
+- Projeto 2: https://marimarixx.github.io/portfolio-gestao/projeto-2-conciliacao-financeira-python/
+- Projeto 3: https://marimarixx.github.io/portfolio-gestao/projeto-3-redesenho-processos-bpm/
+- Projeto 4: https://marimarixx.github.io/portfolio-gestao/projeto-4-framework-qa-ia/
 
 ---
 

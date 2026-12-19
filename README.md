@@ -2,6 +2,8 @@
 
 ![Capa](assets/linkedin-banner.png)
 
+🌐 **Site ao vivo / Live site:** https://marimarixx.github.io/portfolio-gestao/
+
 🇧🇷 [Português](#-português) · 🇺🇸 [English](#-english)
 
 ---
@@ -58,12 +60,12 @@ python projeto-4-framework-qa-ia/scripts/gerar_calibracao.py
 1. Em [github.com/new](https://github.com/new), crie o repositório **`portfolio-gestao`** como **Public**, sem README/licença.
 2. No terminal, dentro desta pasta:
    ```bash
-   git remote add origin https://github.com/SEU-USUARIO/portfolio-gestao.git
+   git remote add origin https://github.com/marimarixx/portfolio-gestao.git
    git push -u origin main
    ```
 3. No repositório: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 4. Aguarde 1–2 min (aba **Actions** mostra o deploy). Links ao vivo:
-   - Portfólio: `https://SEU-USUARIO.github.io/portfolio-gestao/`
+   - Portfólio: `https://marimarixx.github.io/portfolio-gestao/`
    - Projeto 1: `…/portfolio-gestao/projeto-1-painel-orcamentario-slas/`
    - Projeto 2: `…/portfolio-gestao/projeto-2-conciliacao-financeira-python/`
    - Projeto 3: `…/portfolio-gestao/projeto-3-redesenho-processos-bpm/`
